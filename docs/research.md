@@ -1,56 +1,62 @@
+---
+title: Prior Work & Media
+description: The research, op-eds, roundtables and independent reporting behind the licensee-in-the-loop framework and Codex Praedium.
+---
+
 # Prior Work & Media
 
-The **Real Estate AI Task Force** builds upon over a year of published legal research, technical gap analyses, trade press op-eds, and public roundtable debates. This archive documents the foundational work establishing the **Licensee-in-the-Loop** regulatory framework.
+**The licensee-in-the-loop framework builds on published policy research, trade press commentary, public debate and independent reporting.** This archive lists the work that led to Codex Praedium, along with outside sources that document the problem it addresses.
 
----
+## Policy papers
 
-## Foundational White Papers & Policy Blueprints
+* **The Worthy Cause: Empower the Agent, Protect the Consumer**
+  *[Real Estate Futures Blueprint](https://joinrefb.com), 2025–2026*
+  The founding policy paper of the framework. It examines how autonomous AI systems perform regulated brokerage acts without a license, exposing consumers to unmonitored liability and bypassing state real estate commissions.
 
-* **[The Worthy Cause: Empower the Agent, Protect the Consumer Blueprint](https://joinrefb.com)**  
-  *Real Estate Futures Blueprint (2025–2026)*  
-  The inaugural policy paper examining how autonomous agentic AI systems perform regulated brokerage acts without licensure, exposing consumers to unmonitored liability while bypassing state real estate commissions.
+* **[NAR's Maginot Line: Unlicensed AI Bots vs. Human Fiduciaries](https://joinrefb.com/p/nars-maginot-line-unlicensed-ai-bots)**
+  *Real Estate Futures Blueprint, October 28, 2026*
+  An analysis of why a federal-preemption strategy leaves gaps under state-based license law, and why state-by-state legislation is needed.
 
-* **[NAR's Maginot Line: Unlicensed AI Bots vs. Human Fiduciaries](https://joinrefb.comp/nars-maginot-line-unlicensed-ai-bots)**  
-  *Real Estate Futures Blueprint — October 28, 2026*  
-  An institutional analysis detailing why legacy federal-preemption strategies fail to protect consumers under state-based real estate license laws, and why grassroots, state-by-state legislative action is essential.
+* **[NAR's AI Strategy: My HousingWire Op-Ed Scores Support from NAR's Top Reformer](https://joinrefb.com/p/nars-ai-strategy-my-housingwire-oped)**
+  *Real Estate Futures Blueprint, September 30, 2026*
+  A Q&A with **Jason Haber**, co-founder and President of the American Real Estate Association, on ARA's state-level legislative strategy, fiduciary guardrails and consumer protection.
 
-* **[NAR's AI Strategy: My HousingWire OpEd Scores Support from NAR's Top Reformer](https://joinrefb.comp/nars-ai-strategy-my-housingwire-oped)**  
-  *Real Estate Futures Blueprint — September 30, 2026*  
-  An exclusive Q&A with **Jason Haber** (Co-Founder & President of the American Real Estate Association) outlining ARA's state-capital legislative strategy, fiduciary guardrails, and commitment to consumer safety over commission protectionism.
+## Trade media commentary
 
----
+* **[NAR's AI Strategy: Why Real Estate Associations Must Lobby for 'Licensee-in-the-Loop' AI Laws](https://www.housingwire.com/articles/agentic-ai-consumer-protection/)**
+  *HousingWire op-ed by Dmitriy Kruglyak, September 23, 2026*
+  Examines the regulatory blind spot around low-cost autonomous bots. Includes commentary written for the piece by cognitive scientist **Gary Marcus** on why generative AI is not reliable enough to replace human oversight in high-stakes transactions.
 
-## Trade Media & Industry Commentary
+## Public panels and roundtables
 
-* **[NAR's AI Strategy: Why Real Estate Associations Must Lobby for 'Licensee-in-the-Loop' AI Laws](https://housingwire.com)**  
-  *HousingWire Op-Ed by Dmitriy Kruglyak — September 23, 2026*  
-  Examines the regulatory blind spot surrounding low-cost autonomous bots, featuring commentary from AI safety pioneer **Professor Gary Marcus** on why probabilistic models cannot substitute for human fiduciary accountability in mission-critical transactions.
+* **[Unlicensed AI Bots vs. Human Fiduciaries: The Battle for Real Estate's Future](https://www.youtube.com/watch?v=OxksOzJAPhc)**
+  *The STATE of Real Estate Roundtable, October 21, 2026*
+  An open roundtable on autonomous AI in real estate with **Jason Haber** (ARA President), **Dmitriy Kruglyak** (Task Force Chair), **Briggs Elwell**, **Ricky Carruth** and **Eric Zollinger**. Topics include:
+    * how continuous-loop agentic AI differs from ordinary chat interfaces;
+    * why state commissioners hesitate to act against unlicensed technology companies without an explicit legislative mandate;
+    * real examples of AI contract errors, such as missed addendum credits;
+    * early legislative progress in New York State.
 
----
+![type:video](https://www.youtube.com/embed/OxksOzJAPhc)
 
-## Public Panels & Video Roundtables
+## Independent reporting and industry sources
 
-* **[Unlicensed AI Bots vs. Human Fiduciaries: The Battle for Real Estate's Future](https://www.youtube.com/watch?v=OxksOzJAPhc)**  
-  *The STATE of Real Estate Roundtable — October 21, 2026*  
-  The industry's first open roundtable debate on autonomous agentic AI in real estate, featuring **Jason Haber** (ARA President), **Dmitriy Kruglyak** (Task Force Chair), **Briggs Elwell**, **Ricky Carruth**, and **Eric Zollinger**. Topics include:
-  * How continuous-loop agentic AI differs from standard chat interfaces
-  * Why state real estate commissioners face political hesitation enforcing against non-licensee tech startups without explicit legislative mandates
-  * Real-world examples of AI contract hallucinations (such as missed addendum credits)
-  * Early bicameral legislative progress in New York State
+* **[Unlicensed AI bots are closing real estate deals, industry leader warns](https://www.inman.com/2026/11/03/rogue-ai-agents-real-estate/)**
+  *Inman, November 3, 2026.* Reports AI bots closing transactions without a licensed agent, mostly in rural markets. Industry leaders, including ARA board member Briggs Elwell, call for a licensee-in-the-loop requirement.
+* **[What brokers should know before putting AI to work](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work)**
+  *Florida Realtors, October 27, 2026.* Describes NAR's AI policy kit for brokers, which prohibits fully autonomous execution without human review and bars AI from performing licensed tasks.
+* **[NAR Responds to White House Request for Input on Artificial Intelligence Regulatory Reform](https://www.nar.realtor/washington-report/nar-responds-to-white-house-request-for-input-on-artificial-intelligence-regulatory-reform)**
+  *National Association of REALTORS®, October 29, 2025.* Sets out NAR's support for a unified federal framework for AI governance instead of differing state rules.
 
-![type:video](https://youtube.com/embed/OxksOzJAPhc)
+## Key findings across this work
 
----
-
-## Key Policy Takeaways Across Publications
-
-| Core Theme | Summary of Findings |
+| Theme | Finding |
 | :--- | :--- |
-| **State vs. Federal Jurisdiction** | Real estate licensure and fiduciary duties are governed exclusively at the state level; federal preemption efforts weaken local consumer enforcement. |
-| **Low-Hanging Fruit vs. Systemic Risk** | Policing virtual staging photos among licensed agents is an easy distraction; the deeper threat is unlicensed software entities conducting end-to-end transactions for fees. |
-| **Probabilistic Limits of AI** | Generative models guess token sequences and suffer from context deterioration, making pre-execution human licensee verification mandatory for binding contracts. |
-| **Non-Delegable Supervision** | Brokerage supervision rules must evolve for an AI-first environment so managing brokers cannot use "thin broker" structures to rubber-stamp unmonitored bots. |
+| **State vs. federal jurisdiction** | Licensing, fiduciary duties and broker supervision are governed by state law. Federal preemption of state AI rules risks weakening the commissions that enforce them. |
+| **Distraction vs. systemic risk** | Policing staging photos among licensed agents is the easy part. The larger risk is unlicensed software carrying out complete transactions for a fee. |
+| **The limits of probabilistic AI** | Generative models predict text and can lose track of context, which is why a human must verify binding contracts before they are sent. |
+| **Supervision that can't be delegated** | Supervision rules must keep up with AI, so a single license can't be used as cover for unmonitored bots. |
 
 ---
 
-*Have relevant legal research, state regulatory filings, or technical case studies to add to the public archive? Submit a pull request or open an issue on [GitHub](https://github.com).*
+*Have legal research, state regulatory filings or technical case studies to add? [Open an issue](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md) or submit a [pull request](https://github.com/dmk23/codex-praedium/pulls).*
