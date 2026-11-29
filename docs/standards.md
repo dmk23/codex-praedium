@@ -1,0 +1,157 @@
+---
+title: Technical Standard
+description: The Codex Praedium Technical Standard maps each section of the Model Act to concrete controls, a reference pre-execution gate, and a broker compliance checklist.
+---
+
+# Technical Standard
+
+**The Technical Standard turns the Model Act into controls that engineering and compliance teams can build, test and audit.** Each control (CP-1 to CP-8) cites the section of the [Model Act](legislation.md) it puts into practice. Brokerages can use it to choose vendors. Vendors can use it to show that their products comply. Regulators can use it as a reference point for what "reasonable supervision" of an AI system looks like.
+
+!!! info "Status: v0.1 Public RFC Draft"
+    The controls are vendor-neutral and technology-neutral. They say *what* a system must guarantee, not which product or architecture to use. The Technical & AI Systems Panel reviews them in public. See [Get Involved](participate.md).
+
+---
+
+## Controls
+
+| Control | Requirement | Model Act |
+| :--- | :--- | :--- |
+| **CP-1** | Identifiable licensee and consumer disclosure | [§4(a), §4(e)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| **CP-2** | Tier classification of every AI output | [§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| **CP-3** | Pre-execution gate bound to the approved content | [§4(c)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| **CP-4** | Human escalation path | [§4(d)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| **CP-5** | Tamper-evident audit record | [§6(c)](legislation.md#section-6-broker-supervision-of-ai-systems) |
+| **CP-6** | Client data confidentiality | [§5(c)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
+| **CP-7** | Fair housing monitoring | [§7](legislation.md#section-7-fair-housing-and-algorithmic-steering) |
+| **CP-8** | Written AI supervision policy | [§6(a)](legislation.md#section-6-broker-supervision-of-ai-systems) |
+
+### CP-1. Identifiable Licensee and Disclosure
+
+Every consumer-facing AI workflow carries the supervising licensee's ID and the supervising broker's ID. The system refuses to start a session without both. The disclosure is shown at or before the first substantive message, in the same channel as the conversation.
+
+**Model disclosure:**
+
+> You are communicating with an AI assistant operated by **[Brokerage name]**. Your licensed agent is **[Licensee name], license #[number]**, supervised by **[Broker name]**. The licensed agent and brokerage, not this software, are responsible to you. To speak with a person, **[reply "agent" / call number]**.
+
+### CP-2. Tier Classification
+
+Every AI output is tagged Tier 1 (informational), Tier 2 (advisory) or Tier 3 (binding) before it is released. If the classification is uncertain, the output is treated as the higher tier. Any output that contains a material term addressed to a counterparty is Tier 3.
+
+### CP-3. Pre-Execution Gate
+
+A Tier 3 output generated or modified by AI cannot leave the brokerage's systems until the supervising licensee approves it. The approval is bound to a cryptographic hash of the exact content, so any later change invalidates the approval. The reference implementation below is illustrative, and teams may implement the same guarantee in any language or workflow engine.
+
+```python
+import hashlib
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from enum import Enum
+from typing import Optional
+
+
+class Tier(Enum):
+    INFORMATIONAL = 1  # Model Act §4(b), Tier 1
+    ADVISORY = 2       # Model Act §4(b), Tier 2
+    BINDING = 3        # Model Act §4(b), Tier 3
+
+
+class GateViolation(Exception):
+    """Raised when an artifact can never be transmitted as configured."""
+
+
+def sha256(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+@dataclass(frozen=True)
+class Approval:
+    licensee_id: str
+    content_sha256: str  # hash of the exact content the licensee approved
+    approved_at: datetime
+
+
+@dataclass
+class TransactionArtifact:
+    artifact_id: str
+    content: str
+    tier: Tier
+    generated_by_ai: bool
+    supervising_licensee_id: str
+    supervising_broker_id: str
+    approval: Optional[Approval] = None
+
+
+def may_transmit(artifact: TransactionArtifact) -> bool:
+    """Pre-execution gate (Model Act §4(c); Technical Standard CP-3).
+
+    Returns True only if the artifact may leave the brokerage's systems.
+    Every call should be written to the audit log (CP-5), whatever the result.
+    """
+    if not artifact.supervising_licensee_id or not artifact.supervising_broker_id:
+        raise GateViolation("No identifiable supervising licensee and broker (§4(a)).")
+
+    if artifact.tier is not Tier.BINDING or not artifact.generated_by_ai:
+        return True  # Tiers 1-2 follow disclosure and review rules, not this gate.
+
+    approval = artifact.approval
+    if approval is None:
+        return False  # Awaiting licensee sign-off.
+    if approval.licensee_id != artifact.supervising_licensee_id:
+        raise GateViolation("Approver is not the assigned supervising licensee.")
+    if approval.content_sha256 != sha256(artifact.content):
+        return False  # Content changed after approval; a new approval is required.
+    return True
+
+
+def approve(artifact: TransactionArtifact, licensee_id: str) -> Approval:
+    """Record a licensee's approval of the artifact's current content."""
+    artifact.approval = Approval(
+        licensee_id=licensee_id,
+        content_sha256=sha256(artifact.content),
+        approved_at=datetime.now(timezone.utc),
+    )
+    return artifact.approval
+```
+
+### CP-4. Human Escalation
+
+A consumer can reach a human licensee at any point, using a stated keyword, button or phone number. Questions outside the system's configured scope are routed to a licensee instead of being answered. Escalations are logged, with time to human response.
+
+### CP-5. Audit Record
+
+For each Tier 2 and Tier 3 output, the system records:
+
+* the output ID and tier;
+* the AI output and the approved content (or their hashes);
+* the reviewing licensee;
+* the generation, approval and transmission timestamps;
+* the recipient.
+
+Records are append-only or hash-chained so that any alteration can be detected. They are kept for the retention period the state sets for transaction records.
+
+### CP-6. Client Data Confidentiality
+
+Approved vendors are contractually bound to: use client data only to provide the service; not train shared models on it without the client's informed written consent; not sell or disclose it; and maintain reasonable safeguards. The brokerage keeps these contract terms on file for each system in its AI inventory.
+
+### CP-7. Fair Housing Monitoring
+
+Systems that recommend properties, target advertising or communicate with consumers are tested before deployment, and then periodically, for outcomes that differ by protected class. Results and fixes are documented under the brokerage's AI supervision policy.
+
+### CP-8. Written AI Supervision Policy
+
+The brokerage keeps a written policy that covers the inventory, vendor due diligence, training, sampling review, complaints and error correction, and a named responsible person, as required by Model Act §6(a).
+
+---
+
+## Broker Compliance Checklist
+
+- [ ] Every consumer-facing AI workflow is assigned to a named supervising licensee (CP-1).
+- [ ] The model disclosure, or an equivalent the Commission has approved, appears at first contact (CP-1).
+- [ ] Every AI output is classified by tier, and uncertain outputs default to the higher tier (CP-2).
+- [ ] No AI-generated binding document can be sent without a content-bound licensee approval (CP-3).
+- [ ] Consumers can reach a human licensee at any time (CP-4).
+- [ ] Audit records for Tier 2 and 3 outputs are tamper-evident and kept for the state retention period (CP-5).
+- [ ] Every AI vendor contract includes the client data terms (CP-6).
+- [ ] AI systems are tested for fair housing outcomes before deployment and periodically after (CP-7).
+- [ ] A written AI supervision policy is adopted, with training records and a named owner (CP-8).
+- [ ] The engagement agreement tells clients which categories of AI are used, and at which tier (Model Act §5(b)).
