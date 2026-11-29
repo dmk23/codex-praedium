@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you adapt or reference Codex Praedium, please cite it as below."
+title: "Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard"
+version: "0.1 Public RFC Draft"
+date-released: 2026-11-30
+type: software
+authors:
+  - name: "Real Estate AI Task Force, American Real Estate Association"
+  - family-names: Kruglyak
+    given-names: Dmitriy
+license: CC0-1.0
+url: "https://realestateaitaskforce.com"
+repository-code: "https://github.com/dmk23/codex-praedium"
+keywords:
+  - real estate
+  - artificial intelligence
+  - agentic AI
+  - licensee-in-the-loop
+  - model legislation
+  - fiduciary duty
+  - broker supervision
