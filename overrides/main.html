@@ -1,6 +1,9 @@
 {% extends "base.html" %}
 
 {% block extrahead %}
+  {% if config.extra.noindex %}
+  <meta name="robots" content="noindex, nofollow">
+  {% endif %}
   {% set page_title = page.title ~ " | " ~ config.site_name if page and page.title and not page.is_homepage else config.site_name %}
   {% set page_description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
   <meta property="og:type" content="website">

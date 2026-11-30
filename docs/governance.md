@@ -71,11 +71,11 @@ Good technology policy needs people who understand how AI systems are built, wor
 
 ## Leadership and disclosures
 
-* **Chair: Dmitriy Kruglyak.** Broker/Owner of Scient Realty (San Jose, CA). Software engineer. Founder of MarketWhiffs, Inc., a social gamification platform for real estate markets. Publisher of the Real Estate Futures Blueprint. Serves without pay and is subject to the recusal policy above.
+* **Chair: Dmitriy Kruglyak.** Managing Broker of Scient Realty (San Jose, CA). Software engineer. Founder and Broker-in-Charge of MarketWhiffs, Inc., a real estate brokerage developing a social app for real estate. Publisher of the Real Estate Futures Blueprint. Author of the 2025 white papers in which the licensee-in-the-loop framework originated (see the [timeline](research.md#timeline)). Serves without pay and is subject to the recusal policy above.
 * **Institutional partner: American Real Estate Association (ARA),** led by President **Jason Haber**. [americanrea.org](https://americanrea.org)
 
 ## License and citation
 
 All framework documentation and model statutory text are released under the **[CC0-1.0 Public Domain Dedication](https://github.com/dmk23/codex-praedium/blob/main/LICENSE)**, so lawmakers, regulators and industry bodies can adopt them without permission or attribution. We ask, but do not require, that adaptations cite the source:
 
-> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://realestateaitaskforce.com.
+> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://github.com/dmk23/codex-praedium.

@@ -22,6 +22,7 @@ description: Plain-language glossary of the terms used across Codex Praedium, in
 | :--- | :--- | :--- |
 | **AI system** | Software that uses machine learning or a large language model to produce content, recommendations or actions. | [§2(a)](legislation.md#section-2-definitions) |
 | **Agentic AI system** | An AI system that acts on its own toward a goal: sending messages, filling in documents, or working with other software without a person directing each step. | [§2(b)](legislation.md#section-2-definitions) |
+| **Observe–reason–act loop** | How agentic AI works: it observes (reads an email or a listing status), reasons (plans steps), and acts (sends messages, books showings, drafts documents), then repeats. This continuous loop is what separates an agent from a chatbot that only answers questions. | Not used in statute |
 | **Operator** | Whoever deploys an AI system to consumers and controls it. That may not be the company that built it. | [§2(i)](legislation.md#section-2-definitions) |
 | **Hallucination** | When an AI system states something false with confidence, such as an addendum credit that doesn't exist. This is why binding documents need human sign-off. | Not used in statute |
 
@@ -30,6 +31,7 @@ description: Plain-language glossary of the terms used across Codex Praedium, in
 | Term | Plain-language meaning | Binding text |
 | :--- | :--- | :--- |
 | **Regulated brokerage activity** | The work that already requires a real estate license when done for others for pay: negotiating, preparing offers, advising on a specific deal, representing a party. | [§2(j)](legislation.md#section-2-definitions) |
+| **Solicitation** | Seeking out a listing or a prospective client for someone else, for example an AI voice agent that calls a homeowner and books a listing appointment. | [§2(j)(5)](legislation.md#section-2-definitions) |
 | **Compensation** | Any value received in connection with a transaction, including subscriptions, lead fees, revenue shares and monetized consumer data, not just commissions. | [§2(e)](legislation.md#section-2-definitions) |
 | **Binding transaction document** | Any offer, counteroffer, acceptance, contract, addendum or other communication that creates, changes or ends a legal obligation. | [§2(c)](legislation.md#section-2-definitions) |
 | **Material term** | Price, contingencies, earnest money, dates, credits, compensation, and other terms a regulator designates. | [§2(h)](legislation.md#section-2-definitions) |

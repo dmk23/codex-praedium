@@ -1,5 +1,5 @@
 site_name: Real Estate AI Task Force | Codex Praedium
-site_url: https://realestateaitaskforce.com/
+site_url: https://dmk23.github.io/codex-praedium/
 site_description: >-
   Codex Praedium is the open-source standard for licensee-in-the-loop AI in
   real estate: a model state act, a technical standard, and a legislative
@@ -63,6 +63,7 @@ plugins:
           - definitions.md
           - standards.md
           - faq.md
+          - use-cases.md
         About:
           - governance.md
           - research.md
@@ -96,6 +97,9 @@ validation:
   anchors: warn
 
 extra:
+  # Review mode: adds <meta name="robots" content="noindex, nofollow"> to every page.
+  # Set to false (and restore docs/CNAME and docs/robots.txt) when moving to the production domain.
+  noindex: true
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/dmk23/codex-praedium
@@ -111,8 +115,9 @@ nav:
       - Definitions: definitions.md
       - Technical Standard: standards.md
       - FAQ: faq.md
+      - Problem Use Cases: use-cases.md
   - About:
       - Governance & Leadership: governance.md
-      - Prior Work & Media: research.md
+      - Prior Work & Timeline: research.md
       - Version & Changelog: changelog.md
   - Get Involved: participate.md

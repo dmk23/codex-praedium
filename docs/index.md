@@ -13,12 +13,14 @@ description: Codex Praedium is the open standard for licensee-in-the-loop AI in 
 
 ## The problem: brokerage without a broker
 
-AI agents can now browse listings, message buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Some are already being used to close transactions without any licensed agent involved.[^bots] Their operators often rely on software terms of service to disclaim the fiduciary duty, liability and regulatory oversight that the same work would carry if a person did it.
+AI agents can now browse listings, message buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Platforms offering these services to consumers were documented and reported to state regulators as early as May 2025. Their operators often rely on software terms of service to disclaim the fiduciary duty, liability and regulatory oversight that the same work would carry if a person did it. See the anonymized [Problem Use Cases](use-cases.md).
 
 !!! warning "The regulatory gap"
     Real estate licensing is state law, enforced by state commissions. Most state statutes were written before software could negotiate. That leaves commissioners without a clear mandate to act against unlicensed AI operators before consumers are harmed.
 
 ## Our mandate: licensee-in-the-loop
+
+The licensee-in-the-loop framework was first set out in the Chair's April 17, 2025 white paper, *Real Estate AI Agents: A Regulatory Call to Action*, and it has been developed in public since then. See the [timeline](research.md#timeline).
 
 We do not seek to ban AI or restrict the tools licensed professionals use. We draw one bright, enforceable line between **software tools** and **fiduciary representation**:
 
@@ -51,6 +53,18 @@ We do not seek to ban AI or restrict the tools licensed professionals use. We dr
     ---
 
     What the Act does and doesn't cover: general AI, value estimates, agents' tools, competition.
+
+-   :material-alert-octagon: **[Problem Use Cases](use-cases.md)**
+
+    ---
+
+    Seven anonymized patterns of AI doing licensed work with no accountable licensee.
+
+-   :material-timeline-clock: **[Prior Work & Timeline](research.md)**
+
+    ---
+
+    The record of the framework since the April 2025 white paper.
 
 </div>
 
@@ -90,6 +104,5 @@ Brokerage technologists, managing brokers, attorneys, consumer advocates and fro
 
 ---
 
-*Chaired by **Dmitriy Kruglyak**, Broker/Owner of Scient Realty, software engineer, and founder of MarketWhiffs, Inc. (see the [conflict-of-interest policy](governance.md#conflict-of-interest-and-recusal-policy)), in partnership with **Jason Haber**, President of the American Real Estate Association. All source text and its full revision history are public on [GitHub](https://github.com/dmk23/codex-praedium).*
+*Chaired by **Dmitriy Kruglyak**, Managing Broker of Scient Realty, software engineer, and founder of MarketWhiffs, Inc. (see the [conflict-of-interest policy](governance.md#conflict-of-interest-and-recusal-policy)), in partnership with **Jason Haber**, President of the American Real Estate Association. All source text and its full revision history are public on [GitHub](https://github.com/dmk23/codex-praedium).*
 
-[^bots]: Nick Pipitone, ["Unlicensed AI bots are closing real estate deals, industry leader warns"](https://www.inman.com/2026/11/03/rogue-ai-agents-real-estate/), Inman, November 3, 2026.
