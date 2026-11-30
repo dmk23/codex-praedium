@@ -78,4 +78,4 @@ Good technology policy needs people who understand how AI systems are built, wor
 
 All framework documentation and model statutory text are released under the **[CC0-1.0 Public Domain Dedication](https://github.com/dmk23/codex-praedium/blob/main/LICENSE)**, so lawmakers, regulators and industry bodies can adopt them without permission or attribution. We ask, but do not require, that adaptations cite the source:
 
-> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://realestateaitaskforce.com.
+> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://github.com/dmk23/codex-praedium.

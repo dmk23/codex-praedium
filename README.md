@@ -3,7 +3,7 @@
 **The open standard for licensee-in-the-loop AI in real estate.**
 Published by the Real Estate AI Task Force, an initiative of the [American Real Estate Association](https://americanrea.org).
 
-**Read it at [realestateaitaskforce.com](https://realestateaitaskforce.com)** · Status: **v0.1 Public RFC Draft**, open for comment through January 31, 2027 · License: [CC0-1.0](LICENSE)
+**Review preview: [dmk23.github.io/codex-praedium](https://dmk23.github.io/codex-praedium/)** (not indexed; the production domain launches after team review) · Status: **v0.1 Public RFC Draft**, open for comment through January 31, 2027 · License: [CC0-1.0](LICENSE)
 
 ---
 
@@ -29,7 +29,7 @@ All contributions follow the [Code of Discourse](docs/governance.md#code-of-disc
 
 ## How to cite
 
-> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://realestateaitaskforce.com.
+> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://github.com/dmk23/codex-praedium.
 
 GitHub also offers a "Cite this repository" button, generated from [`CITATION.cff`](CITATION.cff).
 
@@ -41,7 +41,14 @@ mkdocs serve          # preview at http://127.0.0.1:8000
 mkdocs build --strict # the same check CI runs on every pull request
 ```
 
-Pushes to `main` deploy to GitHub Pages at `realestateaitaskforce.com`. The domain is pinned by [`docs/CNAME`](docs/CNAME).
+Pushes to `main` deploy to GitHub Pages at https://dmk23.github.io/codex-praedium/ in **review mode**: every page carries a `noindex, nofollow` tag and `robots.txt` disallows crawling.
+
+**Moving to the production domain** (only after the team signs off):
+
+1. Set `site_url: https://realestateaitaskforce.com/` and `extra.noindex: false` in `mkdocs.yml`.
+2. Add `docs/CNAME` containing `realestateaitaskforce.com`.
+3. Replace `docs/robots.txt` with an `Allow: /` file that points to the production sitemap.
+4. Update the preview URLs in `.github/ISSUE_TEMPLATE/` and `CITATION.cff`.
 
 ## Disclaimer
 

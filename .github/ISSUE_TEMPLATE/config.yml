@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Read the Model Act and Technical Standard
-    url: https://realestateaitaskforce.com/legislation/
+    url: https://dmk23.github.io/codex-praedium/legislation/
     about: Review the current v0.1 Public RFC Draft before you comment.
   - name: Contact the Task Force without GitHub
     url: https://americanrea.org

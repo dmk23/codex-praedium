@@ -31,4 +31,4 @@ assignees: []
 *List any employer, ownership, or advisory role in a brokerage, technology vendor, or trade association that could be affected by the standard.*
 
 
-- [ ] I agree to follow the [Code of Discourse](https://realestateaitaskforce.com/governance/#code-of-discourse).
+- [ ] I agree to follow the [Code of Discourse](https://dmk23.github.io/codex-praedium/governance/#code-of-discourse).
