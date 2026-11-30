@@ -1,11 +1,26 @@
 site_name: Real Estate AI Task Force | Codex Praedium
-site_url: https://RealEstateAITaskForce.com
-site_description: Open-source governance standards and model state legislation for licensee-in-the-loop AI oversight in real estate.
+site_url: https://realestateaitaskforce.com/
+site_description: >-
+  Codex Praedium is the open-source standard for licensee-in-the-loop AI in
+  real estate: a model state act, a technical standard, and a legislative
+  litmus test from the Real Estate AI Task Force, an initiative of the
+  American Real Estate Association.
+site_author: Real Estate AI Task Force
 repo_url: https://github.com/dmk23/codex-praedium
 repo_name: dmk23/codex-praedium
+edit_uri: edit/main/docs/
+copyright: >-
+  Codex Praedium v0.1 Public RFC Draft · Released under CC0-1.0 ·
+  Model language for discussion, not legal advice.
 
 theme:
   name: material
+  custom_dir: overrides
+  language: en
+  icon:
+    logo: material/scale-balance
+    repo: fontawesome/brands/github
+  favicon: assets/favicon.svg
   palette:
     - scheme: default
       primary: indigo
@@ -20,36 +35,84 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
   features:
+    - announce.dismiss
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
     - navigation.top
+    - navigation.footer
+    - toc.follow
     - search.suggest
     - search.highlight
     - content.code.copy
 
-plugins:                   # Top-level key (same indentation as 'theme')
-  - search                 # Always include 'search' when defining 'plugins'
+plugins:
+  - search
   - mkdocs-video
   - llmstxt:
+      markdown_description: >-
+        Codex Praedium is the Real Estate AI Task Force's open-source standard
+        for licensee-in-the-loop oversight of AI in real estate brokerage. It
+        contains the model Fiduciary AI Accountability Act, a technical
+        standard of controls for brokerages and vendors, and the 3-Point
+        Legislative Litmus Test. The current version is a v0.1 Public RFC Draft.
       sections:
-        Documentation:
+        The Standard:
           - index.md
-          - "*.md"
-          - "**/*.md"
-          
+          - legislation.md
+          - definitions.md
+          - standards.md
+          - faq.md
+        About:
+          - governance.md
+          - research.md
+          - changelog.md
+          - participate.md
+
 markdown_extensions:
+  - abbr
   - admonition
-  - pymdownx.details
-  - pymdownx.superfences
   - attr_list
+  - footnotes
   - md_in_html
   - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/dmk23/codex-praedium
+      name: Codex Praedium on GitHub
+    - icon: material/domain
+      link: https://americanrea.org
+      name: American Real Estate Association
 
 nav:
   - Overview: index.md
-  - Model Legislation: legislation.md
-  - Governance & Ethics: governance.md
-  - Prior Work & Media: research.md
+  - The Standard:
+      - Model Act: legislation.md
+      - Definitions: definitions.md
+      - Technical Standard: standards.md
+      - FAQ: faq.md
+  - About:
+      - Governance & Leadership: governance.md
+      - Prior Work & Media: research.md
+      - Version & Changelog: changelog.md
   - Get Involved: participate.md
-

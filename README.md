@@ -1,10 +1,48 @@
-# codex-praedium
-Open-source governance standards and best practices for state-level AI regulation in real estate, built around licensee-in-the-loop oversight, fiduciary compliance, and broker supervision.
+# Codex Praedium
 
-# purpose
+**The open standard for licensee-in-the-loop AI in real estate.**
+Published by the Real Estate AI Task Force, an initiative of the [American Real Estate Association](https://americanrea.org).
 
-Codex Praedium (Latin: "Code of Real Property") is an open-source framework of best practices, compliance checklists, and architectural patterns for deploying AI in regulated real estate brokerage environments.
+**Read it at [realestateaitaskforce.com](https://realestateaitaskforce.com)** · Status: **v0.1 Public RFC Draft**, open for comment through January 31, 2027 · License: [CC0-1.0](LICENSE)
 
-Designed around state-level real estate commission standards, this repository establishes practical guardrails for keeping a licensee-in-the-loop—ensuring that automated workflows respect fiduciary duties, fair housing laws, advertising rules, and broker supervision requirements.
+---
 
-Codex Praedium provides reference architectures, compliance guardrails, and operational standards for building AI tools in the real estate industry. Focused on state-level regulatory compliance, it helps engineering and brokerage teams enforce licensee-in-the-loop verification, auditability, and statutory supervision across AI-assisted transactions.
+## What it is
+
+Codex Praedium (Latin for "Code of Real Property") sets one rule for AI in real estate: **software may assist in a transaction, but it may not replace a state-licensed human fiduciary.** The standard has three parts:
+
+| Component | What it does | Source |
+| :--- | :--- | :--- |
+| **Model Act** | The Fiduciary AI Accountability Act: ten sections of model state legislation covering licensing, tiered licensee-in-the-loop oversight, fiduciary duties, broker supervision, fair housing and enforcement. | [`docs/legislation.md`](docs/legislation.md) |
+| **Technical Standard** | Eight vendor-neutral controls (CP-1 to CP-8), a reference pre-execution gate and a broker compliance checklist. | [`docs/standards.md`](docs/standards.md) |
+| **3-Point Legislative Litmus Test** | Three benchmarks for evaluating any state AI bill: Identifiable Fiduciary, Pre-Execution Human Sign-Off, Direct Enforcement Teeth. | [`docs/index.md`](docs/index.md) |
+
+Supporting pages: [Definitions](docs/definitions.md) · [FAQ](docs/faq.md) · [Governance & Leadership](docs/governance.md) · [Prior Work & Media](docs/research.md) · [Version & Changelog](docs/changelog.md) · [Get Involved](docs/participate.md)
+
+## How to contribute
+
+* **Comment on the draft:** [open an RFC](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md) using the structured template.
+* **Join an advisory track:** [submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md).
+* **Propose exact wording:** open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+All contributions follow the [Code of Discourse](docs/governance.md#code-of-discourse): consumer protection over protectionism, vendor neutrality, and keeping marketing topics separate.
+
+## How to cite
+
+> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://realestateaitaskforce.com.
+
+GitHub also offers a "Cite this repository" button, generated from [`CITATION.cff`](CITATION.cff).
+
+## Building the site locally
+
+```bash
+pip install -r requirements.txt
+mkdocs serve          # preview at http://127.0.0.1:8000
+mkdocs build --strict # the same check CI runs on every pull request
+```
+
+Pushes to `main` deploy to GitHub Pages at `realestateaitaskforce.com`. The domain is pinned by [`docs/CNAME`](docs/CNAME).
+
+## Disclaimer
+
+Codex Praedium is model language for public discussion. It is not legal advice. Any bill or brokerage policy based on it should be reviewed by counsel licensed in the relevant state.

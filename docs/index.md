@@ -1,67 +1,95 @@
-#### Real Estate AI Task Force
+---
+description: Codex Praedium is the open standard for licensee-in-the-loop AI in real estate, with a model state act, a technical standard and a legislative litmus test from the Real Estate AI Task Force.
+---
 
-#### *Codex Praedium: Open-Source Governance & Statutory Standards for Agentic AI*
+# Real Estate AI Task Force: Codex Praedium
 
-**Consumer protection requires a fiduciary in the loop.**
-An initiative of the **American Real Estate Association (ARA)**, the Real Estate AI Task Force builds enforceable, state-level statutory frameworks and technical standards to ensure autonomous AI systems never replace human fiduciary accountability in real estate transactions. 
+## The open standard for AI accountability in real estate
 
-[Review Model Legislation](legislation.md){ .md-button .md-button--primary }
-[Join the Task Force](participate.md){ .md-button } 
+**Consumer protection requires a fiduciary in the loop.** The Real Estate AI Task Force, an initiative of the **American Real Estate Association (ARA)**, publishes Codex Praedium. It is an open, state-level standard that keeps a licensed human professional accountable whenever AI does the work of a real estate licensee.
 
-#### The Systemic Challenge: Autonomous Bots Without Accountability
+[Read the Model Act](legislation.md){ .md-button .md-button--primary }
+[Comment on the Draft](participate.md){ .md-button }
 
-Real estate is entering the era of **Agentic AI**—autonomous software systems capable of browsing listings, communicating with buyers and sellers, negotiating terms, and generating binding contracts in continuous loops without human intervention. 
+## The problem: brokerage without a broker
 
-Across multiple states, unlicensed software operators and thin-broker platforms are already deploying autonomous bots to perform regulated brokerage activities for compensation—hiding behind software *Terms of Service* while disclaiming all fiduciary duty, legal liability, and regulatory oversight. 
+AI agents can now browse listings, message buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Some are already being used to close transactions without any licensed agent involved.[^bots] Their operators often rely on software terms of service to disclaim the fiduciary duty, liability and regulatory oversight that the same work would carry if a person did it.
 
-!!! warning "The Regulatory Vacuum"
-Real estate licensing lives in state capitals, not Washington, D.C. While legacy trade institutions remain paralyzed by internal bureaucracy or focused on federal preemption, state real estate commissioners lack clear statutory mandates and enforcement teeth to stop unlicensed autonomous platforms before consumer harm becomes widespread. 
+!!! warning "The regulatory gap"
+    Real estate licensing is state law, enforced by state commissions. Most state statutes were written before software could negotiate. That leaves commissioners without a clear mandate to act against unlicensed AI operators before consumers are harmed.
 
-#### Our Mandate: Licensee-in-the-Loop
+## Our mandate: licensee-in-the-loop
 
-We do not seek to ban AI innovation or restrict legitimate productivity tools used by licensed professionals. Instead, we draw a bright, enforceable legal line between **software tools** and **fiduciary representation**: 
+We do not seek to ban AI or restrict the tools licensed professionals use. We draw one bright, enforceable line between **software tools** and **fiduciary representation**:
 
-> **The Fiduciary Mandate:** Whenever an automated or agentic AI system performs regulated real estate brokerage activity—including drafting offers, negotiating terms, or advising consumers on property transactions—it must operate under the direct, identifiable supervision of a state-licensed human professional who reviews, signs off on, and retains full fiduciary accountability for the outcome. 
+> **The Fiduciary Mandate:** Whenever an AI system performs regulated real estate brokerage activity, such as preparing offers, negotiating terms or advising a consumer on a specific transaction, it must operate under the supervision of a named, state-licensed professional. That professional reviews the AI's work, signs off before anything binding is sent, and keeps full fiduciary accountability for the outcome.
 
-#### Why Open-Source Governance?
+## The standard at a glance
 
-For decades, real estate policy has been drafted behind closed doors by insulated committees—resulting in reactive compromises, technical blind spots, and unworkable mandates. 
+<div class="grid cards" markdown>
 
-**Codex Praedium** (*Code of Real Property*) replaces secret committees with an **Open-Core Policy Model**: 
+-   :material-gavel: **[Model Act](legislation.md)**
 
-* **Radical Transparency:** Every draft of our model legislation, technical checkpoint, and public comment is published openly on GitHub and reviewed in public forums.
-* **Cross-Disciplinary Rigor:** We unite brokerage CTOs, AI engineers, managing brokers, real estate attorneys, and frontline practitioners so statutes work both in the courtroom and in production code.
-* **Strict Vendor Neutrality:** Governed by an ironclad [Vendor Neutrality Firewall](governance.md#vendor-neutrality-conflict-firewall), our standards apply equally to traditional brokerages, virtual firms, teams, and digital platforms—with zero proprietary carve-outs.
+    ---
 
-#### The 3-Point Legislative Litmus Test
+    The Fiduciary AI Accountability Act: ten sections of model state legislation, ready for adaptation by legislative counsel.
 
-We welcome collaboration with any lawmaker, state regulator, or industry association. We evaluate all proposed state AI legislation against three objective benchmarks: 
+-   :material-shield-check: **[Technical Standard](standards.md)**
 
-| \# | Benchmark | Core Requirement | Why It Matters
-| --- | --- | --- | --- |
-| ****1**** | ****Identifiable Fiduciary**** | Requires a named, state-licensed human professional to be clearly disclosed to the consumer for any automated transaction workflow. | Eliminates "black-box" anonymity so consumers always know who owes them loyalty and care.
-| ****2**** | ****Pre-Execution Human Sign-Off**** | Mandates human licensee review and approval *before* any offer, counteroffer, or binding contractual term is transmitted. | Prevents probabilistic AI hallucinations or missed addenda from binding consumers to costly errors.
-| ****3**** | ****Direct Enforcement Teeth**** | Empowers state real estate commissioners to investigate, fine, and enjoin *unlicensed* software operators—not just police existing agents. | Stops regulatory deflection where agencies only audit licensed brokers while ignoring illegal tech startups.
+    ---
 
-#### Statehouse Momentum & Rollout
+    Eight vendor-neutral controls, a reference pre-execution gate and a broker compliance checklist.
 
-Unlike traditional committees that spend years "monitoring trends," our model statutory language is actively advancing in state capitals: 
+-   :material-book-open-variant: **[Definitions](definitions.md)**
 
-* **New York:** Bicameral draft legislation under active review by State Senate and Assembly sponsors ahead of the upcoming legislative session.
-* **Florida & Maryland:** Model statutory language circulating with state legislators and policy advisors.
-* **California & Texas:** Active gap-analysis and stakeholder recruitment targeting high-volume middle markets and broker supervision reform.
+    ---
 
-[Explore the Full Statutory Framework →](legislation.md) 
+    Plain-language meanings for every term the standard uses.
 
-#### How to Get Involved
+-   :material-frequently-asked-questions: **[FAQ](faq.md)**
 
-Whether you are a brokerage architect, a managing broker, a state policy leader, or a frontline agent, there is a dedicated track for your expertise: 
+    ---
 
-* **Engineering & PropTech Leaders:** Join the *Technical & AI Systems Panel* to stress-test human-in-the-loop checkpoints and audit-log definitions.
-* **Managing Brokers & Counsel:** Join the *Operations & Supervision Panel* to ensure compliance standards scale cleanly across independent and national firms.
-* **State Policy Chairs:** Lead legislative briefings and commissioner outreach in your state capital.
-* **All Practitioners & Consumers:** Submit real-world edge cases and line-by-line feedback through our open [Public RFC Portal](participate.md).
+    What the Act does and doesn't cover: general AI, value estimates, agents' tools, competition.
 
-[View Contributor Tracks & Onboarding Rules →](participate.md) 
+</div>
 
-*Chaired by **Dmitriy Kruglyak** (Managing Broker & Software Engineer) in partnership with **Jason Haber** (President, American Real Estate Association). View source repository and commit history on [GitHub](/goto?url=CAESXwHEIkXXjE2lzGv7R8IEfdINxYrIfeC6FL3cDrTNZp53y5Zl4LGA1EjI21MZyJvu6vK8bUa_Yop2H94pOXbsibLHGICEMxfEnN-6RyLLgB2r8FRk5HhE5Wy_PKQ6em9P).*
+## The 3-Point Legislative Litmus Test
+
+We work with any lawmaker, regulator or association, and we evaluate every proposed state AI bill against three objective benchmarks:
+
+| # | Benchmark | Core requirement | Why it matters |
+| :--- | :--- | :--- | :--- |
+| **1** | **Identifiable Fiduciary** | A named, state-licensed professional is disclosed to the consumer for any AI workflow that performs brokerage activity. | Consumers always know who owes them loyalty and care. |
+| **2** | **Pre-Execution Human Sign-Off** | A licensee reviews and approves any offer, counteroffer or binding term *before* it is sent. | An AI error or a missed addendum can't bind a consumer to a costly mistake. |
+| **3** | **Direct Enforcement Teeth** | State commissions can investigate, fine and enjoin *unlicensed* operators, not only discipline existing licensees. | The law reaches whoever does the work, licensed or not. |
+
+The [Model Act](legislation.md) is drafted to meet all three.
+
+## Statehouse rollout
+
+Real estate licensing is state law, so the Task Force works state by state:
+
+| State | Status | Focus |
+| :--- | :--- | :--- |
+| **New York** | Draft legislation in review | Under review with sponsoring offices in the State Senate and Assembly ahead of the upcoming session. Sponsors will be announced at introduction. |
+| **Florida** | Legislative outreach | Model language shared with legislators and policy advisors. Focus on clear enforcement authority over unlicensed AI operators. |
+| **Maryland** | Policy advisor review | Adapting the definitions and disclosures for oversight by the state real estate commission. |
+| **California** | Gap analysis | Building on the state's existing disclosure rules for digitally altered listing images, with fiduciary accountability and broker supervision standards. |
+| **Texas** | Stakeholder recruitment | Recruiting brokerage technology leads and state policy chairs in high-growth metro markets. |
+
+## An open hand to the whole industry
+
+This standard belongs to everyone who holds a license. We invite the National Association of REALTORS®, the California Association of REALTORS®, every state and local association, every MLS and every brokerage to adopt the Litmus Test, comment on the Model Act or co-sponsor it in their state. Contributors are credited in the public record. [Read the open invitation →](participate.md#an-open-invitation-to-industry-associations)
+
+## Get involved
+
+Brokerage technologists, managing brokers, attorneys, consumer advocates and frontline agents each have a dedicated track. Every draft is open for line-by-line public comment through **January 31, 2027**.
+
+[View contributor tracks and the RFC process →](participate.md)
+
+---
+
+*Chaired by **Dmitriy Kruglyak**, Broker/Owner of Scient Realty, software engineer, and founder of MarketWhiffs, Inc. (see the [conflict-of-interest policy](governance.md#conflict-of-interest-and-recusal-policy)), in partnership with **Jason Haber**, President of the American Real Estate Association. All source text and its full revision history are public on [GitHub](https://github.com/dmk23/codex-praedium).*
+
+[^bots]: Nick Pipitone, ["Unlicensed AI bots are closing real estate deals, industry leader warns"](https://www.inman.com/2026/11/03/rogue-ai-agents-real-estate/), Inman, November 3, 2026.

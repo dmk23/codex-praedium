@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the Model Act and Technical Standard
+    url: https://realestateaitaskforce.com/legislation/
+    about: Review the current v0.1 Public RFC Draft before you comment.
+  - name: Contact the Task Force without GitHub
+    url: https://americanrea.org
+    about: Legislative staff, regulators, and practitioners who do not use GitHub can reach the Task Force through the American Real Estate Association.

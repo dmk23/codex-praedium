@@ -1,47 +1,60 @@
+---
+title: Get Involved
+description: Join the Real Estate AI Task Force. Choose an advisory track, submit public RFC feedback on the Model Act and Technical Standard, or take up the open invitation to industry associations.
+---
+
 # Get Involved
 
-The **Real Estate AI Task Force** operates as an open-source policy coalition. Rather than relying on closed-door committees or outside consultants, we invite frontline practitioners, technologists, managing brokers, attorneys, and consumer advocates to contribute directly to our statutory frameworks and technical standards.
+**Codex Praedium is written by the people who will have to live with it.** Frontline agents, managing brokers, engineers, attorneys and consumer advocates contribute directly to the Model Act and Technical Standard. The v0.1 Public RFC Draft is open for comment through **January 31, 2027**.
 
----
+## Choose your contributor track
 
-## Choose Your Contributor Track
+Anyone can comment through the [public RFC process](#submit-public-feedback-rfc-process). Specialists can also join one of four [advisory tracks](governance.md#advisory-tracks):
 
-To ensure productive collaboration without bureaucratic gridlock, participation is organized into four specialized tracks:
-
-| Contributor Track | Who Should Join | Core Responsibilities | How to Apply / Participate |
+| Track | Who should join | What you'll do | How to join |
 | :--- | :--- | :--- | :--- |
-| **1. Technical & AI Systems Panel** | Brokerage CTOs, ML engineers, software architects, and PropTech builders. | Stress-test human-in-the-loop checkpoints, audit-log standards, API boundaries, and technical definitions so laws work cleanly in production code. | Open a **Technical Panel Nomination** via [GitHub Issues](https://github.com) or submit a technical RFC. |
-| **2. Brokerage Operations & Supervision Panel** | Managing brokers, compliance officers, and risk managers across independent and national firms. | Evaluate broker supervision feasibility across varying firm sizes and prevent loopholes for unmonitored "thin-broker" models. | Submit a **Brokerage Panel Inquiry** via [GitHub Issues](https://github.com). |
-| **3. State Legislative & Legal Track** | Real estate attorneys, former state regulators, and ARA State Policy Chairs (priority: CA, NY, FL, TX). | Adapt model statutory text to state-specific real estate codes, brief lawmakers, and coordinate with state real estate commissioners. | Coordinate through ARA State Leadership or open a **State Chapter Proposal** on [GitHub](https://github.com). |
-| **4. Public Request for Comments (RFC) Forum** | All licensed agents, consumers, housing advocates, and industry observers. | Report real-world examples of unlicensed AI bots, submit contract edge cases, and provide line-by-line feedback on public drafts. | Submit directly via our open [Public RFC Portal](https://github.com). |
+| **Technical & AI Systems** | Brokerage CTOs, ML engineers, software architects, PropTech builders | Test the controls in the Technical Standard (sign-off gates, audit records, data terms) so the law works in production code. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
+| **Brokerage Operations & Supervision** | Managing brokers, compliance officers, risk managers | Make sure the supervision and AI-policy duties work for firms of every size, and close "thin-broker" loopholes. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
+| **State Legislative & Legal** | Real estate attorneys, former regulators, ARA State Policy Chairs (NY, FL, MD, CA, TX first) | Adapt the Model Act to state codes, brief lawmakers, and work with real estate commissions. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
+| **Consumer & Fiduciary Advocacy** | Consumer protection advocates, housing policy analysts, fair housing experts | Assess risks for buyers, sellers and tenants, including data confidentiality and algorithmic steering. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
 
----
+You don't need an association title or your association's endorsement to take part. Individual licensees, local board leaders and MLS staff are welcome in every track.
 
-## How to Submit Public Feedback (RFC Process)
+## Submit public feedback (RFC process)
 
-Every draft of our model legislation and technical compliance standards is open for public review on GitHub:
+1. **Read the draft.** Start with the [Model Act](legislation.md) and the [Technical Standard](standards.md). The [FAQ](faq.md) explains what is and isn't covered.
+2. **Pick one specific issue.** It might be a definition, a section, a control, a technical edge case, or a documented case of consumer harm.
+3. **Open a structured RFC.** [Submit RFC feedback on GitHub](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md). The form asks for:
+    * **Jurisdiction and context:** which state law or brokerage workflow is affected.
+    * **Consumer or fiduciary risk:** what harm occurs if the gap is left open.
+    * **Proposed amendment:** the exact wording or technical rule you recommend.
+4. **Follow the decision.** Each RFC gets a public decision and rationale under the [decision process](governance.md#how-decisions-are-made). You can also propose wording directly as a [pull request](https://github.com/dmk23/codex-praedium/pulls).
 
-1. **Review the Active Drafts:** Read the current statutory principles and checkpoints on the [Model Legislation](legislation.md) page.
-2. **Identify a Specific Issue:** Focus your submission on a concrete statutory definition, technical edge case, or documented consumer harm scenario.
-3. **Open a Structured RFC Issue:** Visit the [Codex Praedium Issues Portal](https://github.com), tag your submission with `RFC-Feedback`, and include:
-   * **Jurisdiction / Context:** Which state law or brokerage workflow is affected.
-   * **Consumer or Fiduciary Risk:** What harm occurs if the gap is left unaddressed.
-   * **Proposed Amendment:** Specific language or technical guardrail you recommend.
+!!! tip "Not on GitHub?"
+    Legislative staff, regulators and practitioners who don't use GitHub can reach the Task Force through the [American Real Estate Association](https://americanrea.org). Submissions made that way are posted to the public RFC record with the author's permission.
 
-> **Attribution & Confidentiality Options:** Public RFC submissions are archived transparently on GitHub. For enterprise engineering leaders or compliance officers joining our **Advisory Panels**, participation is available under **Chatham House Rule** (optional attribution) to respect corporate communications policies.
+> **Attribution:** Public RFC submissions are archived openly. Advisory-track members may take part under the **Chatham House Rule** (their remarks used but not attributed). Every change to the text is public either way. See the [transparency rules](governance.md#transparency-rules).
 
----
+## Community rules of engagement
 
-## Community Rules of Engagement
+All contributors follow the [Code of Discourse](governance.md#code-of-discourse):
 
-To maintain credibility with state legislators, attorneys general, and regulatory boards, all contributors must abide by our [Code of Discourse](governance.md#rules-of-engagement-code-of-discourse):
+* **Anchor in consumer protection.** Frame arguments around fiduciary duty, legal accountability and public safety, never fee protection or limits on competition.
+* **No vendor pitching.** Task Force channels are non-commercial. Promoting, demoing or seeking leads for products is prohibited.
+* **Keep marketing separate.** Virtual staging disclosures, listing-copy prompts and everyday agent AI tools belong in practitioner forums, not in statutory drafting.
 
-* **Anchor in Consumer Protection:** Frame all arguments around fiduciary duty, legal accountability, and public safety—never commission protectionism or anti-competitive restrictions.
-* **Zero Vendor Pitching:** Task Force forums and working groups are strictly non-commercial. Promoting, demoing, or soliciting leads for proprietary software products is prohibited.
-* **Keep Marketing Separate:** Discussions regarding virtual staging disclosures, listing copy prompts, or everyday agent AI tools belong in general practitioner forums rather than statutory drafting tracks.
+## An open invitation to industry associations
 
----
+**The Task Force invites the National Association of REALTORS®, the California Association of REALTORS®, every state and local association, and every MLS to help finish this standard.**
 
-## Institutional & Association Collaboration
+On the core principle we already agree. NAR's own AI policy kit for brokers states that "fully autonomous execution without human review is prohibited" and that AI cannot perform tasks requiring a real estate license.[^nar-kit] The next step is to make that principle state law, enforceable against every operator, including the ones outside any association's code of ethics.
 
-We welcome formal collaboration with state and local real estate associations, MLS organizations, and consumer protection groups. If your organization is drafting or evaluating state-level AI legislation, use our [3-Point Legislative Litmus Test](index.md#the-3-point-legislative-litmus-test) as a shared baseline or open a collaborative working thread on [GitHub](https://github.com).
+We ask each association to do any of the following:
+
+1. **Adopt the [3-Point Legislative Litmus Test](index.md#the-3-point-legislative-litmus-test)** as a shared benchmark for AI bills in its state.
+2. **Comment on, amend or co-sponsor the [Model Act](legislation.md)** in its state capital.
+3. **Name a liaison** to any of the four advisory tracks.
+
+Every association that takes part is credited in the public record. Invitations extended and responses received are logged in the [Version & Changelog](changelog.md), so members can see where their organizations stand. To start a formal collaboration, open a thread on [GitHub](https://github.com/dmk23/codex-praedium/issues) or contact the Task Force through [ARA](https://americanrea.org).
+
+[^nar-kit]: Sharon Love-Bates, ["What brokers should know before putting AI to work"](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work), Florida Realtors, October 27, 2026.
