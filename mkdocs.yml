@@ -63,6 +63,7 @@ plugins:
           - definitions.md
           - standards.md
           - faq.md
+          - use-cases.md
         About:
           - governance.md
           - research.md
@@ -114,8 +115,9 @@ nav:
       - Definitions: definitions.md
       - Technical Standard: standards.md
       - FAQ: faq.md
+      - Problem Use Cases: use-cases.md
   - About:
       - Governance & Leadership: governance.md
-      - Prior Work & Media: research.md
+      - Prior Work & Timeline: research.md
       - Version & Changelog: changelog.md
   - Get Involved: participate.md
