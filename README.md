@@ -9,7 +9,7 @@ Published by the Real Estate AI Task Force, an initiative of the [American Real 
 
 ## What it is
 
-Codex Praedium (Latin for "Code of Real Property") sets one rule for AI in real estate: **software may assist in a transaction, but it may not replace a state-licensed human fiduciary.** The standard has three parts:
+Codex Praedium (Latin for "Code of Real Property") sets one rule for AI in real estate: **software may assist in a transaction, but it may not replace a state-licensed human fiduciary.** The framework was first set out in the Chair's April 17, 2025 white paper ([PDF](https://joinrefb.com/api/v1/file/2a92f2be-f789-4eff-af39-b2fa1d30cd49.pdf)). See the [timeline](docs/research.md#timeline). The standard has three parts:
 
 | Component | What it does | Source |
 | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ Codex Praedium (Latin for "Code of Real Property") sets one rule for AI in real 
 | **Technical Standard** | Eight vendor-neutral controls (CP-1 to CP-8), a reference pre-execution gate and a broker compliance checklist. | [`docs/standards.md`](docs/standards.md) |
 | **3-Point Legislative Litmus Test** | Three benchmarks for evaluating any state AI bill: Identifiable Fiduciary, Pre-Execution Human Sign-Off, Direct Enforcement Teeth. | [`docs/index.md`](docs/index.md) |
 
-Supporting pages: [Definitions](docs/definitions.md) · [FAQ](docs/faq.md) · [Governance & Leadership](docs/governance.md) · [Prior Work & Media](docs/research.md) · [Version & Changelog](docs/changelog.md) · [Get Involved](docs/participate.md)
+Supporting pages: [Definitions](docs/definitions.md) · [FAQ](docs/faq.md) · [Governance & Leadership](docs/governance.md) · [Problem Use Cases](docs/use-cases.md) · [Prior Work & Timeline](docs/research.md) · [Version & Changelog](docs/changelog.md) · [Get Involved](docs/participate.md)
 
 ## How to contribute
 

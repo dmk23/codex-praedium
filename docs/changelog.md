@@ -11,6 +11,7 @@ description: Version history of Codex Praedium, the public comment window, and t
 
 | Version | Date | Summary |
 | :--- | :--- | :--- |
+| **v0.1 review update** | November 30, 2026 | Added [Problem Use Cases](use-cases.md) (seven anonymized patterns) and a dated [Prior Work & Timeline](research.md#timeline) going back to the April 2025 white paper. Model Act additions from the white papers: solicitation as regulated activity, function over labels, limits on clauses that block consumer remedies, agency disclosures, recovery-fund access, and a self-help clarification. Site served in non-indexed review mode at the GitHub Pages preview URL. |
 | **v0.1 Public RFC Draft** | November 2026 | First public release for comment. Ten-section [Model Act](legislation.md), [Technical Standard](standards.md) controls CP-1 to CP-8, [Definitions](definitions.md), [FAQ](faq.md), and the published governance and conflict-of-interest policy. |
 
 ## Roadmap

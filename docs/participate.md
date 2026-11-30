@@ -55,6 +55,8 @@ We ask each association to do any of the following:
 2. **Comment on, amend or co-sponsor the [Model Act](legislation.md)** in its state capital.
 3. **Name a liaison** to any of the four advisory tracks.
 
-Every association that takes part is credited in the public record. Invitations extended and responses received are logged in the [Version & Changelog](changelog.md), so members can see where their organizations stand. To start a formal collaboration, open a thread on [GitHub](https://github.com/dmk23/codex-praedium/issues) or contact the Task Force through [ARA](https://americanrea.org).
+We extend the same invitation to state real estate commissions and to the Association of Real Estate License Law Officials (ARELLO): review the Model Act and tell us where it would need to change to work with your enforcement tools.
+
+Every association that takes part is credited in the public record. Our past disagreements with C.A.R. and NAR are documented factually in the [timeline](research.md#engagement-with-car-and-nar). They are no obstacle to working together now. Invitations extended and responses received are logged in the [Version & Changelog](changelog.md), so members can see where their organizations stand. To start a formal collaboration, open a thread on [GitHub](https://github.com/dmk23/codex-praedium/issues) or contact the Task Force through [ARA](https://americanrea.org).
 
 [^nar-kit]: Sharon Love-Bates, ["What brokers should know before putting AI to work"](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work), Florida Realtors, October 27, 2026.
