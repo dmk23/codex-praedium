@@ -3,6 +3,6 @@ contact_links:
   - name: Read the Model Act and Technical Standard
     url: https://dmk23.github.io/codex-praedium/legislation/
     about: Review the current v0.1 Public RFC Draft before you comment.
-  - name: Contact the Task Force without GitHub
-    url: https://americanrea.org
-    about: Legislative staff, regulators, and practitioners who do not use GitHub can reach the Task Force through the American Real Estate Association.
+  - name: Take part without GitHub
+    url: https://dmk23.github.io/codex-praedium/participate/#sign-up
+    about: Sign up for town halls and workgroups. The Task Force files your input as public issues for you.

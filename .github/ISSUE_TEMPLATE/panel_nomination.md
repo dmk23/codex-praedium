@@ -1,12 +1,12 @@
 ---
 name: Advisory Panel Nomination
-about: Nominate yourself or a colleague for one of the four Tier 2 Advisory Tracks.
+about: Nominate yourself or a colleague for one of the five Tier 2 Advisory Tracks.
 title: "[Panel]: "
 labels: ["Panel-Nomination"]
 assignees: []
 ---
 
-> Nominations are reviewed by the Core Drafting Committee. You may ask for your panel participation to be **unattributed** under the Chatham House Rule. If you do, post only your track and a short public summary here, and send identifying details through the American Real Estate Association at https://americanrea.org.
+> Nominations are reviewed by the Core Drafting Committee. You may ask for your panel participation to be **unattributed** under the Chatham House Rule. If you do, post only your track and a short public summary here, and send identifying details through the sign-up form at https://dmk23.github.io/codex-praedium/participate/#sign-up.
 
 ### 1. Track
 
@@ -14,6 +14,7 @@ assignees: []
 - [ ] Brokerage Operations & Supervision
 - [ ] State Legislative & Legal
 - [ ] Consumer & Fiduciary Advocacy
+- [ ] Frontline Practitioners & End Users
 
 ### 2. Nominee
 
