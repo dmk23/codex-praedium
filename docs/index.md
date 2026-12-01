@@ -8,12 +8,15 @@ description: Codex Praedium is the open standard for licensee-in-the-loop AI in 
 
 **Consumer protection requires a fiduciary in the loop.** The Real Estate AI Task Force, an initiative of the **American Real Estate Association (ARA)**, publishes Codex Praedium. It is an open, state-level standard that keeps a licensed human professional accountable whenever AI does the work of a real estate licensee.
 
-[Read the Model Act](legislation.md){ .md-button .md-button--primary }
-[Comment on the Draft](participate.md){ .md-button }
+[Download the 1-Page Legislative Brief (PDF)](assets/downloads/legislative-executive-brief.pdf){ .md-button .md-button--primary }
+[Read the Bill Memo](bill-memo.md){ .md-button }
+[Sign Up to Participate](participate.md#sign-up){ .md-button }
+
+New here? The [one-page briefs](briefs.md) summarize the whole site for legislators, practitioners, MLSs and consumers.
 
 ## The problem: brokerage without a broker
 
-AI agents can now browse listings, message buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Platforms offering these services to consumers were documented and reported to state regulators as early as May 2025. Their operators often rely on software terms of service to disclaim the fiduciary duty, liability and regulatory oversight that the same work would carry if a person did it. See the anonymized [Problem Use Cases](use-cases.md).
+AI agents can now browse listings, message buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Platforms offering these services to consumers were documented and reported to state regulators as early as May 2025. Their operators often rely on software terms of service to disclaim the fiduciary duty, liability and regulatory oversight that the same work would carry if a person did it. See the anonymized [Operator Use Cases](operator-use-cases.md) and [Consumer Use Cases](consumer-use-cases.md), and [why waiting is not an option](why-act-now.md).
 
 !!! warning "The regulatory gap"
     Real estate licensing is state law, enforced by state commissions. Most state statutes were written before software could negotiate. That leaves commissioners without a clear mandate to act against unlicensed AI operators before consumers are harmed.
@@ -30,41 +33,53 @@ We do not seek to ban AI or restrict the tools licensed professionals use. We dr
 
 <div class="grid cards" markdown>
 
+-   :material-file-document-edit: **[Bill Memo](bill-memo.md)**
+
+    ---
+
+    The problem and the statutory remedy, in the format legislative staff use. Start here.
+
 -   :material-gavel: **[Model Act](legislation.md)**
 
     ---
 
-    The Fiduciary AI Accountability Act: ten sections of model state legislation, ready for adaptation by legislative counsel.
+    A conceptual reference framework that every state adapts to its own law. It is not a bill to copy.
+
+-   :material-map-marker-path: **[State Adoption Guide](state-guide.md)**
+
+    ---
+
+    Step by step: how to engage a state and customize the model bill.
 
 -   :material-shield-check: **[Technical Standard](standards.md)**
 
     ---
 
-    Eight vendor-neutral controls, a reference pre-execution gate and a broker compliance checklist.
+    Eight vendor-neutral controls, a reference sign-off gate, and a roadmap for enforcement tools.
 
--   :material-book-open-variant: **[Definitions](definitions.md)**
+-   :material-domain: **[Operator Use Cases](operator-use-cases.md)**
 
     ---
 
-    Plain-language meanings for every term the standard uses.
+    Ten anonymized patterns, each shown the wrong way and the right way.
+
+-   :material-account-alert: **[Consumer Use Cases](consumer-use-cases.md)**
+
+    ---
+
+    Fourteen ways buyers, sellers and tenants get hurt, and how to prevent each one.
+
+-   :material-alert-octagon: **[Why Inaction Is Not an Option](why-act-now.md)**
+
+    ---
+
+    Why existing law and good practice aren't enough on their own.
 
 -   :material-frequently-asked-questions: **[FAQ](faq.md)**
 
     ---
 
-    What the Act does and doesn't cover: general AI, value estimates, agents' tools, competition.
-
--   :material-alert-octagon: **[Problem Use Cases](use-cases.md)**
-
-    ---
-
-    Seven anonymized patterns of AI doing licensed work with no accountable licensee.
-
--   :material-timeline-clock: **[Prior Work & Timeline](research.md)**
-
-    ---
-
-    The record of the framework since the April 2025 white paper.
+    Scope, state adoption, answers for skeptics, competition and liability.
 
 </div>
 
@@ -80,29 +95,29 @@ We work with any lawmaker, regulator or association, and we evaluate every propo
 
 The [Model Act](legislation.md) is drafted to meet all three.
 
-## Statehouse rollout
+## Adopting it in your state
 
-Real estate licensing is state law, so the Task Force works state by state:
+Real estate licensing is state law, and every state is different, so there is no one-size-fits-all bill. The Task Force provides the pieces, and each state builds its own:
 
-| State | Status | Focus |
-| :--- | :--- | :--- |
-| **New York** | Draft legislation in review | Under review with sponsoring offices in the State Senate and Assembly ahead of the upcoming session. Sponsors will be announced at introduction. |
-| **Florida** | Legislative outreach | Model language shared with legislators and policy advisors. Focus on clear enforcement authority over unlicensed AI operators. |
-| **Maryland** | Policy advisor review | Adapting the definitions and disclosures for oversight by the state real estate commission. |
-| **California** | Gap analysis | Building on the state's existing disclosure rules for digitally altered listing images, with fiduciary accountability and broker supervision standards. |
-| **Texas** | Stakeholder recruitment | Recruiting brokerage technology leads and state policy chairs in high-growth metro markets. |
+1. **Map** your state's license law and the commission's powers.
+2. **Find the gaps** using the Litmus Test.
+3. **Build a coalition** and talk to the regulator early.
+4. **Customize the [Bill Memo](bill-memo.md)** for a sponsor and the state's bill drafters.
+5. **Evaluate** the introduced bill and follow it through rulemaking and enforcement.
+
+[Read the State Adoption Guide →](state-guide.md)
 
 ## An open hand to the whole industry
 
-This standard belongs to everyone who holds a license. We invite the National Association of REALTORS®, the California Association of REALTORS®, every state and local association, every MLS and every brokerage to adopt the Litmus Test, comment on the Model Act or co-sponsor it in their state. Contributors are credited in the public record. [Read the open invitation →](participate.md#an-open-invitation-to-industry-associations)
+This standard belongs to everyone who holds a license and everyone who relies on one. We invite every trade association, every state and local association, every MLS, every brokerage and every technology company to adopt the Litmus Test, comment on the drafts, or support them in their state. Every business model is welcome, and contributors are credited in the public record. [Read the open invitation →](participate.md#an-open-invitation-to-industry-stakeholders)
 
 ## Get involved
 
-Brokerage technologists, managing brokers, attorneys, consumer advocates and frontline agents each have a dedicated track. Every draft is open for line-by-line public comment through **January 31, 2027**.
+Technologists, brokers, attorneys, consumer advocates, frontline practitioners and consumers each have a track. **No technical skills or GitHub account are needed**: sign up and you'll be invited to town halls and workgroups. Drafts are open for public comment through **January 31, 2027**.
 
-[View contributor tracks and the RFC process →](participate.md)
+[Sign up and choose your track →](participate.md#sign-up)
 
 ---
 
-*Chaired by **Dmitriy Kruglyak**, Managing Broker of Scient Realty, software engineer, and founder of MarketWhiffs, Inc. (see the [conflict-of-interest policy](governance.md#conflict-of-interest-and-recusal-policy)), in partnership with **Jason Haber**, President of the American Real Estate Association. All source text and its full revision history are public on [GitHub](https://github.com/dmk23/codex-praedium).*
+*Chaired by **Dmitriy Kruglyak** ([bio](governance.md#leadership-and-disclosures)), in partnership with the **American Real Estate Association**. All source text and its full revision history are public on [GitHub](https://github.com/dmk23/codex-praedium).*
 

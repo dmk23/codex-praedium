@@ -1,62 +1,96 @@
 ---
 title: Get Involved
-description: Join the Real Estate AI Task Force. Choose an advisory track, submit public RFC feedback on the Model Act and Technical Standard, or take up the open invitation to industry associations.
+description: How to take part in the Real Estate AI Task Force. Sign up for workgroups and town halls, choose one of five tracks, submit feedback with or without GitHub, and read the antitrust notice and contribution guidelines.
 ---
 
 # Get Involved
 
-**Codex Praedium is written by the people who will have to live with it.** Frontline agents, managing brokers, engineers, attorneys and consumer advocates contribute directly to the Model Act and Technical Standard. The v0.1 Public RFC Draft is open for comment through **January 31, 2027**.
+**Everyone with a stake in real estate and AI is welcome here: every kind of professional, every business model, every consumer.** Licensees and brokerages of all sizes, traditional, virtual and discount models, technology companies, MLSs, attorneys, regulators, consumer advocates, and buyers, sellers and tenants can all help shape Codex Praedium. The v0.1 Public RFC Draft is open for comment through **January 31, 2027**.
 
-## Choose your contributor track
+!!! danger "Antitrust notice: please read before participating"
+    The Real Estate AI Task Force is a **public policy** effort focused on consumer protection, fiduciary accountability and licensing law. In every Task Force meeting, workgroup, town hall, comment and channel, participants **must not** discuss or agree on:
 
-Anyone can comment through the [public RFC process](#submit-public-feedback-rfc-process). Specialists can also join one of four [advisory tracks](governance.md#advisory-tracks):
+    * commissions, fees, rebates, pricing or compensation for any person or company;
+    * dividing markets, territories or customers;
+    * refusing to deal with, or boycotting, any competitor, brokerage, vendor, platform or business model;
+    * whether to admit specific competitors to, or exclude them from, any MLS, association or service.
 
-| Track | Who should join | What you'll do | How to join |
-| :--- | :--- | :--- | :--- |
-| **Technical & AI Systems** | Brokerage CTOs, ML engineers, software architects, PropTech builders | Test the controls in the Technical Standard (sign-off gates, audit records, data terms) so the law works in production code. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
-| **Brokerage Operations & Supervision** | Managing brokers, compliance officers, risk managers | Make sure the supervision and AI-policy duties work for firms of every size, and close "thin-broker" loopholes. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
-| **State Legislative & Legal** | Real estate attorneys, former regulators, ARA State Policy Chairs (NY, FL, MD, CA, TX first) | Adapt the Model Act to state codes, brief lawmakers, and work with real estate commissions. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
-| **Consumer & Fiduciary Advocacy** | Consumer protection advocates, housing policy analysts, fair housing experts | Assess risks for buyers, sellers and tenants, including data confidentiality and algorithmic steering. | [Submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) |
+    Policy positions are developed openly and apply equally to all business models. If a prohibited topic comes up, the moderator will stop the discussion. Questions about these rules should go to your own counsel.
 
-You don't need an association title or your association's endorsement to take part. Individual licensees, local board leaders and MLS staff are welcome in every track.
+## Sign up
 
-## Submit public feedback (RFC process)
+**The easiest way to take part is to sign up. You don't need GitHub or any technical skills.** Fill in one short form and you'll hear about every way to get involved.
 
-1. **Read the draft.** Start with the [Model Act](legislation.md) and the [Technical Standard](standards.md). The [FAQ](faq.md) explains what is and isn't covered.
-2. **Pick one specific issue.** It might be a definition, a section, a control, a technical edge case, or a documented case of consumer harm.
-3. **Open a structured RFC.** [Submit RFC feedback on GitHub](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md). The form asks for:
-    * **Jurisdiction and context:** which state law or brokerage workflow is affected.
-    * **Consumer or fiduciary risk:** what harm occurs if the gap is left open.
-    * **Proposed amendment:** the exact wording or technical rule you recommend.
-4. **Follow the decision.** Each RFC gets a public decision and rationale under the [decision process](governance.md#how-decisions-are-made). You can also propose wording directly as a [pull request](https://github.com/dmk23/codex-praedium/pulls).
+<!-- TODO: replace href with the live sign-up form URL once the form is approved. -->
+[Sign up for the AI Task Force](#sign-up){ .md-button .md-button--primary }
 
-!!! tip "Not on GitHub?"
-    Legislative staff, regulators and practitioners who don't use GitHub can reach the Task Force through the [American Real Estate Association](https://americanrea.org). Submissions made that way are posted to the public RFC record with the author's permission.
+**What you get when you sign up:**
 
-> **Attribution:** Public RFC submissions are archived openly. Advisory-track members may take part under the **Chatham House Rule** (their remarks used but not attributed). Every change to the text is public either way. See the [transparency rules](governance.md#transparency-rules).
+* invitations to **town halls and workgroups**, where you can give input by talking, not filing paperwork;
+* a place in the **track** that fits your role (see below);
+* notice of **new drafts, comment deadlines and decisions**;
+* early access to **one-page briefs** and materials you can share with your colleagues, association or legislator;
+* a way to send **examples and concerns** privately, which we will turn into public, anonymized input with your permission.
 
-## Community rules of engagement
+Sign-ups are managed through the Task Force's community platform and are used to coordinate participation and communications for the Task Force. You can unsubscribe at any time.
 
-All contributors follow the [Code of Discourse](governance.md#code-of-discourse):
+## You don't need to learn GitHub
 
-* **Anchor in consumer protection.** Frame arguments around fiduciary duty, legal accountability and public safety, never fee protection or limits on competition.
-* **No vendor pitching.** Task Force channels are non-commercial. Promoting, demoing or seeking leads for products is prohibited.
-* **Keep marketing separate.** Virtual staging disclosures, listing-copy prompts and everyday agent AI tools belong in practitioner forums, not in statutory drafting.
+Codex Praedium is developed in the open on GitHub, so that every comment and every change is on the public record. But **non-technical participants never have to use it.** Input from town halls, workgroups, email and conversations is collected by the Task Force and filed as public issues on your behalf, attributed or anonymized as you prefer. It then goes through the same review as everything else. Technologists who already use GitHub can [file issues and pull requests directly](#submit-public-feedback).
 
-## An open invitation to industry associations
+## Choose your track
 
-**The Task Force invites the National Association of REALTORS®, the California Association of REALTORS®, every state and local association, and every MLS to help finish this standard.**
+Specialists can join one of five [advisory tracks](governance.md#advisory-tracks). Sign up and tell us which one fits:
 
-On the core principle we already agree. NAR's own AI policy kit for brokers states that "fully autonomous execution without human review is prohibited" and that AI cannot perform tasks requiring a real estate license.[^nar-kit] The next step is to make that principle state law, enforceable against every operator, including the ones outside any association's code of ethics.
+| Track | Who should join | What you'll do |
+| :--- | :--- | :--- |
+| **Technical & AI Systems** | Brokerage CTOs, ML engineers, software architects, PropTech builders, MLS data teams | Test the controls in the [Technical Standard](standards.md), and help design [monitoring and enforcement tools](standards.md#future-monitoring-and-enforcement-tools). |
+| **Brokerage Operations & Supervision** | Managing and designated brokers, compliance officers, risk managers | Make sure the supervision and AI-policy duties work for firms of every size and business model. |
+| **State Legislative & Legal** | Real estate attorneys, former regulators, state policy volunteers | Adapt the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) to state law, and support the [State Adoption Guide](state-guide.md) process. |
+| **Consumer & Fiduciary Advocacy** | Consumer protection advocates, housing and fair housing experts, policy analysts | Assess risks for buyers, sellers and tenants, and strengthen the [Consumer Use Cases](consumer-use-cases.md). |
+| **Frontline Practitioners & End Users** | People who use these systems or are served by them every day: real estate agents and team members, transaction coordinators, leasing agents and property managers, loan officers and mortgage brokers, escrow, title and closing professionals, appraisers, home inspectors, insurance agents, relocation specialists, **and consumers**: buyers, sellers, tenants and landlords | Tell us how AI tools actually work in real transactions, where licensee-in-the-loop helps or gets in the way, and what a good experience looks like from the user's side. |
 
-We ask each association to do any of the following:
+The **Frontline Practitioners & End Users** track is about real-world experience and usability. The **Consumer & Fiduciary Advocacy** track is about policy analysis on consumers' behalf. The **Brokerage Operations** track is about how firms supervise.
 
-1. **Adopt the [3-Point Legislative Litmus Test](index.md#the-3-point-legislative-litmus-test)** as a shared benchmark for AI bills in its state.
-2. **Comment on, amend or co-sponsor the [Model Act](legislation.md)** in its state capital.
-3. **Name a liaison** to any of the four advisory tracks.
+## Submit public feedback
 
-We extend the same invitation to state real estate commissions and to the Association of Real Estate License Law Officials (ARELLO): review the Model Act and tell us where it would need to change to work with your enforcement tools.
+There are two ways to submit feedback, and both lead to the same public record:
 
-Every association that takes part is credited in the public record. Our past disagreements with C.A.R. and NAR are documented factually in the [timeline](research.md#engagement-with-car-and-nar). They are no obstacle to working together now. Invitations extended and responses received are logged in the [Version & Changelog](changelog.md), so members can see where their organizations stand. To start a formal collaboration, open a thread on [GitHub](https://github.com/dmk23/codex-praedium/issues) or contact the Task Force through [ARA](https://americanrea.org).
+1. **Without GitHub:** [sign up](#sign-up) and bring your input to a town hall or workgroup, or send it in through the channels you'll receive. The Task Force files it as a public issue.
+2. **With GitHub:** [open a structured RFC](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md) naming the section, the jurisdiction, the consumer or fiduciary risk, and your proposed wording. You can also propose exact text as a [pull request](https://github.com/dmk23/codex-praedium/pulls).
 
-[^nar-kit]: Sharon Love-Bates, ["What brokers should know before putting AI to work"](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work), Florida Realtors, October 27, 2026.
+**How input is weighed.** Public input is **advisory**. Every submission is read and answered on the record, but nothing is adopted automatically, and the number of comments on a point doesn't decide it. The [Core Drafting Committee](governance.md#three-tier-operating-model) decides what is adopted, modified or declined, and publishes its reasons. See [how decisions are made](governance.md#how-decisions-are-made).
+
+## Contribution guidelines
+
+All contributors follow the [Code of Discourse](governance.md#code-of-discourse) and the antitrust notice above:
+
+* **Anchor in consumer protection.** Base arguments on fiduciary duty, legal accountability and public safety, never on fee protection or limits on competition.
+* **Every business model is welcome.** The standard applies the same rules to all of them, and no submission may target a competitor.
+* **No selling.** Task Force channels are non-commercial, so don't promote, demo or seek leads for products or services.
+* **Describe conduct, not companies.** Public use-case reports describe patterns and don't accuse named parties.
+* **Be specific and civil.** Critique the text, not the person.
+
+## An open invitation to industry stakeholders
+
+**The Task Force invites every trade association, every state and local association, every MLS, every brokerage and franchise, every technology company, and every consumer organization to help finish this standard.** We also invite real estate commissions and license law officials to tell us what their agencies need to enforce it.
+
+Any organization can:
+
+1. **adopt the [3-Point Legislative Litmus Test](index.md#the-3-point-legislative-litmus-test)** as a shared benchmark for AI bills;
+2. **comment on, amend or support** the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) in its state;
+3. **name a liaison** to any of the five tracks.
+
+Every organization that takes part is credited in the public record, and invitations and responses are logged in the [Version & Changelog](changelog.md#industry-invitations-and-responses). Past disagreements are no obstacle to working together now. The work is for the benefit of professionals and consumers.
+
+## An invitation to MLSs
+
+Unlicensed AI operators depend on listing data. Web scrapers that harvest MLS listing content and photos without a license, and use them to power unlicensed AI services, harm MLSs, their participants and consumers alike. See [Operator Use Case OP-8](operator-use-cases.md#op-8-listing-data-scrapers-feeding-unlicensed-agents).
+
+The Task Force offers MLSs, whatever their affiliations, a practical partnership:
+
+* **monitoring tools** that detect listing content reused outside licensed channels ([see the roadmap](standards.md#future-monitoring-and-enforcement-tools));
+* **coordination with commission enforcement programs**, which the Model Act directs to work with MLSs and data licensors ([§8(b)](legislation.md#section-8-enforcement));
+* a **shared evidence base**, because an operator using unlicensed data is often also operating without a license.
+
+MLS leaders and data teams are invited to join the Technical & AI Systems track. Protecting your intellectual property and protecting consumers turn out to be the same work.

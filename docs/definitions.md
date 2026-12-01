@@ -49,6 +49,8 @@ description: Plain-language glossary of the terms used across Codex Praedium, in
 
 | Term | Plain-language meaning |
 | :--- | :--- |
-| **RFC (Request for Comments)** | The public, line-by-line review process used to develop Codex Praedium. See [Get Involved](participate.md). |
+| **Bill memo** | A short memo that explains a problem and the proposed statutory remedy. Legislative staff use it to write a bill in their state's own format. See the [Bill Memo](bill-memo.md). |
+| **Enforcement program** | A commission's dedicated program for finding and stopping unlicensed AI brokerage, with investigative authority, funding and annual public reports. See [Model Act §8](legislation.md#section-8-enforcement). |
+| **RFC (Request for Comments)** | The open-source practice of publishing a draft for public review. Input can come through GitHub or through town halls and workgroups. See [Get Involved](participate.md). |
 | **3-Point Legislative Litmus Test** | The three benchmarks the Task Force uses to evaluate any AI bill. See the [Overview](index.md#the-3-point-legislative-litmus-test). |
 | **Codex Praedium** | Latin for "Code of Real Property." The name of the open standard: the Model Act, the Technical Standard and the Litmus Test. |
