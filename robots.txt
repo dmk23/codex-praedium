@@ -1,0 +1,5 @@
+# Review mode: block all crawling until the team approves the production launch.
+# Note: crawlers only read robots.txt at a host's root, so every page also carries
+# a <meta name="robots" content="noindex, nofollow"> tag (extra.noindex in mkdocs.yml).
+User-agent: *
+Disallow: /

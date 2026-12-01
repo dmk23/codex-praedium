@@ -1,0 +1,33 @@
+# Real Estate AI Task Force | Codex Praedium
+
+> Codex Praedium is the open-source standard for licensee-in-the-loop AI in real estate: a model state act, a technical standard, and a legislative litmus test from the Real Estate AI Task Force, an initiative of the American Real Estate Association.
+
+Codex Praedium is the Real Estate AI Task Force's open-source standard for licensee-in-the-loop oversight of AI in real estate brokerage. It contains the model Fiduciary AI Accountability Act, a technical standard of controls for brokerages and vendors, and the 3-Point Legislative Litmus Test. The current version is a v0.1 Public RFC Draft.
+
+## Overview
+
+- [Real Estate AI Task Force: Codex Praedium](https://dmk23.github.io/codex-praedium/index.md)
+- [One-Page Briefs](https://dmk23.github.io/codex-praedium/briefs/index.md)
+
+## The Case
+
+- [Why Inaction Is Not an Option](https://dmk23.github.io/codex-praedium/why-act-now/index.md)
+- [Operator Use Cases](https://dmk23.github.io/codex-praedium/operator-use-cases/index.md)
+- [Consumer Use Cases](https://dmk23.github.io/codex-praedium/consumer-use-cases/index.md)
+
+## The Standard
+
+- [Bill Memo](https://dmk23.github.io/codex-praedium/bill-memo/index.md)
+- [Model Act](https://dmk23.github.io/codex-praedium/legislation/index.md)
+- [State Adoption Guide](https://dmk23.github.io/codex-praedium/state-guide/index.md)
+- [Definitions](https://dmk23.github.io/codex-praedium/definitions/index.md)
+- [Technical Standard](https://dmk23.github.io/codex-praedium/standards/index.md)
+- [FAQ](https://dmk23.github.io/codex-praedium/faq/index.md)
+
+## About
+
+- [Governance & Leadership](https://dmk23.github.io/codex-praedium/governance/index.md)
+- [Prior Work & Timeline](https://dmk23.github.io/codex-praedium/research/index.md)
+- [Version & Changelog](https://dmk23.github.io/codex-praedium/changelog/index.md)
+- [Get Involved](https://dmk23.github.io/codex-praedium/participate/index.md)
+
