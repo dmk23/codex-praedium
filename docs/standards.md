@@ -155,3 +155,30 @@ The brokerage keeps a written policy that covers the inventory, vendor due dilig
 - [ ] AI systems are tested for fair housing outcomes before deployment and periodically after (CP-7).
 - [ ] A written AI supervision policy is adopted, with training records and a named owner (CP-8).
 - [ ] The engagement agreement tells clients which categories of AI are used, and at which tier (Model Act §5(b)).
+
+---
+
+## Future: monitoring and enforcement tools
+
+**The Task Force intends to help create open tools that anyone can use to find and stop unlicensed AI brokerage: real estate commissions, attorneys general, MLSs, brokerages and consumer advocates.**
+
+Why tools? Leading AI vendors can build safety measures into their own models, and that is worth encouraging. But capable open-source and open-weight models can be downloaded and run by anyone, outside any vendor's control. So asking the largest AI developers to block misuse can't be the whole answer. Unlicensed operators have to be found **by what they do in the market**, and at the scale of the internet that takes software. See [Why Inaction Is Not an Option](why-act-now.md#model-vendors-cant-solve-this-alone).
+
+Tools the Task Force hopes to facilitate, with partners, include:
+
+| Tool | What it would do | Primary users |
+| :--- | :--- | :--- |
+| **Marketplace monitor** | Flags websites and apps that market transaction execution to a state's residents without a disclosed supervising licensee. | Commissions, attorneys general |
+| **Licensee disclosure check** | Lets a consumer or regulator check that the licensee and brokerage named by an AI service exist and hold active licenses. | Consumers, commissions |
+| **Listing-content monitor** | Detects MLS listing content and photos reused outside licensed channels, to support MLS copyright and data-license enforcement. | MLSs, participants |
+| **Compliance self-assessment** | Lets a brokerage or vendor test its workflows against controls CP-1 to CP-8 and produce evidence for regulators. | Brokerages, vendors |
+| **Bill scorecard** | Compares introduced bills and amendments with the Litmus Test and the Model Act's components. | Legislators, advocates |
+
+Guiding principles for these tools:
+
+* **Open source:** the tools are built in public, like the standard itself.
+* **Evidence for people to act on:** they flag conduct for human review. They don't make automated accusations.
+* **Privacy-respecting:** they look at public marketing and transactions, not consumers' private data.
+* **Independently verified:** where tools test compliance, their results should be checked independently, not taken from the company being tested. This follows the lesson of independent evaluation emerging in healthcare AI.
+
+Technologists, MLS data teams and regulators who want to help shape these tools can join the **Technical & AI Systems** track through [Get Involved](participate.md#choose-your-track).

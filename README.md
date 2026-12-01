@@ -13,14 +13,17 @@ Codex Praedium (Latin for "Code of Real Property") sets one rule for AI in real 
 
 | Component | What it does | Source |
 | :--- | :--- | :--- |
-| **Model Act** | The Fiduciary AI Accountability Act: ten sections of model state legislation covering licensing, tiered licensee-in-the-loop oversight, fiduciary duties, broker supervision, fair housing and enforcement. | [`docs/legislation.md`](docs/legislation.md) |
+| **Bill Memo & Model Act** | A generic bill memo for legislative staff, and the Fiduciary AI Accountability Act, a ten-section reference framework that every state adapts to its own law. | [`docs/bill-memo.md`](docs/bill-memo.md), [`docs/legislation.md`](docs/legislation.md) |
 | **Technical Standard** | Eight vendor-neutral controls (CP-1 to CP-8), a reference pre-execution gate and a broker compliance checklist. | [`docs/standards.md`](docs/standards.md) |
 | **3-Point Legislative Litmus Test** | Three benchmarks for evaluating any state AI bill: Identifiable Fiduciary, Pre-Execution Human Sign-Off, Direct Enforcement Teeth. | [`docs/index.md`](docs/index.md) |
 
-Supporting pages: [Definitions](docs/definitions.md) · [FAQ](docs/faq.md) · [Governance & Leadership](docs/governance.md) · [Problem Use Cases](docs/use-cases.md) · [Prior Work & Timeline](docs/research.md) · [Version & Changelog](docs/changelog.md) · [Get Involved](docs/participate.md)
+Start here: [Bill Memo](docs/bill-memo.md) · [State Adoption Guide](docs/state-guide.md) · [One-Page Briefs](docs/briefs.md)
+
+Supporting pages: [Why Inaction Is Not an Option](docs/why-act-now.md) · [Operator Use Cases](docs/operator-use-cases.md) · [Consumer Use Cases](docs/consumer-use-cases.md) · [Definitions](docs/definitions.md) · [FAQ](docs/faq.md) · [Governance & Leadership](docs/governance.md) · [Prior Work & Timeline](docs/research.md) · [Version & Changelog](docs/changelog.md) · [Get Involved](docs/participate.md)
 
 ## How to contribute
 
+* **No GitHub needed:** [sign up](https://dmk23.github.io/codex-praedium/participate/#sign-up) for town halls and workgroups. The Task Force files your input as public issues.
 * **Comment on the draft:** [open an RFC](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md) using the structured template.
 * **Join an advisory track:** [submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md).
 * **Propose exact wording:** open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -48,7 +51,16 @@ Pushes to `main` deploy to GitHub Pages at https://dmk23.github.io/codex-praediu
 1. Set `site_url: https://realestateaitaskforce.com/` and `extra.noindex: false` in `mkdocs.yml`.
 2. Add `docs/CNAME` containing `realestateaitaskforce.com`.
 3. Replace `docs/robots.txt` with an `Allow: /` file that points to the production sitemap.
-4. Update the preview URLs in `.github/ISSUE_TEMPLATE/` and `CITATION.cff`.
+4. Update the preview URLs in `.github/ISSUE_TEMPLATE/`, `CONTRIBUTING.md`, `README.md` and `CITATION.cff`, and regenerate the briefs with the production URL.
+
+## One-page briefs
+
+The PDFs in `docs/assets/downloads/` are generated from `briefs/build_briefs.py`, using headless Chrome:
+
+```bash
+python3 briefs/build_briefs.py                                  # preview URLs
+python3 briefs/build_briefs.py https://realestateaitaskforce.com # production URLs
+```
 
 ## Disclaimer
 

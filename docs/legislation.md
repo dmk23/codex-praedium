@@ -5,10 +5,24 @@ description: The Fiduciary AI Accountability Act, model state legislation that r
 
 # Model Act: The Fiduciary AI Accountability Act
 
-!!! info "Status: v0.1 Public RFC Draft"
-    This is model language for public comment. It is not legal advice, and it is not a bill pending in any legislature. Bracketed text such as `[State]`, `[Commission]` or `[$____]` marks choices that each state's legislative counsel must adapt to local law. Comments are open through **January 31, 2027**. See [Get Involved](participate.md).
+!!! danger "A framework, not a bill: every state is different"
+    This Model Act is a **conceptual reference** for a generic state that doesn't exist. It is **not** a bill to introduce as written, and it does **not** presume to tell any state how to legislate. Every state has its own license law, agencies, enforcement powers, drafting conventions and legislative process, so any real bill must be written by that state's bill drafters and **adapted to that state's specific situation**. Bracketed text such as `[State]`, `[Commission]` or `[$____]` marks only the most obvious choices. Many more will be needed.
+
+    **Start with the [Bill Memo](bill-memo.md) and the [State Adoption Guide](state-guide.md).** This is v0.1, a Public RFC Draft, open for comment through **January 31, 2027**. It is not legal advice.
+
+## Why have a model framework at all?
+
+Legislative staff rarely copy a model act, and they shouldn't have to. State bills are written by professional drafters from a **bill memo** in each state's own format. That's why the [Bill Memo](bill-memo.md) comes first. A complete model framework still does several jobs that a memo can't:
+
+1. **A yardstick for introduced bills.** When a bill is introduced or amended, it can be compared with a complete reference, section by section, to see what is missing or weakened. The [3-Point Litmus Test](index.md#the-3-point-legislative-litmus-test) is the summary, and this Act is the detail.
+2. **A checklist of components.** It shows every moving part that a working law needs, including definitions, oversight, duties, supervision, fair housing, enforcement, exemptions and effective date, so that nothing essential is lost in drafting.
+3. **Consistency across states.** Brokerages and technology vendors operate in many states. The more closely states' definitions and requirements line up, the easier and cheaper compliance becomes, and the [Technical Standard](standards.md) can map to all of them.
+4. **Optional source text.** Drafters may take a definition, a clause or a structure and adapt it, or ignore it entirely. The text is released into the public domain for that reason.
+5. **More eyes on the language.** Because it is developed in public, the text is tested by practitioners, technologists, attorneys and consumer advocates before it ever reaches a statehouse.
 
 **Software may assist in a real estate transaction. It may not replace a state-licensed human fiduciary.** The Act draws that line by *activity*, not by technology. When software does what a licensee does, a named licensee must supervise it and answer for it. The same rules apply to traditional brokerages, virtual firms, teams and digital platforms.
+
+## How the Act is organized
 
 The Act has ten sections. Terms in quotation marks are defined in [Section 2](#section-2-definitions). Plain-language explanations are in the [Glossary](definitions.md). The [Technical Standard](standards.md) shows how a brokerage or vendor puts each section into practice.
 
@@ -24,7 +38,8 @@ The Act has ten sections. Terms in quotation marks are defined in [Section 2](#s
 2. Artificial intelligence systems can now carry out activities reserved by law to licensees, such as advising on price, negotiating terms and preparing offers, with little or no human involvement.
 3. Software terms of service and disclaimers are being used to deny that such activity is brokerage. Consumers are left without a fiduciary, without a license to hold accountable, and without a regulator with clear jurisdiction.
 4. A consumer harmed by an unlicensed operator has none of the protections that license law provides: no fiduciary, no mandated agency or property disclosures, no disciplinary process, and no access to the [State real estate recovery fund].
-5. Licensed professionals and consumers benefit from AI tools. The public interest is best served by rules that are technology-neutral and apply equally to every business model.
+5. Existing prohibitions on unlicensed activity are difficult to enforce against software operators, many of them located out of state, without a clear mandate, investigative tools and dedicated resources.
+6. Licensed professionals and consumers benefit from AI tools. The public interest is best served by rules that are technology-neutral and apply equally to every business model.
 
 **(c) Purpose.** The purpose of this Act is to ensure that whenever an AI system performs regulated brokerage activity, an identifiable licensee supervises it and is accountable for it, and the [Commission] can enforce the law against anyone who performs that activity without a license. It is not the purpose of this Act to restrict the development or use of AI tools by licensees or consumers.
 
@@ -79,7 +94,7 @@ Whether an act is regulated brokerage activity depends on what is done, not on h
 **(d) Lending a license.** A licensee who allows an operator to use the licensee's license, name or brokerage affiliation for an AI system that the licensee does not actually supervise under Section 6 violates this Act. That licensee is jointly and severally liable with the operator.
 
 !!! note "Drafter's commentary"
-    Section 3 follows the structure of existing unlicensed-practice statutes. As the Task Force's [April 2025 white paper](research.md#timeline) put it, license law defines regulated activities by their nature, not by the label an actor applies to them. Section 3 turns on what the system *does* for compensation, not on what the software is called. The [Problem Use Cases](use-cases.md) page describes the patterns it is aimed at. Subsection (c) closes the "it's just software" defense. Subsection (d) closes the "thin-broker" loophole, where one license is used as a rubber stamp for activity no human reviews.
+    Section 3 follows the structure of existing unlicensed-practice statutes. As the Task Force's [April 2025 white paper](research.md#timeline) put it, license law defines regulated activities by their nature, not by the label an actor applies to them. Section 3 turns on what the system *does* for compensation, not on what the software is called. The [Operator Use Cases](operator-use-cases.md) page describes the patterns it is aimed at. Subsection (c) closes the "it's just software" defense. Subsection (d) closes the "thin-broker" loophole, where one license is used as a rubber stamp for activity no human reviews.
 
 ---
 
@@ -167,17 +182,44 @@ The [Commission] may prescribe the form of the disclosure. A model disclosure ap
 
 ## Section 8. Enforcement
 
-**(a) Jurisdiction.** The [Commission] has jurisdiction over any person, licensed or not, who violates this Act.
+**(a) Jurisdiction.** The [Commission] has jurisdiction over any person, licensed or not, who violates this Act. A person who offers or markets to residents of this State an AI system that performs regulated brokerage activity is doing business in this State for the purposes of this Act, wherever the person or the system is located.
 
-**(b) Administrative remedies.** The [Commission] may investigate, issue subpoenas and cease-and-desist orders, and impose civil penalties of up to [$____] per violation. Each consumer transaction counts as a separate violation. The [Commission] may also seek injunctive relief, restitution and disgorgement of compensation. The [Attorney General] has concurrent authority under [cite State consumer protection statute].
+**(b) Unlicensed AI enforcement program.** Within [six] months of the effective date, the [Commission] shall establish a program dedicated to identifying and stopping unlicensed AI brokerage. The program shall, at a minimum:
 
-**(c) Licensee discipline.** A violation by a licensee is grounds for discipline under [cite State license law].
+1. maintain a public channel for consumers, licensees, multiple listing services and others to report suspected violations;
+2. proactively monitor advertising, websites, applications and other offerings directed at residents of this State, using technology tools where practical;
+3. investigate credible reports and take enforcement action where warranted;
+4. coordinate with the [Attorney General], with licensing authorities in other states, and with multiple listing services and other licensors of real estate data; and
+5. publish guidance for operators and licensees on complying with this Act.
 
-**(d) Private right of action.** A consumer harmed by a violation of Section 3 may bring a civil action against the operator and any licensee liable under Section 3(d). The consumer may recover actual damages, the return of all compensation paid, [up to three times actual damages for knowing violations], and reasonable attorney's fees and costs. Remedies against licensees under existing law are preserved.
+**(c) Investigative and subpoena authority.** When a person offers or markets to residents of this State an AI system that prepares, negotiates, transmits or executes real estate transactions, the [Commission] may investigate whether the person is engaged in regulated brokerage activity. For that purpose the [Commission] may issue subpoenas for, and examine under oath, among other things:
 
-**(e) Consumer recovery.** A consumer harmed by AI-assisted regulated brokerage activity of a licensee may seek recovery from the [State real estate recovery fund] on the same terms as for any other act of that licensee.
+1. records of the person's corporate ownership and control;
+2. license records and contracts with any licensee or brokerage;
+3. AI system logs, output records and approval records for transactions involving residents of this State;
+4. marketing materials and consumer communications; and
+5. records of compensation received.
 
-**(f) Remedies are cumulative.** The remedies in this Act are in addition to any other remedy available by law.
+A claim that the person is only a software or technology platform does not limit this authority.
+
+**(d) Joint enforcement with the Attorney General.** The [Commission] and the [Attorney General] shall [establish a joint enforcement task force / enter into a cooperative agreement] to investigate and prosecute violations involving operators located outside this State or outside the [Commission]'s practical reach, and may share information for that purpose.
+
+**(e) Enforcement account.** The [Unlicensed AI Enforcement Account] is created in the [State treasury]. Civil penalties collected under this Act [, a portion of license fees set by the Commission,] and any amounts appropriated by the Legislature shall be deposited into the account, which may be used only to carry out this section.
+
+**(f) Annual public report.** The [Commission] shall publish, and submit to the Legislature, an annual report on the program. The report shall cover complaints received, investigations opened, enforcement actions and penalties, trends in AI use in real estate, and any recommendations for legislative change. The first report is due [18] months after the effective date.
+
+**(g) Administrative remedies.** The [Commission] may issue cease-and-desist orders, impose civil penalties of up to [$____] per violation (each consumer transaction counts as a separate violation), and seek injunctive relief, restitution and disgorgement of compensation. The [Attorney General] has concurrent authority under [cite State consumer protection statute].
+
+**(h) Licensee discipline.** A violation by a licensee is grounds for discipline under [cite State license law].
+
+**(i) Private right of action.** A consumer harmed by a violation of Section 3 may bring a civil action against the operator and any licensee liable under Section 3(d). The consumer may recover actual damages, the return of all compensation paid, [up to three times actual damages for knowing violations], and reasonable attorney's fees and costs. Remedies against licensees under existing law are preserved.
+
+**(j) Consumer recovery.** A consumer harmed by AI-assisted regulated brokerage activity of a licensee may seek recovery from the [State real estate recovery fund] on the same terms as for any other act of that licensee.
+
+**(k) Remedies are cumulative.** The remedies in this Act are in addition to any other remedy available by law.
+
+!!! note "Drafter's commentary"
+    Commissions often say they can't pursue software operators without a clear mandate. Section 8 gives them one: a **program** they must run, **authority** to see behind the "we're just a SaaS platform" claim, a **partner** in the Attorney General for out-of-state operators, **dedicated funding**, and **public reporting** so that legislators can see results. It is deliberately high-level, because each state will fit it to its own agency structure, budget process and enforcement procedures.
 
 ---
 
@@ -211,6 +253,7 @@ The [Commission] may prescribe the form of the disclosure. A model disclosure ap
 
 ## Using the Act
 
-* **Lawmakers and staff:** Measure this Act, or any other AI bill, against the [3-Point Legislative Litmus Test](index.md#the-3-point-legislative-litmus-test). This Act is drafted to meet all three points.
+* **Legislators and staff:** Start with the [Bill Memo](bill-memo.md) and the [State Adoption Guide](state-guide.md). Use this Act as a reference, and measure any introduced bill against the [3-Point Legislative Litmus Test](index.md#the-3-point-legislative-litmus-test).
+* **Commissioners and regulators:** Section 8 describes the enforcement program, investigative authority and reporting the Task Force recommends. Tell us what your agency needs through [Get Involved](participate.md).
 * **Brokerages and vendors:** The [Technical Standard](standards.md) maps each section to concrete controls and a compliance checklist.
-* **Everyone:** Propose line-by-line amendments through the [Public RFC process](participate.md#submit-public-feedback-rfc-process).
+* **Everyone:** Propose amendments through the [public feedback process](participate.md#submit-public-feedback).
