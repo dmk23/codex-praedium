@@ -39,6 +39,7 @@ theme:
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - toc.follow
@@ -57,13 +58,20 @@ plugins:
         standard of controls for brokerages and vendors, and the 3-Point
         Legislative Litmus Test. The current version is a v0.1 Public RFC Draft.
       sections:
-        The Standard:
+        Overview:
           - index.md
+          - briefs.md
+        The Case:
+          - why-act-now.md
+          - operator-use-cases.md
+          - consumer-use-cases.md
+        The Standard:
+          - bill-memo.md
           - legislation.md
+          - state-guide.md
           - definitions.md
           - standards.md
           - faq.md
-          - use-cases.md
         About:
           - governance.md
           - research.md
@@ -109,13 +117,20 @@ extra:
       name: American Real Estate Association
 
 nav:
-  - Overview: index.md
+  - Overview:
+      - index.md
+      - One-Page Briefs: briefs.md
+  - The Case:
+      - Why Inaction Is Not an Option: why-act-now.md
+      - Operator Use Cases: operator-use-cases.md
+      - Consumer Use Cases: consumer-use-cases.md
   - The Standard:
+      - Bill Memo: bill-memo.md
       - Model Act: legislation.md
+      - State Adoption Guide: state-guide.md
       - Definitions: definitions.md
       - Technical Standard: standards.md
       - FAQ: faq.md
-      - Problem Use Cases: use-cases.md
   - About:
       - Governance & Leadership: governance.md
       - Prior Work & Timeline: research.md
