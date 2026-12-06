@@ -1,5 +1,5 @@
 site_name: Real Estate AI Task Force | Codex Praedium
-site_url: https://dmk23.github.io/codex-praedium/
+site_url: https://realestateaitaskforce.com/
 site_description: >-
   Codex Praedium is the open-source standard for licensee-in-the-loop AI in
   real estate: a model state act, a technical standard, and a legislative
@@ -18,19 +18,19 @@ theme:
   custom_dir: overrides
   language: en
   icon:
-    logo: material/scale-balance
     repo: fontawesome/brands/github
-  favicon: assets/favicon.svg
+  logo: assets/ara-logo.svg
+  favicon: assets/favicon.png
   palette:
     - scheme: default
-      primary: indigo
-      accent: blue
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate
-      primary: indigo
-      accent: blue
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -77,6 +77,10 @@ plugins:
           - research.md
           - changelog.md
           - participate.md
+      full_output: llms-full.txt
+
+extra_css:
+  - assets/stylesheets/brand.css
 
 markdown_extensions:
   - abbr
@@ -98,6 +102,9 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
 
+not_in_nav: |
+  /thank-you.md
+
 validation:
   omitted_files: warn
   absolute_links: warn
@@ -105,9 +112,11 @@ validation:
   anchors: warn
 
 extra:
-  # Review mode: adds <meta name="robots" content="noindex, nofollow"> to every page.
-  # Set to false (and restore docs/CNAME and docs/robots.txt) when moving to the production domain.
-  noindex: true
+  # Production: pages are indexable. Set to true only to put the whole site back into review mode.
+  noindex: false
+  signup_url: https://join.realestateaitaskforce.com/
+  signup_label: Join.RealEstateAITaskForce.com
+  ara_url: https://americanrea.org
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/dmk23/codex-praedium
@@ -115,6 +124,9 @@ extra:
     - icon: material/domain
       link: https://americanrea.org
       name: American Real Estate Association
+    - icon: material/account-plus
+      link: https://join.realestateaitaskforce.com/
+      name: Join the Real Estate AI Task Force
 
 nav:
   - Overview:
