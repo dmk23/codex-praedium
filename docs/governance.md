@@ -5,7 +5,7 @@ description: How the Real Estate AI Task Force develops Codex Praedium, covering
 
 # Governance & Leadership
 
-**Codex Praedium is developed in public, and decided by a small, accountable committee.** Anyone can comment, every change is recorded, and the people who decide are named. Open input combined with clear decision authority is how mature open-source projects work, and it is what gives the standard its authority.
+**Codex Praedium is developed in public, and decided by a small, accountable committee.** Anyone can comment, every change is recorded, and decisions are made by Task Force leadership who are accountable for them on the public record. Open input combined with clear decision authority is how mature open-source projects work, and it is what gives the standard its authority.
 
 ## Why open-source governance
 
@@ -67,22 +67,22 @@ Good technology policy needs people who understand how AI systems are built, wor
 
 * **Model-neutral standards.** The Model Act applies the same rules to traditional brokerages, virtual and discount firms, teams and digital platforms. There are no carve-outs for any business model or company.
 * **No solicitation.** Task Force channels are limited to policy work. Participants who pitch software, recruit agents or solicit leads are removed.
-* **Community infrastructure.** Sign-ups, event invitations and community communications run on a community platform managed for the Task Force, so that ARA volunteers and staff don't have to run the infrastructure themselves. How participant information is used will be documented as the program develops.
+* **Community infrastructure.** Sign-ups, event invitations and community communications run on a community platform managed for the Task Force, so that ARA volunteers and staff don't have to run the infrastructure themselves. Participant information is protected by reasonable administrative and technical safeguards, access is limited to the people who run the Task Force, and the information is used only for purposes related to the Task Force and this project. It is never sold, and no one is listed publicly as a supporter without opting in.
 * **Public auditability.** Every version of the standard is kept in a public Git repository, so any broker, regulator or other organization can verify what changed, when and why.
 
 ## Conflict-of-interest and recusal policy
 
-* **Disclosure.** Every Tier 2 and Tier 3 participant discloses any ownership, employment or advisory role in a brokerage, technology vendor or trade association that the standard could affect. Disclosures for Tier 3 members are published below.
-* **Recusal.** A Tier 3 member does not take part in the final decision on any provision that would affect a company they have a financial interest in differently from other market participants. Recusals are noted in the public decision record.
-* **Challenge.** Anyone may challenge a decision as conflicted by opening an RFC. ARA executive leadership reviews the challenge, and the Chair takes no part in that review.
+* **Disclosure.** Participants in the advisory tracks and the Core Drafting Committee are expected to disclose relevant interests, such as ownership, employment or advisory roles in a brokerage, technology vendor or trade association that the standard could affect. Key disclosures for Task Force leadership are published below.
+* **Recusal.** Where a decision-maker has a direct financial interest that a specific provision would affect differently from other market participants, they step back from that decision. Recusals are noted in the public decision record. Because every provision is drafted to apply equally to all business models, this situation is expected to be rare, and the public record allows anyone to check that it is handled properly.
+* **Challenge.** Anyone may raise a concern that a decision was affected by a conflict by opening an RFC. The concern is reviewed by Task Force leadership who were not involved in the decision, and the outcome is recorded publicly.
 
 ## Leadership and disclosures
 
-* **Chair: Dmitriy Kruglyak.** Managing Broker of Scient Realty (San Jose, CA). Software engineer. Founder and Broker-in-Charge of MarketWhiffs, Inc., a real estate brokerage developing a social app for real estate. Publisher of the Real Estate Futures Blueprint. Author of the 2025 white papers in which the licensee-in-the-loop framework originated (see the [timeline](research.md#timeline)). Serves without pay.
-* **Institutional partner: American Real Estate Association (ARA),** led by President **Jason Haber**. [americanrea.org](https://americanrea.org)
+* **Chair: Dmitriy Kruglyak.** Managing Broker of Scient Realty (San Jose, CA). Software engineer. Founder and Broker-in-Charge of MarketWhiffs, Inc., a real estate brokerage developing a social app for real estate. Publisher of the [Real Estate Futures Blueprint](https://JoinREFB.com). Author of the 2025 white papers in which the licensee-in-the-loop framework originated (see the [timeline](research.md#timeline)). Serves without pay.
+* **Institutional partner: [American Real Estate Association](https://americanrea.org) (ARA),** led by President **Jason Haber**.
 
 ## License and citation
 
 All framework documentation and model statutory text are released under the **[CC0-1.0 Public Domain Dedication](https://github.com/dmk23/codex-praedium/blob/main/LICENSE)**, so lawmakers, regulators and industry bodies can adopt them without permission or attribution. We ask, but do not require, that adaptations cite the source:
 
-> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://github.com/dmk23/codex-praedium.
+> [Real Estate AI Task Force](index.md), *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), [RealEstateAITaskForce.com](https://realestateaitaskforce.com/).

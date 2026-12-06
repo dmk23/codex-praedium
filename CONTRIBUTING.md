@@ -4,7 +4,7 @@ Thank you for helping build the standard. Every stakeholder and business model i
 
 > **Antitrust notice.** The Task Force is a public-policy effort. In any issue, pull request, meeting or channel, do **not** discuss or agree on commissions, fees, rebates, pricing or compensation; dividing markets or customers; boycotting any competitor, vendor, platform or business model; or admitting or excluding specific competitors from any MLS, association or service. Moderators will close or stop such discussions.
 
-**Not technical? You don't need GitHub.** [Sign up](https://dmk23.github.io/codex-praedium/participate/#sign-up) for town halls and workgroups, and the Task Force will file your input as public issues for you.
+**Not technical? You don't need GitHub.** [Join the Task Force](https://join.realestateaitaskforce.com/) for town halls and workgroups, and the Task Force will file your input as public issues for you.
 
 ## Ways to contribute
 

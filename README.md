@@ -1,9 +1,9 @@
 # Codex Praedium
 
 **The open standard for licensee-in-the-loop AI in real estate.**
-Published by the Real Estate AI Task Force, an initiative of the [American Real Estate Association](https://americanrea.org).
+Published by the [Real Estate AI Task Force](https://realestateaitaskforce.com/), an initiative of the [American Real Estate Association](https://americanrea.org).
 
-**Review preview: [dmk23.github.io/codex-praedium](https://dmk23.github.io/codex-praedium/)** (not indexed; the production domain launches after team review) · Status: **v0.1 Public RFC Draft**, open for comment through January 31, 2027 · License: [CC0-1.0](LICENSE)
+**Website: [RealEstateAITaskForce.com](https://realestateaitaskforce.com/)** · **Join: [Join.RealEstateAITaskForce.com](https://join.realestateaitaskforce.com/)** · Status: **v0.1 Public RFC Draft**, open for comment through January 31, 2027 · License: [CC0-1.0](LICENSE)
 
 ---
 
@@ -23,7 +23,7 @@ Supporting pages: [Why Inaction Is Not an Option](docs/why-act-now.md) · [Opera
 
 ## How to contribute
 
-* **No GitHub needed:** [sign up](https://dmk23.github.io/codex-praedium/participate/#sign-up) for town halls and workgroups. The Task Force files your input as public issues.
+* **No GitHub needed:** [join the Task Force](https://join.realestateaitaskforce.com/) for town halls and workgroups. The Task Force files your input as public issues.
 * **Comment on the draft:** [open an RFC](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md) using the structured template.
 * **Join an advisory track:** [submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md).
 * **Propose exact wording:** open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -32,7 +32,7 @@ All contributions follow the [Code of Discourse](docs/governance.md#code-of-disc
 
 ## How to cite
 
-> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), https://github.com/dmk23/codex-praedium.
+> Real Estate AI Task Force, *Codex Praedium: The Fiduciary AI Accountability Act and Technical Standard*, v0.1 Public RFC Draft (2026), [RealEstateAITaskForce.com](https://realestateaitaskforce.com/).
 
 GitHub also offers a "Cite this repository" button, generated from [`CITATION.cff`](CITATION.cff).
 
@@ -44,22 +44,16 @@ mkdocs serve          # preview at http://127.0.0.1:8000
 mkdocs build --strict # the same check CI runs on every pull request
 ```
 
-Pushes to `main` deploy to GitHub Pages at https://dmk23.github.io/codex-praedium/ in **review mode**: every page carries a `noindex, nofollow` tag and `robots.txt` disallows crawling.
+Pushes to `main` deploy to GitHub Pages at [RealEstateAITaskForce.com](https://realestateaitaskforce.com/). The custom domain is pinned by `docs/CNAME`, and the old `dmk23.github.io/codex-praedium/` address redirects to it. The build publishes `sitemap.xml`, `robots.txt`, `llms.txt` and `llms-full.txt`. To put the site back into review mode, set `extra.noindex: true` in `mkdocs.yml`.
 
-**Moving to the production domain** (only after the team signs off):
-
-1. Set `site_url: https://realestateaitaskforce.com/` and `extra.noindex: false` in `mkdocs.yml`.
-2. Add `docs/CNAME` containing `realestateaitaskforce.com`.
-3. Replace `docs/robots.txt` with an `Allow: /` file that points to the production sitemap.
-4. Update the preview URLs in `.github/ISSUE_TEMPLATE/`, `CONTRIBUTING.md`, `README.md` and `CITATION.cff`, and regenerate the briefs with the production URL.
+The sign-up form and landing page are hosted at [Join.RealEstateAITaskForce.com](https://join.realestateaitaskforce.com/). After submitting, people are redirected to the site's `/thank-you/` page (`docs/thank-you.md`, not in the navigation and not indexed).
 
 ## One-page briefs
 
 The PDFs in `docs/assets/downloads/` are generated from `briefs/build_briefs.py`, using headless Chrome:
 
 ```bash
-python3 briefs/build_briefs.py                                  # preview URLs
-python3 briefs/build_briefs.py https://realestateaitaskforce.com # production URLs
+python3 briefs/build_briefs.py   # writes Legislative-Executive-Brief.pdf, Practitioner-Brief.pdf, MLS-Brief.pdf and Consumer-Brief.pdf
 ```
 
 ## Disclaimer

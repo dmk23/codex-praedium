@@ -1,19 +1,17 @@
 ---
 title: Version & Changelog
-description: Version history of Codex Praedium, the public comment window, and the record of industry invitations and responses.
+description: Version history of Codex Praedium, the open-source standard for AI in real estate, with the public comment window and roadmap to v1.0.
 ---
 
 # Version & Changelog
 
-**Current version: v0.1 Public RFC Draft. Public comments are open through January 31, 2027.** Codex Praedium uses numbered versions. Every change is a public commit in the [GitHub repository](https://github.com/dmk23/codex-praedium/commits/main). Each RFC decision is posted on its issue with the rationale and any recusals, as described in the [decision process](governance.md#how-decisions-are-made).
+**Current version: v0.1 Public RFC Draft. Public comments are open through January 31, 2027.** Codex Praedium uses numbered versions. Every change after the initial public release is a public commit in the [GitHub repository](https://github.com/dmk23/codex-praedium/commits/main), and each RFC decision is posted on its issue with the rationale and any recusals, as described in the [decision process](governance.md#how-decisions-are-made).
 
 ## Release history
 
 | Version | Date | Summary |
 | :--- | :--- | :--- |
-| **v0.1 team-review update** | December 1, 2026 | Incorporates the ARA team review of November 30, 2026. Adds a [Bill Memo](bill-memo.md) as the starting point for legislative staff and a [State Adoption Guide](state-guide.md) that replaces state-by-state status. Recasts the [Model Act](legislation.md) as a reference framework every state adapts, and strengthens its enforcement section (enforcement program, investigative and subpoena authority, joint work with the attorney general, dedicated funding, annual reports). Splits use cases into [Operator](operator-use-cases.md) and [Consumer](consumer-use-cases.md) pages, each showing wrong and right ways. Adds [Why Inaction Is Not an Option](why-act-now.md), [one-page briefs](briefs.md), a monitoring-tools roadmap, a fifth participation track, a sign-up path that doesn't require GitHub, and an antitrust notice. |
-| **v0.1 review update** | November 30, 2026 | Added anonymized use cases (seven patterns) and a dated [Prior Work & Timeline](research.md#timeline) going back to the April 2025 white paper. Model Act additions from the white papers: solicitation as regulated activity, function over labels, limits on clauses that block consumer remedies, agency disclosures, recovery-fund access, and a self-help clarification. Site served in non-indexed review mode at the GitHub Pages preview URL. |
-| **v0.1 Public RFC Draft** | November 2026 | First public release for comment. Ten-section [Model Act](legislation.md), [Technical Standard](standards.md) controls CP-1 to CP-8, [Definitions](definitions.md), [FAQ](faq.md), and the published governance and conflict-of-interest policy. |
+| **v0.1 Public RFC Draft** | December 6, 2026 | Initial public release, open for comment through January 31, 2027. Includes the [Bill Memo](bill-memo.md), the [Model Act](legislation.md) reference framework, the [State Adoption Guide](state-guide.md), the [Technical Standard](standards.md) (controls CP-1 to CP-8 and the monitoring-tools roadmap), [Definitions](definitions.md), [FAQ](faq.md), [Operator](operator-use-cases.md) and [Consumer](consumer-use-cases.md) use cases, [Why Inaction Is Not an Option](why-act-now.md), [one-page briefs](briefs.md), and the published [governance](governance.md) and conflict-of-interest policy. The ideas behind it were developed in public from April 2025; see [Prior Work & Timeline](research.md). |
 
 ## Roadmap
 
@@ -22,10 +20,6 @@ description: Version history of Codex Praedium, the public comment window, and t
 3. **Tools:** begin work with partners on the [monitoring and enforcement tools](standards.md#future-monitoring-and-enforcement-tools).
 4. **v1.0:** the recommended standard, released after the advisory tracks review v0.2.
 
-## Industry invitations and responses
+## Taking part
 
-The Task Force has extended an [open invitation](participate.md#an-open-invitation-to-industry-stakeholders) to every trade association, state and local association, MLS, brokerage, technology company and consumer organization to adopt the Litmus Test, comment on the drafts, or name a liaison to a track. Organizations that take part, and responses received, will be recorded here.
-
-| Organization | Type | Participation |
-| :--- | :--- | :--- |
-| *Responses will be listed as received.* | | |
+The v0.1 draft is the first public version. What changes between now and v1.0 depends on the input we receive. Every trade association, MLS, brokerage, technology company and consumer organization is invited to take part; see the [open invitation](participate.md#an-open-invitation-to-industry-stakeholders).

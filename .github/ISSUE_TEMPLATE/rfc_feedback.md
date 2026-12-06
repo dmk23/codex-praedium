@@ -6,7 +6,7 @@ labels: ["RFC-Feedback", "needs-triage"]
 assignees: []
 ---
 
-> **Antitrust notice:** Do not discuss commissions, fees, pricing, compensation, market allocation, boycotts, or MLS/association access for specific competitors. See https://dmk23.github.io/codex-praedium/participate/.
+> **Antitrust notice:** Do not discuss commissions, fees, pricing, compensation, market allocation, boycotts, or MLS/association access for specific competitors. See the [antitrust notice](https://realestateaitaskforce.com/participate/).
 >
 > **Code of Discourse:** Submissions to the Real Estate AI Task Force must focus on **consumer protection, fiduciary accountability, statutory clarity, or technical feasibility**. Submissions that argue for fee protection, promote a commercial product, or concern everyday marketing tools (for example, virtual staging disclosures) will be closed as off-topic. Public RFC submissions are archived publicly.
 
