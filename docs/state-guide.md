@@ -41,7 +41,7 @@ For each point of the Litmus Test, ask whether current law already does it, and 
 
 ### Step 3. Build a coalition
 
-No single organization should own this. Invite state and local associations, brokerages of every size and business model, MLSs, consumer and housing advocates, frontline practitioners and technology companies that already run compliant models. A broad, cross-model coalition is the best answer to the "protectionism" charge. The Task Force can help connect participants; see [Get Involved](participate.md).
+No single organization should own this. Invite trade associations (every industry group with a stake in the transaction, from REALTOR® and brokerage associations to lender, appraiser, title and proptech groups), brokerages of every size and business model, MLSs, consumer and housing advocates, frontline practitioners and technology companies that already run compliant models. A broad, cross-model coalition is the best answer to the "protectionism" charge. The Task Force can help connect participants; see [Get Involved](participate.md).
 
 ### Step 4. Talk to the regulator early
 
