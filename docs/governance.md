@@ -72,7 +72,7 @@ Good technology policy needs people who understand how AI systems are built, wor
 
 ## Conflict-of-interest and recusal policy
 
-* **Disclosure.** Participants in the advisory tracks and the Core Drafting Committee are expected to disclose relevant interests, such as ownership, employment or advisory roles in a brokerage, technology vendor or trade association that the standard could affect. Key disclosures for Task Force leadership are published below.
+* **Disclosure.** Participants in the advisory tracks and the Core Drafting Committee are expected to disclose relevant interests, such as ownership, employment or advisory roles in a brokerage, technology vendor or trade group that the standard could affect. Key disclosures for Task Force leadership are published below.
 * **Recusal.** Where a decision-maker has a direct financial interest that a specific provision would affect differently from other market participants, they step back from that decision. Recusals are noted in the public decision record. Because every provision is drafted to apply equally to all business models, this situation is expected to be rare, and the public record allows anyone to check that it is handled properly.
 * **Challenge.** Anyone may raise a concern that a decision was affected by a conflict by opening an RFC. The concern is reviewed by Task Force leadership who were not involved in the decision, and the outcome is recorded publicly.
 

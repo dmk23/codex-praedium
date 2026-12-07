@@ -72,7 +72,7 @@ All contributors follow the [Code of Discourse](governance.md#code-of-discourse)
 
 ## An open invitation to industry stakeholders
 
-**The Task Force invites every trade association, every MLS, every brokerage and franchise, every technology company, and every consumer organization to help finish this standard.** By *trade association* we mean every industry group with a stake in the transaction, not only REALTOR® associations: brokerage and multicultural real estate associations, and the associations of lenders and mortgage brokers, appraisers, escrow and title professionals, home inspectors, property managers and proptech companies. We also invite real estate commissions and license law officials to tell us what their agencies need to enforce it.
+**The Task Force invites every trade group, every MLS, every brokerage and franchise, every technology company, and every consumer organization to help finish this standard.** By *trade group* we mean any organization that represents a housing-related interest, whatever its name or structure: professional associations, councils and institutes of agents and brokers, including independent and multicultural organizations; groups representing lenders and mortgage brokers, appraisers, escrow and title professionals, home inspectors, property managers, builders and proptech companies; and consumer, housing and fair housing advocates. We also invite real estate commissions and license law officials to tell us what their agencies need to enforce it.
 
 Any organization can:
 

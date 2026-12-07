@@ -34,38 +34,42 @@ One platform documented in 2025 ran an AI-managed for-sale-by-owner marketplace 
 
 ## How disruption looks from Silicon Valley
 
-Many experienced real estate professionals look at today's AI agents and conclude that they are not a serious threat. The bots make mistakes. Clients want a person. Relationships and local knowledge matter. Those observations are often accurate *today*. This section doesn't dispute them. It explains why, to people who build and fund technology companies, observations like these usually come **before** a disruption, not instead of one. Real estate professionals are experts in their markets. The technology industry has its own expertise, which is recognizing this pattern early. The Task Force brings the two together.
+Many experienced real estate professionals look at today's AI agents and conclude that they are not a serious threat. The bots make mistakes. Clients want a person. Relationships and local knowledge matter. Those observations are often accurate *today*. The question is what they predict. To people who build and fund technology companies, observations like these usually come **before** a major market shift, not instead of one.
+
+This matters to the Task Force for one reason: **consumers**. We welcome new technology and new business models, including AI-first brokerages, and the standard is deliberately neutral about both. It does not protect any business model from competition. What it protects is the consumer's right to a licensed professional who is accountable for the work, whoever employs that professional and whatever tools they use.
 
 ### Disruption starts small and looks harmless
 
-Harvard professor Clayton Christensen called the pattern **disruptive innovation**. A newcomer starts with a product that looks worse by the incumbents' own measures. It serves customers the incumbents don't prioritize, such as the price-sensitive, the do-it-yourselfers and the underserved, and it wins them on cost and convenience. Established firms reasonably focus on their best clients and ignore it. Then the product improves faster than customers' needs change, and by the time it is good enough for the mainstream, the new business model is already established.
+Harvard professor Clayton Christensen called the pattern **disruptive innovation**. A newcomer starts with a product that looks worse by the established firms' own measures. It serves customers those firms don't prioritize, such as the price-sensitive, the do-it-yourselfers and the underserved, and it wins them on cost and convenience. Established firms reasonably focus on their core clients and pay little attention. Then the product improves faster than customers' needs change, and by the time it is good enough for the mainstream, the new business model is already established.
 
-Technologists think in **curves, not snapshots**. They don't ask how good a tool is today. They ask how fast it is improving and what happens when it is good enough. Software also costs almost nothing to copy, so something that works for one consumer can serve millions within months. That is why "it isn't very good yet" reassures an incumbent and excites an investor.
+Technologists think in **curves, not snapshots**. They don't ask how good a tool is today. They ask how fast it is improving and what happens when it is good enough. Software also costs almost nothing to copy, so something that works for one consumer can serve millions within months. Often that is good news for consumers: lower prices and more choice. It also means that any gaps in consumer protection scale just as quickly.
 
-### Rules usually arrive after the market has changed
+### Consumer protections often arrive after the market has changed
 
-Two familiar companies show how this plays out when regulation is involved:
+Two familiar companies show the timing problem. Both brought real benefits to many consumers. In both cases, basic questions about who was accountable to the public were settled only after the services were already in wide use:
 
-* **Uber.** UberCab launched as a black-car app in San Francisco in 2010. Within months, city and state regulators ordered it to [cease and desist](https://techcrunch.com/2010/10/24/ubercab-ordered-to-cease-and-desist/). It dropped "Cab" from its name and kept operating. By 2013, California's Public Utilities Commission was no longer deciding *whether* to allow ride-hailing: it created a new category, the "transportation network company," and wrote rules to fit the companies already operating. In city after city, the taxi industry's protected position did not survive the transition.
-* **Airbnb.** Airbnb grew out of air mattresses rented in a San Francisco apartment in 2007 and launched as a company in 2008. In New York City, state law had restricted most short-term rentals in apartment buildings since 2010, yet listings grew into the tens of thousands. The city adopted its [short-term rental registration law](https://www.nyc.gov/site/specialenforcement/registration-law/registration.page) in January 2022 and began enforcing it in September 2023, requiring hosts to register and barring platforms from processing bookings for unregistered rentals. That came about fifteen years after the company was founded, after the market had already been reshaped.
+* **Uber.** UberCab launched as a black-car app in San Francisco in 2010. Within months, city and state regulators ordered it to [cease and desist](https://techcrunch.com/2010/10/24/ubercab-ordered-to-cease-and-desist/), and the company kept operating. In 2013, California's Public Utilities Commission created a new category, the "transportation network company," with requirements for driver background checks, insurance and safety. By then, Californians had been using app-based rides for about three years before those protections were written down, and the rules were shaped largely around services that were already operating.
+* **Airbnb.** Airbnb grew out of air mattresses rented in a San Francisco apartment in 2007 and launched as a company in 2008. In New York City, state law had restricted most short-term rentals in apartment buildings since 2010, yet listings grew into the tens of thousands. The city adopted its [short-term rental registration law](https://www.nyc.gov/site/specialenforcement/registration-law/registration.page) in January 2022 and began enforcing it in September 2023, requiring hosts to register and barring platforms from processing bookings for unregistered rentals. That clarity for guests, hosts and neighbors came about fifteen years after the company was founded.
 
-Legal scholars Elizabeth Pollman and Jordan Barry call this strategy [regulatory entrepreneurship](https://southerncalifornialawreview.com/2017/03/07/regulatory-entrepreneurship-article-by-elizabeth-pollman-jordan-m-barry/): companies for which changing the law is part of the business plan. Some enter markets quickly and try to grow too big to ban before regulators respond. The strategy works best for businesses that grow fast, appeal to cost-conscious consumers and face only modest civil penalties.
+Neither example is about whether the products were good. Many consumers valued them, and the Task Force takes no position on either company. The lesson is about **sequence**: when rules come late, consumers carry the uncertainty in the meantime, and the eventual rules tend to be negotiated among the businesses already in the market.
+
+Legal scholars Elizabeth Pollman and Jordan Barry call this dynamic [regulatory entrepreneurship](https://southerncalifornialawreview.com/2017/03/07/regulatory-entrepreneurship-article-by-elizabeth-pollman-jordan-m-barry/): companies for which changing the law is part of the business plan. Some enter a market quickly and grow before regulators respond. The approach works best for businesses that grow fast, appeal to cost-conscious consumers and face only modest civil penalties.
 
 ### What this means for agentic AI in real estate
 
-Unlicensed AI brokerage fits that profile. Its pitch is lower cost, it can scale as fast as software does, and the penalties it faces today are uncertain. The services documented so far look like early UberCab: small, imperfect and easy to dismiss. **The time to set the rules is while the operators are small.** Once millions of consumers rely on a service, rules tend to be written around the operators, not around the consumers and licensees who carry the risk.
+AI-run brokerage services fit that profile. Their pitch is lower cost, they can scale as fast as software does, and the rules that apply to them are unclear today. The services documented so far are small and imperfect, which is exactly why now is the right time. **Clear rules set early protect consumers from day one and tell every builder what is expected before they invest.** Innovators get a predictable path to market, and consumers keep a licensed, accountable professional in the transaction from the start rather than years later.
 
 ### Common blind spots, and how a technologist hears them
 
 | What we often hear | How a technologist hears it |
 | :--- | :--- |
 | "AI makes too many mistakes to do my job." | Builders track the rate of improvement, not today's error rate. A tool that is clumsy this year can be routine in two. |
-| "My clients will always want a human." | Many will, and licensee-in-the-loop keeps one in the transaction. Disruption begins with the customers who don't, such as for-sale-by-owner sellers and first-time renters, and spreads from there. |
-| "We survived Zillow." | Earlier platforms digitized *information*, and licensees still did the work. Agentic AI automates the *work itself*: messaging, negotiating and drafting. |
-| "The regulators will stop it." | Only if they have a clear mandate and the tools to act. Without them, the Uber and Airbnb pattern repeats. |
+| "My clients will always want a human." | Many will, and licensee-in-the-loop keeps one in the transaction. New models usually begin with customers who want something different, such as for-sale-by-owner sellers and first-time renters, and spread from there. Those consumers deserve the same protections. |
+| "We've seen online platforms before." | Earlier platforms mostly digitized *information*, and licensees still did the work. Agentic AI automates the *work itself*: messaging, negotiating and drafting. |
+| "The regulators will step in if needed." | Only if they have a clear mandate and the tools to act. Without them, rules arrive after the market has already formed. |
 | "It's just hype." | Some companies will fail, as many did after the dot-com bust. The capability won't go away, and neither did the internet. |
 
-None of this is a criticism of anyone's judgment. It is an invitation to look at the same facts through a different lens, and to act while acting is still easy. That is the purpose of the [Model Act](legislation.md) and the [Bill Memo](bill-memo.md).
+None of this is a criticism of anyone's judgment. It is an invitation to look at the same facts through a different lens, and to put consumer protections in place while doing so is still simple. That is the purpose of the [Model Act](legislation.md) and the [Bill Memo](bill-memo.md).
 
 ## Model vendors can't solve this alone
 
@@ -93,6 +97,6 @@ Licensee-in-the-loop is the first and most urgent standard because it rests on e
 * **Consumers carry the risk** until the law catches up, often without knowing it.
 * **Operators entrench.** It is much harder to bring a scaled, venture-funded operator into compliance than to set clear rules first.
 * **Courts fill the vacuum** case by case, years later, with inconsistent results.
-* **Compliant firms are undercut** by competitors who skip licensing, supervision and liability altogether.
+* **Competition becomes uneven.** Firms that carry licensing, supervision and liability compete against operators that shift those risks onto consumers.
 
 The choice isn't between regulating AI and leaving it alone. It's between clear rules set now with open input, and rules set later in reaction to harm.
