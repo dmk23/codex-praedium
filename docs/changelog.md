@@ -11,7 +11,7 @@ description: Version history of Codex Praedium, the open-source standard for AI 
 
 | Version | Date | Summary |
 | :--- | :--- | :--- |
-| **v0.1 Public RFC Draft** | December 6, 2026 | Initial public release, open for comment through January 31, 2027. Includes the [Bill Memo](bill-memo.md), the [Model Act](legislation.md) reference framework, the [State Adoption Guide](state-guide.md), the [Technical Standard](standards.md) (controls CP-1 to CP-8 and the monitoring-tools roadmap), [Definitions](definitions.md), [FAQ](faq.md), [Operator](operator-use-cases.md) and [Consumer](consumer-use-cases.md) use cases, [Why Inaction Is Not an Option](why-act-now.md), [one-page briefs](briefs.md), and the published [governance](governance.md) and conflict-of-interest policy. The ideas behind it were developed in public from April 2025; see [Prior Work & Timeline](research.md). |
+| **v0.1 Public RFC Draft** | December 8, 2026 | Initial public release, open for comment through January 31, 2027. Includes the [Bill Memo](bill-memo.md), the [Model Act](legislation.md) reference framework, the [State Adoption Guide](state-guide.md), the [Technical Standard](standards.md) (controls CP-1 to CP-8 and the monitoring-tools roadmap), [Definitions](definitions.md), [FAQ](faq.md), [Operator](operator-use-cases.md) and [Consumer](consumer-use-cases.md) use cases, [Why Inaction Is Not an Option](why-act-now.md), [one-page briefs](briefs.md), and the published [governance](governance.md) and conflict-of-interest policy. The ideas behind it were developed in public from April 2025; see [Prior Work & Timeline](research.md). |
 
 ## Roadmap
 
@@ -22,4 +22,4 @@ description: Version history of Codex Praedium, the open-source standard for AI 
 
 ## Taking part
 
-The v0.1 draft is the first public version. What changes between now and v1.0 depends on the input we receive. Every trade association, MLS, brokerage, technology company and consumer organization is invited to take part; see the [open invitation](participate.md#an-open-invitation-to-industry-stakeholders).
+The v0.1 draft is the first public version. What changes between now and v1.0 depends on the input we receive. Every trade group, MLS, brokerage, technology company and consumer organization is invited to take part; see the [open invitation](participate.md#an-open-invitation-to-industry-stakeholders).

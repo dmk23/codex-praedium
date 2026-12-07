@@ -75,11 +75,11 @@ description: Questions about the Fiduciary AI Accountability Act, covering what 
 ??? question "Isn't this just the industry protecting commissions?"
     No. The Act says nothing about fees or how much anyone charges. Any company can get licensed, hire licensees or partner with a brokerage, and then deploy any AI it likes. The rules are the same for a one-agent firm, a national brokerage and a venture-backed platform. What the Act prohibits is performing licensed work while disclaiming the license, which consumer protection law already rejects in every other licensed profession.
 
-??? question "Isn't a trade association pushing licensing rules anticompetitive?"
+??? question "Isn't a trade group pushing licensing rules anticompetitive?"
     No. The Act sets no prices and excludes no business model. It requires only that anyone, human or software, who competes in brokerage follows the same licensing and fiduciary law. It also *protects* competition. Algorithmic pricing tools have drawn antitrust scrutiny because a single shared algorithm can end up setting prices for competitors, as in the U.S. Department of Justice's case against RealPage. Keeping independent, competing human fiduciaries as the decision-makers is a safeguard against that. Task Force activities follow a strict [antitrust notice](participate.md#get-involved).
 
 ??? question "Is this aimed against any association or company?"
-    No. The standard applies equally to every business model, and every trade association, MLS, brokerage and technology company is [invited to take part](participate.md#an-open-invitation-to-industry-stakeholders).
+    No. The standard applies equally to every business model, and every trade group, MLS, brokerage and technology company is [invited to take part](participate.md#an-open-invitation-to-industry-stakeholders).
 
 ??? question "Why state law instead of a federal framework?"
     There is no federal real estate license. Licensing, fiduciary duties and broker supervision are governed by state law and enforced by state commissions. Federal AI policy has an important role for frontier-model safety, but consumer protection in real estate transactions runs through state license law, and the Model Act is designed to fit that system.

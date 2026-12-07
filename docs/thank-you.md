@@ -25,7 +25,7 @@ A welcome email is on its way to the address you gave us. If you don't see it wi
 * **Read the [Bill Memo](bill-memo.md).** It is the starting point we give legislative staff, and the best summary of what we are asking for.
 * **Share a one-page brief.** The [briefs](briefs.md) are written for legislators, practitioners, MLSs and consumers. Forward the one that fits to a colleague, your brokerage, your association or your legislator.
 * **Tell us what you see.** If you've encountered an AI service that seems to be doing brokerage work without a licensee, or AI that helps you serve clients well, reply to your welcome email. Examples from the field are the most valuable input we get.
-* **Bring someone with you.** The standard is stronger with every business model and every part of the industry at the table. Send colleagues to [Join.RealEstateAITaskForce.com](https://join.realestateaitaskforce.com/).
+* **Bring someone with you.** The standard is stronger with every business model and every stakeholder group at the table. Send colleagues to [Join.RealEstateAITaskForce.com](https://join.realestateaitaskforce.com/).
 
 ## How the open-source process works
 
