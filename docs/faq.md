@@ -79,7 +79,7 @@ description: Questions about the Fiduciary AI Accountability Act, covering what 
     No. The Act sets no prices and excludes no business model. It requires only that anyone, human or software, who competes in brokerage follows the same licensing and fiduciary law. It also *protects* competition. Algorithmic pricing tools have drawn antitrust scrutiny because a single shared algorithm can end up setting prices for competitors, as in the U.S. Department of Justice's case against RealPage. Keeping independent, competing human fiduciaries as the decision-makers is a safeguard against that. Task Force activities follow a strict [antitrust notice](participate.md#get-involved).
 
 ??? question "Is this aimed against any association or company?"
-    No. The standard applies equally to every business model, and every trade association, state and local association, MLS, brokerage and technology company is [invited to take part](participate.md#an-open-invitation-to-industry-stakeholders).
+    No. The standard applies equally to every business model, and every trade association, MLS, brokerage and technology company is [invited to take part](participate.md#an-open-invitation-to-industry-stakeholders).
 
 ??? question "Why state law instead of a federal framework?"
     There is no federal real estate license. Licensing, fiduciary duties and broker supervision are governed by state law and enforced by state commissions. Federal AI policy has an important role for frontier-model safety, but consumer protection in real estate transactions runs through state license law, and the Model Act is designed to fit that system.
@@ -98,7 +98,7 @@ description: Questions about the Fiduciary AI Accountability Act, covering what 
     It was first set out in writing in the Chair's April 17, 2025 white paper, *Real Estate AI Agents: A Regulatory Call to Action*, and was followed by a second paper in December 2025. Codex Praedium is the continuation of that work. The dated record is in the [timeline](research.md#timeline). We welcome every organization that adopts the principle, and ask that they cite its origin.
 
 ??? question "Do I need to use GitHub to take part?"
-    No. [Sign up](participate.md#sign-up) and take part in town halls and workgroups. The Task Force files your input as public issues for you.
+    No. [Join the Task Force](https://join.realestateaitaskforce.com/) and take part in town halls and workgroups. The Task Force files your input as public issues for you.
 
 ??? question "Will a handful of anonymous comments change the standard?"
     No. Public input is advisory. Every submission is answered on the record, but only the [Core Drafting Committee](governance.md#three-tier-operating-model) can change the standard, and it publishes its reasons.

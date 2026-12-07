@@ -1,6 +1,6 @@
 ---
 title: Get Involved
-description: How to take part in the Real Estate AI Task Force. Sign up for workgroups and town halls, choose one of five tracks, submit feedback with or without GitHub, and read the antitrust notice and contribution guidelines.
+description: How to take part in the Real Estate AI Task Force. Join workgroups and town halls, choose one of five tracks, submit feedback with or without GitHub, and read the antitrust notice and contribution guidelines.
 ---
 
 # Get Involved
@@ -8,7 +8,7 @@ description: How to take part in the Real Estate AI Task Force. Sign up for work
 **Everyone with a stake in real estate and AI is welcome here: every kind of professional, every business model, every consumer.** Licensees and brokerages of all sizes, traditional, virtual and discount models, technology companies, MLSs, attorneys, regulators, consumer advocates, and buyers, sellers and tenants can all help shape Codex Praedium. The v0.1 Public RFC Draft is open for comment through **January 31, 2027**.
 
 !!! danger "Antitrust notice: please read before participating"
-    The Real Estate AI Task Force is a **public policy** effort focused on consumer protection, fiduciary accountability and licensing law. In every Task Force meeting, workgroup, town hall, comment and channel, participants **must not** discuss or agree on:
+    The [Real Estate AI Task Force](index.md) is a **public policy** effort focused on consumer protection, fiduciary accountability and licensing law. In every Task Force meeting, workgroup, town hall, comment and channel, participants **must not** discuss or agree on:
 
     * commissions, fees, rebates, pricing or compensation for any person or company;
     * dividing markets, territories or customers;
@@ -19,12 +19,11 @@ description: How to take part in the Real Estate AI Task Force. Sign up for work
 
 ## Sign up
 
-**The easiest way to take part is to sign up. You don't need GitHub or any technical skills.** Fill in one short form and you'll hear about every way to get involved.
+**The easiest way to take part is to join the Task Force. You don't need GitHub or any technical skills.** Fill in one short form at [Join.RealEstateAITaskForce.com](https://join.realestateaitaskforce.com/), tell us which workgroups interest you, and you'll hear about every way to get involved.
 
-<!-- TODO: replace href with the live sign-up form URL once the form is approved. -->
-[Sign up for the AI Task Force](#sign-up){ .md-button .md-button--primary }
+[Join the Real Estate AI Task Force](https://join.realestateaitaskforce.com/){ .md-button .md-button--primary }
 
-**What you get when you sign up:**
+**What you get when you join:**
 
 * invitations to **town halls and workgroups**, where you can give input by talking, not filing paperwork;
 * a place in the **track** that fits your role (see below);
@@ -32,7 +31,7 @@ description: How to take part in the Real Estate AI Task Force. Sign up for work
 * early access to **one-page briefs** and materials you can share with your colleagues, association or legislator;
 * a way to send **examples and concerns** privately, which we will turn into public, anonymized input with your permission.
 
-Sign-ups are managed through the Task Force's community platform and are used to coordinate participation and communications for the Task Force. You can unsubscribe at any time.
+**Your information.** Sign-up details are kept on a secured platform with access limited to the people who run the Task Force. They are used only for Task Force work: coordinating workgroups, town halls and communications about the project. We don't sell or rent them. Your name or organization is listed publicly as a supporter **only if you opt in** on the form, and you can unsubscribe or withdraw that consent at any time.
 
 ## You don't need to learn GitHub
 
@@ -40,7 +39,7 @@ Codex Praedium is developed in the open on GitHub, so that every comment and eve
 
 ## Choose your track
 
-Specialists can join one of five [advisory tracks](governance.md#advisory-tracks). Sign up and tell us which one fits:
+Specialists can join one of five [advisory tracks](governance.md#advisory-tracks). [Join the Task Force](https://join.realestateaitaskforce.com/) and tell us which one fits:
 
 | Track | Who should join | What you'll do |
 | :--- | :--- | :--- |
@@ -56,7 +55,7 @@ The **Frontline Practitioners & End Users** track is about real-world experience
 
 There are two ways to submit feedback, and both lead to the same public record:
 
-1. **Without GitHub:** [sign up](#sign-up) and bring your input to a town hall or workgroup, or send it in through the channels you'll receive. The Task Force files it as a public issue.
+1. **Without GitHub:** [join the Task Force](https://join.realestateaitaskforce.com/) and bring your input to a town hall or workgroup, or send it in through the channels you'll receive. The Task Force files it as a public issue.
 2. **With GitHub:** [open a structured RFC](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md) naming the section, the jurisdiction, the consumer or fiduciary risk, and your proposed wording. You can also propose exact text as a [pull request](https://github.com/dmk23/codex-praedium/pulls).
 
 **How input is weighed.** Public input is **advisory**. Every submission is read and answered on the record, but nothing is adopted automatically, and the number of comments on a point doesn't decide it. The [Core Drafting Committee](governance.md#three-tier-operating-model) decides what is adopted, modified or declined, and publishes its reasons. See [how decisions are made](governance.md#how-decisions-are-made).
@@ -73,7 +72,7 @@ All contributors follow the [Code of Discourse](governance.md#code-of-discourse)
 
 ## An open invitation to industry stakeholders
 
-**The Task Force invites every trade association, every state and local association, every MLS, every brokerage and franchise, every technology company, and every consumer organization to help finish this standard.** We also invite real estate commissions and license law officials to tell us what their agencies need to enforce it.
+**The Task Force invites every trade association, every MLS, every brokerage and franchise, every technology company, and every consumer organization to help finish this standard.** By *trade association* we mean every industry group with a stake in the transaction, not only REALTOR® associations: brokerage and multicultural real estate associations, and the associations of lenders and mortgage brokers, appraisers, escrow and title professionals, home inspectors, property managers and proptech companies. We also invite real estate commissions and license law officials to tell us what their agencies need to enforce it.
 
 Any organization can:
 
@@ -81,7 +80,7 @@ Any organization can:
 2. **comment on, amend or support** the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) in its state;
 3. **name a liaison** to any of the five tracks.
 
-Every organization that takes part is credited in the public record, and invitations and responses are logged in the [Version & Changelog](changelog.md#industry-invitations-and-responses). Past disagreements are no obstacle to working together now. The work is for the benefit of professionals and consumers.
+Organizations take part by [joining the Task Force](https://join.realestateaitaskforce.com/) and naming a contact. An organization is listed publicly as a supporter only when it opts in. Past disagreements are no obstacle to working together now. The work is for the benefit of professionals and consumers.
 
 ## An invitation to MLSs
 

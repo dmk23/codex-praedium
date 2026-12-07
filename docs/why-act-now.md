@@ -1,6 +1,6 @@
 ---
 title: Why Inaction Is Not an Option
-description: Why existing license law and good practice are not enough, with a response to the "no new law needed" view, how this approach fits wider thinking on AI regulation, and why enforcement needs tools.
+description: Why existing license law and good practice are not enough, with a response to the "no new law needed" view, how disruptive innovation works (the Uber and Airbnb pattern), how this approach fits wider thinking on AI regulation, and why enforcement needs tools.
 ---
 
 # Why Inaction Is Not an Option
@@ -31,6 +31,41 @@ That is licensee-in-the-loop in practice. The [Technical Standard](standards.md)
 ## A pivot is not a solution
 
 One platform documented in 2025 ran an AI-managed for-sale-by-owner marketplace and publicly reported substantial sales volume. It has since pivoted to an unrelated product. That's welcome, but it doesn't solve the problem. **Any day, anyone can decide to build the next unlicensed AI brokerage**, and with open-source agent toolkits and AI coding assistants it takes days, not years. Without a clear law and a commission that is equipped and directed to enforce it, nothing deters the next operator except their own choice. Rules of the road have to exist before the traffic does.
+
+## How disruption looks from Silicon Valley
+
+Many experienced real estate professionals look at today's AI agents and conclude that they are not a serious threat. The bots make mistakes. Clients want a person. Relationships and local knowledge matter. Those observations are often accurate *today*. This section doesn't dispute them. It explains why, to people who build and fund technology companies, observations like these usually come **before** a disruption, not instead of one. Real estate professionals are experts in their markets. The technology industry has its own expertise, which is recognizing this pattern early. The Task Force brings the two together.
+
+### Disruption starts small and looks harmless
+
+Harvard professor Clayton Christensen called the pattern **disruptive innovation**. A newcomer starts with a product that looks worse by the incumbents' own measures. It serves customers the incumbents don't prioritize, such as the price-sensitive, the do-it-yourselfers and the underserved, and it wins them on cost and convenience. Established firms reasonably focus on their best clients and ignore it. Then the product improves faster than customers' needs change, and by the time it is good enough for the mainstream, the new business model is already established.
+
+Technologists think in **curves, not snapshots**. They don't ask how good a tool is today. They ask how fast it is improving and what happens when it is good enough. Software also costs almost nothing to copy, so something that works for one consumer can serve millions within months. That is why "it isn't very good yet" reassures an incumbent and excites an investor.
+
+### Rules usually arrive after the market has changed
+
+Two familiar companies show how this plays out when regulation is involved:
+
+* **Uber.** UberCab launched as a black-car app in San Francisco in 2010. Within months, city and state regulators ordered it to [cease and desist](https://techcrunch.com/2010/10/24/ubercab-ordered-to-cease-and-desist/). It dropped "Cab" from its name and kept operating. By 2013, California's Public Utilities Commission was no longer deciding *whether* to allow ride-hailing: it created a new category, the "transportation network company," and wrote rules to fit the companies already operating. In city after city, the taxi industry's protected position did not survive the transition.
+* **Airbnb.** Airbnb grew out of air mattresses rented in a San Francisco apartment in 2007 and launched as a company in 2008. In New York City, state law had restricted most short-term rentals in apartment buildings since 2010, yet listings grew into the tens of thousands. The city adopted its [short-term rental registration law](https://www.nyc.gov/site/specialenforcement/registration-law/registration.page) in January 2022 and began enforcing it in September 2023, requiring hosts to register and barring platforms from processing bookings for unregistered rentals. That came about fifteen years after the company was founded, after the market had already been reshaped.
+
+Legal scholars Elizabeth Pollman and Jordan Barry call this strategy [regulatory entrepreneurship](https://southerncalifornialawreview.com/2017/03/07/regulatory-entrepreneurship-article-by-elizabeth-pollman-jordan-m-barry/): companies for which changing the law is part of the business plan. Some enter markets quickly and try to grow too big to ban before regulators respond. The strategy works best for businesses that grow fast, appeal to cost-conscious consumers and face only modest civil penalties.
+
+### What this means for agentic AI in real estate
+
+Unlicensed AI brokerage fits that profile. Its pitch is lower cost, it can scale as fast as software does, and the penalties it faces today are uncertain. The services documented so far look like early UberCab: small, imperfect and easy to dismiss. **The time to set the rules is while the operators are small.** Once millions of consumers rely on a service, rules tend to be written around the operators, not around the consumers and licensees who carry the risk.
+
+### Common blind spots, and how a technologist hears them
+
+| What we often hear | How a technologist hears it |
+| :--- | :--- |
+| "AI makes too many mistakes to do my job." | Builders track the rate of improvement, not today's error rate. A tool that is clumsy this year can be routine in two. |
+| "My clients will always want a human." | Many will, and licensee-in-the-loop keeps one in the transaction. Disruption begins with the customers who don't, such as for-sale-by-owner sellers and first-time renters, and spreads from there. |
+| "We survived Zillow." | Earlier platforms digitized *information*, and licensees still did the work. Agentic AI automates the *work itself*: messaging, negotiating and drafting. |
+| "The regulators will stop it." | Only if they have a clear mandate and the tools to act. Without them, the Uber and Airbnb pattern repeats. |
+| "It's just hype." | Some companies will fail, as many did after the dot-com bust. The capability won't go away, and neither did the internet. |
+
+None of this is a criticism of anyone's judgment. It is an invitation to look at the same facts through a different lens, and to act while acting is still easy. That is the purpose of the [Model Act](legislation.md) and the [Bill Memo](bill-memo.md).
 
 ## Model vendors can't solve this alone
 

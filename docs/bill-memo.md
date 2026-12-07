@@ -10,7 +10,7 @@ description: A generic model bill memo for legislative staff, covering the probl
 !!! info "How to use this memo"
     Copy it, put it in your state's memo format, and replace the bracketed items. The [State Adoption Guide](state-guide.md) walks through that process step by step. The [Model Act](legislation.md) is a *reference* that shows one way each provision could be written. It is not a substitute for your state's bill-drafting office.
 
-[Download the 1-Page Legislative Executive Brief (PDF)](assets/downloads/legislative-executive-brief.pdf){ .md-button .md-button--primary }
+[Download the 1-Page Legislative Executive Brief (PDF)](assets/downloads/Legislative-Executive-Brief.pdf){ .md-button .md-button--primary }
 
 ---
 

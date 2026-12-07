@@ -1,0 +1,121 @@
+/* American Real Estate Association brand palette */
+:root {
+  --ara-dark: #0a441e;
+  --ara-light: #82e072;
+}
+
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: #0a441e;
+  --md-primary-fg-color--light: #1b5e31;
+  --md-primary-fg-color--dark: #062e14;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+}
+
+[data-md-color-accent="custom"] {
+  --md-accent-fg-color: #2e8b47;
+  --md-accent-fg-color--transparent: rgba(46, 139, 71, 0.1);
+}
+
+[data-md-color-scheme="slate"][data-md-color-primary="custom"] {
+  --md-typeset-a-color: #82e072;
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #146c32;
+}
+
+/* Full ARA logo in the header: wider than the default square icon */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.7rem;
+  width: auto;
+}
+
+.md-nav__button.md-logo img {
+  height: 2.4rem;
+  width: auto;
+}
+
+/* Announcement bar in ARA light green */
+.md-banner {
+  background-color: var(--ara-light);
+  color: var(--ara-dark);
+}
+
+.md-banner a {
+  color: var(--ara-dark);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.md-banner .md-banner__button {
+  color: var(--ara-dark);
+}
+
+/* Primary buttons use the ARA dark green */
+.md-typeset .md-button--primary {
+  background-color: var(--ara-dark);
+  border-color: var(--ara-dark);
+  color: #ffffff;
+}
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  background-color: #2e8b47;
+  border-color: #2e8b47;
+  color: #ffffff;
+}
+
+/* Sign-up call to action shown at the bottom of every page */
+.aitf-cta {
+  margin: 3rem 0 1rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: 0.4rem;
+  background: var(--ara-dark);
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.6rem;
+}
+
+.aitf-cta__text {
+  flex: 1 1 22rem;
+}
+
+.aitf-cta__title {
+  margin: 0 0 0.3rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.aitf-cta__body {
+  margin: 0;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.md-typeset .aitf-cta a.aitf-cta__button {
+  display: inline-block;
+  padding: 0.6rem 1.3rem;
+  border-radius: 0.2rem;
+  background: var(--ara-light);
+  color: var(--ara-dark);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.md-typeset .aitf-cta a.aitf-cta__button:hover {
+  background: #ffffff;
+}
+
+/* Home page hero call to action */
+.aitf-hero-cta {
+  margin: 1.2rem 0 1.6rem;
+  padding: 1rem 1.2rem;
+  border-left: 0.3rem solid var(--ara-light);
+  background: var(--md-accent-fg-color--transparent);
+}

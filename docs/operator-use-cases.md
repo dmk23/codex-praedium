@@ -155,4 +155,4 @@ A well-capitalized licensed brokerage commits publicly to an "AI-first" model an
 
 ## Report a use case
 
-If you know of an AI service that appears to perform regulated brokerage activity without a supervising licensee, or a scraper using listing data without a license, submit it as a **case report** through the [RFC template](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md), or [sign up](participate.md#sign-up) and tell us in a workgroup. Public submissions describe conduct and must not accuse named parties. Documentation intended for regulators can be shared privately with the Task Force.
+If you know of an AI service that appears to perform regulated brokerage activity without a supervising licensee, or a scraper using listing data without a license, submit it as a **case report** through the [RFC template](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md), or [join the Task Force](https://join.realestateaitaskforce.com/) and tell us in a workgroup. Public submissions describe conduct and must not accuse named parties. Documentation intended for regulators can be shared privately with the Task Force.

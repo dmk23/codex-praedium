@@ -4,8 +4,8 @@
 Usage:
     python3 briefs/build_briefs.py [SITE_URL]
 
-SITE_URL defaults to the review preview. Pass the production URL when the
-site moves to its final domain, then commit the regenerated PDFs.
+SITE_URL defaults to the production site, https://realestateaitaskforce.com.
+Every reference to a page is a hyperlinked word, never a bare URL.
 Requires Google Chrome (headless) for HTML-to-PDF printing.
 """
 import html
@@ -17,40 +17,70 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "assets" / "downloads"
-SITE = (sys.argv[1] if len(sys.argv) > 1 else "https://dmk23.github.io/codex-praedium").rstrip("/")
-SITE_LABEL = SITE.replace("https://", "")
+SITE = (sys.argv[1] if len(sys.argv) > 1 else "https://realestateaitaskforce.com").rstrip("/")
+SITE_LABEL = "RealEstateAITaskForce.com"
+JOIN = "https://join.realestateaitaskforce.com/"
+JOIN_LABEL = "Join.RealEstateAITaskForce.com"
+ARA = "https://americanrea.org"
+LOGO = (ROOT / "docs" / "assets" / "ara-logo.svg").as_uri()
+
+# Download file names (capitalized for readability)
+FILENAMES = {
+    "legislative-executive-brief": "Legislative-Executive-Brief.pdf",
+    "practitioner-brief": "Practitioner-Brief.pdf",
+    "mls-brief": "MLS-Brief.pdf",
+    "consumer-brief": "Consumer-Brief.pdf",
+}
+
+
+def L(path, text):
+    """A hyperlinked word or phrase pointing to a page on the site."""
+    path, _, anchor = path.partition("#")
+    href = SITE + "/" + (path.strip("/") + "/" if path.strip("/") else "")
+    if anchor:
+        href += "#" + anchor
+    return f'<a href="{href}">{text}</a>'
+
+
+def J(text="Join the Task Force"):
+    return f'<a href="{JOIN}">{text}</a>'
 
 CSS = """
 @page { size: letter; margin: 0.45in 0.5in; }
 * { box-sizing: border-box; }
-body { font-family: Inter, 'DejaVu Sans', sans-serif; color: #1c2030; font-size: 9.6pt; line-height: 1.36; margin: 0; }
-.band { background: #283593; color: #fff; padding: 12px 16px 10px; border-radius: 6px; }
-.kicker { font-size: 7.8pt; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+body { font-family: Inter, 'DejaVu Sans', sans-serif; color: #17221a; font-size: 9.6pt; line-height: 1.36; margin: 0; }
+.band { background: #0a441e; color: #fff; padding: 12px 16px 10px; border-radius: 6px; display: flex; gap: 16px; align-items: center; }
+.band img { height: 46px; width: auto; flex: none; }
+.band .txt { flex: 1; border-left: 1.5px solid #82e072; padding-left: 14px; }
+.kicker { font-size: 7.8pt; letter-spacing: .08em; text-transform: uppercase; color: #82e072; font-weight: 600; }
+a { color: #146c32; text-decoration: underline; text-decoration-thickness: .6px; }
+.band a { color: #fff; }
 h1 { font-size: 16.5pt; line-height: 1.15; margin: 3px 0 4px; }
 .sub { font-size: 9.4pt; opacity: .95; }
-h2 { font-size: 10.6pt; color: #283593; margin: 10px 0 4px; border-bottom: 1.4px solid #c5cae9; padding-bottom: 2px; }
+h2 { font-size: 10.6pt; color: #0a441e; margin: 10px 0 4px; border-bottom: 1.4px solid #82e072; padding-bottom: 2px; }
 p { margin: 3px 0 5px; }
 ul { margin: 2px 0 4px; padding-left: 15px; }
 li { margin: 1.5px 0; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
 table { width: 100%; border-collapse: collapse; margin: 3px 0 4px; font-size: 9pt; }
-th, td { text-align: left; vertical-align: top; padding: 4px 6px; border-bottom: 1px solid #e3e5ee; }
-th { background: #e8eaf6; color: #1a237e; font-weight: 600; }
+th, td { text-align: left; vertical-align: top; padding: 4px 6px; border-bottom: 1px solid #dfeadc; }
+th { background: #e7f7e3; color: #0a441e; font-weight: 600; }
 .lead { font-size: 10.2pt; margin-top: 8px; }
-.callout { background: #fff8e1; border-left: 3px solid #f9a825; padding: 5px 9px; margin: 6px 0; font-size: 9pt; }
-.foot { margin-top: 8px; font-size: 7.6pt; color: #5c6275; border-top: 1px solid #d5d8e3; padding-top: 5px; }
+.callout { background: #eef9eb; border-left: 3px solid #0a441e; padding: 5px 9px; margin: 6px 0; font-size: 9pt; }
+.foot { margin-top: 8px; font-size: 7.6pt; color: #4d5a50; border-top: 1px solid #cfe3ca; padding-top: 5px; }
+.foot a { color: #146c32; }
 b, strong { font-weight: 600; }
-.num { color: #283593; font-weight: 700; }
+.num { color: #0a441e; font-weight: 700; }
 """
 
 
 def page(kicker, title, sub, body):
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>{html.escape(title)}</title>
 <style>{CSS}</style></head><body>
-<div class="band"><div class="kicker">{kicker}</div><h1>{title}</h1><div class="sub">{sub}</div></div>
+<div class="band"><a href="{ARA}"><img src="{LOGO}" alt="American Real Estate Association"></a><div class="txt"><div class="kicker">{kicker}</div><h1>{title}</h1><div class="sub">{sub}</div></div></div>
 {body}
-<div class="foot">Real Estate AI Task Force, an initiative of the American Real Estate Association &middot; Codex Praedium v0.1 Public RFC Draft (December 2026) &middot;
-Full text: <b>{SITE_LABEL}</b> &middot; Released under CC0-1.0. Model language for discussion, not legal advice; every state must adapt it to its own law.</div>
+<div class="foot">{L("", "Real Estate AI Task Force")}, an initiative of the <a href="{ARA}">American Real Estate Association</a> &middot; Codex Praedium v0.1 Public RFC Draft (December 2026) &middot;
+Full text at <b>{L("", SITE_LABEL)}</b> &middot; Join at <b>{J(JOIN_LABEL)}</b> &middot; Released under CC0-1.0. Model language for discussion, not legal advice; every state must adapt it to its own law.</div>
 </body></html>"""
 
 
@@ -100,8 +130,8 @@ BRIEFS = {
 <li>A dedicated <b>enforcement account</b> and an <b>annual public report</b>.</li>
 </ul>
 </div></div>
-<div class="callout"><b>Every state is different.</b> Start with the <b>Bill Memo</b> and the <b>State Adoption Guide</b>. The Model Act is a reference framework to adapt, not a bill to copy. On request, the Task Force can review an introduced bill against the Litmus Test.</div>
-<p><b>Learn more:</b> {SITE_LABEL}/bill-memo/ &middot; {SITE_LABEL}/state-guide/ &middot; Consumer and operator use cases: {SITE_LABEL}/consumer-use-cases/</p>
+<div class="callout"><b>Every state is different.</b> Start with the <b>{L("bill-memo", "Bill Memo")}</b> and the <b>{L("state-guide", "State Adoption Guide")}</b>. The {L("legislation", "Model Act")} is a reference framework to adapt, not a bill to copy. On request, the Task Force can review an introduced bill against the Litmus Test.</div>
+<p><b>Learn more:</b> {L("bill-memo", "Bill Memo")} &middot; {L("state-guide", "State Adoption Guide")} &middot; {L("why-act-now", "Why Inaction Is Not an Option")} &middot; {L("consumer-use-cases", "Consumer Use Cases")} &middot; {L("operator-use-cases", "Operator Use Cases")} &middot; <b>{J()}</b></p>
 """),
 
 "practitioner-brief": page(
@@ -133,8 +163,8 @@ BRIEFS = {
 <tr><td>Keep client financial data and wire details out of unvetted tools.</td><td>Keep tamper-evident records of AI-assisted approvals.</td></tr>
 <tr><td>Tell clients which AI tools you use, and how.</td><td>Make sure supervision capacity matches AI volume, and test for fair housing.</td></tr></table>
 <h2>Get involved. No GitHub needed</h2>
-<p>Join the <b>Frontline Practitioners &amp; End Users</b> track (agents, transaction coordinators, loan officers, escrow and title, appraisers, inspectors, property managers) or the <b>Brokerage Operations</b> track. Sign up and you'll be invited to town halls and workgroups where your input becomes part of the public record.</p>
-<p><b>Sign up:</b> {SITE_LABEL}/participate/ &middot; <b>Technical Standard and checklist:</b> {SITE_LABEL}/standards/</p>
+<p>Join the <b>{L("participate#choose-your-track", "Frontline Practitioners &amp; End Users")}</b> track (agents, transaction coordinators, loan officers, escrow and title, appraisers, inspectors, property managers) or the <b>Brokerage Operations</b> track. {J("Join the Task Force")} and you'll be invited to town halls and workgroups where your input becomes part of the public record.</p>
+<p><b>Learn more:</b> {L("standards", "Technical Standard and broker checklist")} &middot; {L("faq", "FAQ")} &middot; {L("participate", "Get Involved")} &middot; <b>{J()}</b></p>
 """),
 
 "mls-brief": page(
@@ -153,7 +183,7 @@ BRIEFS = {
 </div><div>
 <h2>How the standard helps</h2>
 <ul>
-<li>The Model Act directs commission enforcement programs to <b>coordinate with MLSs and data licensors</b>.</li>
+<li>The {L("legislation", "Model Act")} directs commission enforcement programs to <b>coordinate with MLSs and data licensors</b>.</li>
 <li>Investigative and subpoena authority over operators that market transaction services to residents.</li>
 <li>Evidence of unlicensed data use often points to unlicensed brokerage, and the reverse.</li>
 </ul>
@@ -165,7 +195,7 @@ BRIEFS = {
 <tr><td>A seat at the table</td><td>MLS data teams in the Technical &amp; AI Systems track, shaping controls and tools.</td></tr>
 <tr><td>No strings</td><td>Open to every MLS, whatever its affiliations. Copyright and data-license enforcement remain yours.</td></tr></table>
 <div class="callout"><b>Antitrust note:</b> Task Force work is public policy only. It never addresses MLS access decisions about specific competitors, fees or compensation.</div>
-<p><b>Learn more:</b> {SITE_LABEL}/operator-use-cases/ &middot; {SITE_LABEL}/standards/ &middot; <b>Sign up:</b> {SITE_LABEL}/participate/</p>
+<p><b>Learn more:</b> {L("operator-use-cases", "Operator Use Cases")} &middot; {L("standards", "Technical Standard and monitoring-tools roadmap")} &middot; {L("participate#an-invitation-to-mlss", "An invitation to MLSs")} &middot; <b>{J()}</b></p>
 """),
 
 "consumer-brief": page(
@@ -198,7 +228,7 @@ BRIEFS = {
 <li>Regulators equipped to stop operators who skip the rules.</li>
 </ul>
 </div></div>
-<p><b>Real examples, explained:</b> {SITE_LABEL}/consumer-use-cases/ &middot; <b>Share your experience:</b> {SITE_LABEL}/participate/</p>
+<p><b>Learn more:</b> {L("consumer-use-cases", "Consumer Use Cases: real examples, explained")} &middot; <b>Share your experience:</b> {J()}</p>
 """),
 }
 
@@ -212,7 +242,7 @@ def main():
         for name, doc in BRIEFS.items():
             src = pathlib.Path(tmp) / f"{name}.html"
             src.write_text(doc, encoding="utf-8")
-            dest = OUT / f"{name}.pdf"
+            dest = OUT / FILENAMES[name]
             subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu",
                             "--no-pdf-header-footer", f"--print-to-pdf={dest}", src.as_uri()],
                            check=True, capture_output=True, timeout=120)

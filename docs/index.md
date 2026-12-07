@@ -6,11 +6,17 @@ description: Codex Praedium is the open standard for licensee-in-the-loop AI in 
 
 ## The open standard for AI accountability in real estate
 
-**Consumer protection requires a fiduciary in the loop.** The Real Estate AI Task Force, an initiative of the **American Real Estate Association (ARA)**, publishes Codex Praedium. It is an open, state-level standard that keeps a licensed human professional accountable whenever AI does the work of a real estate licensee.
+**Consumer protection requires a fiduciary in the loop.** The [Real Estate AI Task Force](index.md), an initiative of the **[American Real Estate Association](https://americanrea.org) (ARA)**, publishes Codex Praedium. It is an open, state-level standard that keeps a licensed human professional accountable whenever AI does the work of a real estate licensee.
 
-[Download the 1-Page Legislative Brief (PDF)](assets/downloads/legislative-executive-brief.pdf){ .md-button .md-button--primary }
+<div class="aitf-hero-cta" markdown>
+
+**[Join the Real Estate AI Task Force](https://join.realestateaitaskforce.com/).** Choose a workgroup, get invited to town halls, and help finish the standard before comments close on January 31, 2027. It's free, and no technical skills are needed.
+
+[Join the Task Force](https://join.realestateaitaskforce.com/){ .md-button .md-button--primary }
 [Read the Bill Memo](bill-memo.md){ .md-button }
-[Sign Up to Participate](participate.md#sign-up){ .md-button }
+[Download the Legislative Brief (PDF)](assets/downloads/Legislative-Executive-Brief.pdf){ .md-button }
+
+</div>
 
 New here? The [one-page briefs](briefs.md) summarize the whole site for legislators, practitioners, MLSs and consumers.
 
@@ -109,15 +115,13 @@ Real estate licensing is state law, and every state is different, so there is no
 
 ## An open hand to the whole industry
 
-This standard belongs to everyone who holds a license and everyone who relies on one. We invite every trade association, every state and local association, every MLS, every brokerage and every technology company to adopt the Litmus Test, comment on the drafts, or support them in their state. Every business model is welcome, and contributors are credited in the public record. [Read the open invitation →](participate.md#an-open-invitation-to-industry-stakeholders)
+This standard belongs to everyone who holds a license and everyone who relies on one. We invite every trade association, every MLS, every brokerage and every technology company to adopt the Litmus Test, comment on the drafts, or support them in their state. By *trade association* we mean every industry group that touches a transaction: REALTOR® associations at every level, independent and multicultural brokerage associations, and the groups that represent lenders, appraisers, escrow and title, inspectors, property managers and proptech companies. Every business model is welcome, and contributors are credited in the public record. [Read the open invitation →](participate.md#an-open-invitation-to-industry-stakeholders)
 
 ## Get involved
 
-Technologists, brokers, attorneys, consumer advocates, frontline practitioners and consumers each have a track. **No technical skills or GitHub account are needed**: sign up and you'll be invited to town halls and workgroups. Drafts are open for public comment through **January 31, 2027**.
-
-[Sign up and choose your track →](participate.md#sign-up)
+Technologists, brokers, attorneys, consumer advocates, frontline practitioners and consumers each have a [track](participate.md#choose-your-track). **No technical skills or GitHub account are needed**: join and you'll be invited to town halls and workgroups. Drafts are open for public comment through **January 31, 2027**.
 
 ---
 
-*Chaired by **Dmitriy Kruglyak** ([bio](governance.md#leadership-and-disclosures)), in partnership with the **American Real Estate Association**. All source text and its full revision history are public on [GitHub](https://github.com/dmk23/codex-praedium).*
+*Chaired by **Dmitriy Kruglyak** ([bio](governance.md#leadership-and-disclosures)), in partnership with the **[American Real Estate Association](https://americanrea.org)**. All source text and its full revision history are public on [GitHub](https://github.com/dmk23/codex-praedium).*
 

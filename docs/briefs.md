@@ -9,10 +9,10 @@ description: Downloadable one-page PDF briefs summarizing Codex Praedium for leg
 
 | Brief | For | What it covers | Download |
 | :--- | :--- | :--- | :--- |
-| **Legislative Executive Brief** | Legislators and legislative staff seeing the issue for the first time | The problem, why existing law falls short, the 3-Point Litmus Test, key provisions, enforcement, and what the bill does *not* do | [PDF](assets/downloads/legislative-executive-brief.pdf) |
-| **AI Can Help You. It Can't Replace Your License.** | Agents, brokers and affiliated professionals | What changes, what doesn't, why it protects you, and a practical checklist | [PDF](assets/downloads/practitioner-brief.pdf) |
-| **Protect Your Listing Data. Protect Consumers.** | MLS leaders and data teams | Scraping as an enabler of unlicensed AI brokerage, how the standard helps, and what the Task Force offers MLSs | [PDF](assets/downloads/mls-brief.pdf) |
-| **Before You Let AI Handle Your Home** | Buyers, sellers, tenants and landlords | Six questions to ask any AI real estate service, and the warning signs to watch for | [PDF](assets/downloads/consumer-brief.pdf) |
+| **Legislative Executive Brief** | Legislators and legislative staff seeing the issue for the first time | The problem, why existing law falls short, the 3-Point Litmus Test, key provisions, enforcement, and what the bill does *not* do | [PDF](assets/downloads/Legislative-Executive-Brief.pdf) |
+| **AI Can Help You. It Can't Replace Your License.** | Agents, brokers and affiliated professionals | What changes, what doesn't, why it protects you, and a practical checklist | [PDF](assets/downloads/Practitioner-Brief.pdf) |
+| **Protect Your Listing Data. Protect Consumers.** | MLS leaders and data teams | Scraping as an enabler of unlicensed AI brokerage, how the standard helps, and what the Task Force offers MLSs | [PDF](assets/downloads/MLS-Brief.pdf) |
+| **Before You Let AI Handle Your Home** | Buyers, sellers, tenants and landlords | Six questions to ask any AI real estate service, and the warning signs to watch for | [PDF](assets/downloads/Consumer-Brief.pdf) |
 
 ## The 30-second version
 
@@ -22,4 +22,3 @@ description: Downloadable one-page PDF briefs summarizing Codex Praedium for leg
 * **What it is not:** a ban on AI, a rule about commissions, or a limit on what consumers can do for themselves.
 
 [Read the Bill Memo](bill-memo.md){ .md-button .md-button--primary }
-[Sign Up to Participate](participate.md#sign-up){ .md-button }
