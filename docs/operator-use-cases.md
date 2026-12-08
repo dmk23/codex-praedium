@@ -15,22 +15,36 @@ description: Anonymized real-world patterns of how operators deploy AI in real e
 
 ## Summary
 
+Patterns are organized in **four groups**, and each is numbered by group and then by pattern: OP-4.1 is the first pattern in group 4. Groups 1 to 3 come from documented services. Group 4 is illustrative.
+
+1. [AI services that stand in for the agent](#1-ai-services-that-stand-in-for-the-agent): OP-1.1, OP-1.2, OP-1.3, OP-1.4
+2. [Outreach, identity and leasing](#2-outreach-identity-and-leasing): OP-2.1, OP-2.2, OP-2.3
+3. [Enablers and scale](#3-enablers-and-scale): OP-3.1, OP-3.2, OP-3.3
+4. [The physical world (illustrative)](#4-the-physical-world-illustrative): OP-4.1, OP-4.2, OP-4.3
+
 | # | Pattern | Regulated activity at issue | Model Act |
 | :--- | :--- | :--- | :--- |
-| OP-1 | AI-managed FSBO marketplace | Listing, pricing and negotiating for both parties | [§3](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage), [§4](legislation.md#section-4-licensee-in-the-loop-requirements) |
-| OP-2 | AI "home agent" that replaces the human | Individual pricing advice, offer comparison, guidance to closing | [§2(j)](legislation.md#section-2-definitions), [§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements) |
-| OP-3 | AI buyer guide that disclaims agency | Advising buyers on price, terms and offers | [§3(c)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage), [§5](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
-| OP-4 | Subscription offer-writing and negotiation platform | Preparing binding documents and handling counters for a fee | [§2(j)(2)](legislation.md#section-2-definitions), [§9(a)(2)](legislation.md#section-9-exemptions-and-safe-harbor) |
-| OP-5 | Autonomous AI voice and outreach agents | Soliciting sellers and booking listing appointments | [§2(j)(5)](legislation.md#section-2-definitions), [§4(e)](legislation.md#section-4-licensee-in-the-loop-requirements) |
-| OP-6 | Brokerage marketed as an "AI agent" persona | Consumer confusion about who the fiduciary is | [§4(e)](legislation.md#section-4-licensee-in-the-loop-requirements), [§5](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
-| OP-7 | AI leasing agent | Negotiating leases and screening tenants for owners | [§2(j)](legislation.md#section-2-definitions), [§7](legislation.md#section-7-fair-housing-and-algorithmic-steering) |
-| OP-8 | Listing-data scrapers feeding unlicensed agents | Using MLS listing content without a license to power brokerage services | [§8](legislation.md#section-8-enforcement) |
-| OP-9 | Open-source "DIY real estate agent" toolkits | Enabling anyone to deploy an unlicensed agent | [§2(i)](legislation.md#section-2-definitions), [§3](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage) |
-| OP-10 | Licensed firm automating fiduciary work at scale | Nominal supervision of high-volume AI activity | [§3(d)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage), [§6(b)](legislation.md#section-6-broker-supervision-of-ai-systems) |
+| OP-1.1 | AI-managed FSBO marketplace | Listing, pricing and negotiating for both parties | [§3](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage), [§4](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| OP-1.2 | AI "home agent" that replaces the human | Individual pricing advice, offer comparison, guidance to closing | [§2(j)](legislation.md#section-2-definitions), [§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| OP-1.3 | AI buyer guide that disclaims agency | Advising buyers on price, terms and offers | [§3(c)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage), [§5](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
+| OP-1.4 | Subscription offer-writing and negotiation platform | Preparing binding documents and handling counters for a fee | [§2(j)(2)](legislation.md#section-2-definitions), [§9(a)(2)](legislation.md#section-9-exemptions-and-safe-harbor) |
+| OP-2.1 | Autonomous AI voice and outreach agents | Soliciting sellers and booking listing appointments | [§2(j)(5)](legislation.md#section-2-definitions), [§4(e)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| OP-2.2 | Brokerage marketed as an "AI agent" persona | Consumer confusion about who the fiduciary is | [§4(e)](legislation.md#section-4-licensee-in-the-loop-requirements), [§5](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
+| OP-2.3 | AI leasing agent | Negotiating leases and screening tenants for owners | [§2(j)](legislation.md#section-2-definitions), [§7](legislation.md#section-7-fair-housing-and-algorithmic-steering) |
+| OP-3.1 | Listing-data scrapers feeding unlicensed agents | Using MLS listing content without a license to power brokerage services | [§8](legislation.md#section-8-enforcement) |
+| OP-3.2 | Open-source "DIY real estate agent" toolkits | Enabling anyone to deploy an unlicensed agent | [§2(i)](legislation.md#section-2-definitions), [§3](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage) |
+| OP-3.3 | Licensed firm automating fiduciary work at scale | Nominal supervision of high-volume AI activity | [§3(d)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage), [§6(b)](legislation.md#section-6-broker-supervision-of-ai-systems) |
+| OP-4.1 | Remote-only AI listing service | Pricing, describing and disclosing a property no one has seen | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation), [§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| OP-4.2 | Unaccompanied self-tours run by AI | Showing property and answering condition questions with no one present | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation), [§4(d)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| OP-4.3 | Remote AI transaction coordinator | Managing inspections, repairs and the walk-through from data alone | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation), [§4(c)](legislation.md#section-4-licensee-in-the-loop-requirements) |
 
 ---
 
-## OP-1. AI-managed FSBO marketplace
+## 1. AI services that stand in for the agent
+
+Documented services that advise, price, write offers or negotiate for consumers.
+
+### OP-1.1. AI-managed FSBO marketplace
 
 A nationwide for-sale-by-owner marketplace in which AI agents handle both sides: they help sellers list and price, field buyer inquiries, schedule showings and negotiate. The 2025 white paper described this pattern as an AI-run FSBO platform whose terms of service disclaim brokerage status while it performs a broker's functions.
 
@@ -41,9 +55,9 @@ A nationwide for-sale-by-owner marketplace in which AI agents handle both sides:
     The marketplace operates under a licensed brokerage. A named supervising licensee is disclosed to each party, any dual representation is disclosed and consented to as state law requires, and offers and counteroffers are approved by a licensee before they are sent.
 
 **Model Act:** [§3(b)–(c)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage) treat the unlicensed operator as engaged in brokerage and void the disclaimer. [§4](legislation.md#section-4-licensee-in-the-loop-requirements) sets out the compliant model.
-**Status, late 2026:** The documented platform has pivoted to an investor deal-screening product, and its marketplace pages no longer resolve. The pattern is easy to reproduce (see OP-9).
+**Status, late 2026:** The documented platform has pivoted to an investor deal-screening product, and its marketplace pages no longer resolve. The pattern is easy to reproduce (see OP-3.2).
 
-## OP-2. AI "home agent" that replaces the human
+### OP-1.2. AI "home agent" that replaces the human
 
 A consumer app that markets an AI agent as doing the work end to end. Its 2025 beta stated that AI would do all the work and replace humans. The current version recommends a list price or budget, compares homes and offers, preps, lists and prices a home, and guides the consumer through closing, with an option to bring in a human agent.
 
@@ -55,7 +69,7 @@ A consumer app that markets an AI agent as doing the work end to end. Its 2025 b
 
 **Model Act:** Advisory output is Tier 2 and binding output is Tier 3 ([§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements)). A consumer using a free tool for their own home is exempt ([§9(a)(2)](legislation.md#section-9-exemptions-and-safe-harbor)).
 
-## OP-3. AI buyer guide that disclaims agency
+### OP-1.3. AI buyer guide that disclaims agency
 
 A buyer-only service that advises buyers on every key decision, including writing offers, while its FAQs disclaim any agency relationship.
 
@@ -67,7 +81,7 @@ A buyer-only service that advises buyers on every key decision, including writin
 
 **Model Act:** [§3(c)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage) and [§5](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation).
 
-## OP-4. Subscription offer-writing and negotiation platform
+### OP-1.4. Subscription offer-writing and negotiation platform
 
 A platform, on a monthly subscription, that turns a questionnaire into a complete set of offer documents. It then manages counters, amendments and seller communications through closing. It states that it is not a brokerage and that buyers sign on their own behalf, and it markets itself as a way to avoid agent commissions.
 
@@ -79,7 +93,13 @@ A platform, on a monthly subscription, that turns a questionnaire into a complet
 
 **Model Act:** [§2(j)(2)](legislation.md#section-2-definitions) and the self-help limit in [§9(a)(2)](legislation.md#section-9-exemptions-and-safe-harbor). The Act takes no position on fees.
 
-## OP-5. Autonomous AI voice and outreach agents
+---
+
+## 2. Outreach, identity and leasing
+
+Documented patterns in how AI contacts consumers, presents itself and handles leases.
+
+### OP-2.1. Autonomous AI voice and outreach agents
 
 A homeowner fills in a "what's my home worth?" form at 2:00 a.m., and an AI voice agent calls back within minutes, qualifies their intent to sell, and books a listing appointment. A related pattern is AI "seller farming": personalized AI-written outreach to homeowners in a target ZIP code to generate listings.
 
@@ -91,7 +111,7 @@ A homeowner fills in a "what's my home worth?" form at 2:00 a.m., and an AI voic
 
 **Model Act:** Solicitation is regulated activity under [§2(j)(5)](legislation.md#section-2-definitions), and disclosure is required at first contact under [§4(e)](legislation.md#section-4-licensee-in-the-loop-requirements).
 
-## OP-6. Brokerage marketed as an "AI agent" persona
+### OP-2.2. Brokerage marketed as an "AI agent" persona
 
 A licensed brokerage markets a named AI persona as "the world's first AI real estate agent" that "pays you" a share of "her" commission, while licensed human agents in fact write the offers and handle the transaction. Its FAQs may say the AI can do "anything a traditional agent can do," including negotiating. Some versions also show inconsistent advertised rebate figures on different pages.
 
@@ -103,7 +123,7 @@ A licensed brokerage markets a named AI persona as "the world's first AI real es
 
 **Model Act:** Disclosure under [§4(e)](legislation.md#section-4-licensee-in-the-loop-requirements), and fiduciary duties staying with the licensee under [§5](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation). This pattern is mostly compliant in structure. It shows why clear disclosure rules help licensed firms that use AI, too.
 
-## OP-7. AI leasing agent
+### OP-2.3. AI leasing agent
 
 An AI system markets rentals, answers prospective tenants, screens applicants and negotiates lease terms for property owners, often around the clock and across many properties.
 
@@ -115,7 +135,13 @@ An AI system markets rentals, answers prospective tenants, screens applicants an
 
 **Model Act:** [§2(j)](legislation.md#section-2-definitions) (leasing for others) and [§7](legislation.md#section-7-fair-housing-and-algorithmic-steering) (fair housing monitoring).
 
-## OP-8. Listing-data scrapers feeding unlicensed agents
+---
+
+## 3. Enablers and scale
+
+Documented patterns that supply data or code to unlicensed services, or stretch one license over automated volume.
+
+### OP-3.1. Listing-data scrapers feeding unlicensed agents
 
 Unlicensed AI agents need listing data: photos, descriptions, agent remarks and status changes. MLSs and their participants invest heavily in that content, and license it under strict terms. Web scrapers can harvest it at scale from listing displays and syndication feeds and use it to power AI services that market transaction execution to consumers, without any data license or brokerage license.
 
@@ -127,7 +153,7 @@ Unlicensed AI agents need listing data: photos, descriptions, agent remarks and 
 
 **Why this matters for MLSs.** Copyright and data-license enforcement are MLS and participant rights under federal and contract law. A state license law cannot replace them, but the two efforts reinforce each other. Unlicensed AI operators often rely on unlicensed data, and the evidence that shows one frequently shows the other. Under [§8](legislation.md#section-8-enforcement), the commission's enforcement program coordinates with MLSs and data licensors. The Task Force invites MLSs to help design [monitoring tools](standards.md#future-monitoring-and-enforcement-tools) that serve both purposes. See the [invitation to MLSs](participate.md#an-invitation-to-mlss).
 
-## OP-9. Open-source "DIY real estate agent" toolkits
+### OP-3.2. Open-source "DIY real estate agent" toolkits
 
 Free tutorials and code repositories show anyone how to build an autonomous AI agent for the home-buying process, with walkthrough videos.
 
@@ -139,7 +165,7 @@ Free tutorials and code repositories show anyone how to build an autonomous AI a
 
 **Model Act:** It regulates the **operator**, whoever deploys the system for consumers ([§2(i)](legislation.md#section-2-definitions)), not developers or the publication of code. That keeps the law focused on conduct and on firm constitutional footing.
 
-## OP-10. Licensed firm automating fiduciary work at scale
+### OP-3.3. Licensed firm automating fiduciary work at scale
 
 A well-capitalized licensed brokerage commits publicly to an "AI-first" model and to sharply reducing its human agents. Consumers deal mostly with the platform, while a small licensed staff is nominally responsible for a very large volume of AI-driven transactions.
 
@@ -150,6 +176,48 @@ A well-capitalized licensed brokerage commits publicly to an "AI-first" model an
     Automate freely, with supervisory capacity proportionate to the AI activity, review of every binding approval, and audit records that show the supervision actually happened.
 
 **Model Act:** [§6(b)](legislation.md#section-6-broker-supervision-of-ai-systems) supervisory capacity, and [§3(d)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage) on lending a license.
+
+---
+
+## 4. The physical world (illustrative)
+
+**Illustrative patterns**, not documented services: they describe how AI services built today could easily handle the physical side of a transaction, and the consumer harms that follow. Each one is a plausible extension of tools already on the market. See [Real Estate Is Physical](physical-world.md).
+
+### OP-4.1. Remote-only AI listing service
+
+A service lists a home without anyone visiting it. The seller uploads phone photos and answers a questionnaire. AI writes the description, recommends the price, enhances the photos and fills in the seller's disclosure form from the seller's answers.
+
+!!! failure "Wrong way"
+    No one representing the seller ever sees the property. Defects that a visit would have revealed go unmentioned, the photos are enhanced without disclosure, and the price reflects the pictures rather than the house. Buyers who rely on the listing are misled, and the seller faces liability for disclosures an AI drafted.
+
+!!! success "Right way"
+    AI does the drafting, research and photo work. A licensee walks the property, or arranges for it to be inspected, before the listing goes live. They check the description and measurements against what they saw, make sure altered images are labeled, and review the disclosures with the seller. Where state law imposes a visual-inspection duty, such as [California Civil Code § 2079](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/), the licensee performs it.
+
+**Model Act:** Pricing advice is Tier 2 ([§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements)). [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) keeps the licensee's duties to inspect, investigate and disclose in place, and requires statements about condition to show their source.
+
+### OP-4.2. Unaccompanied self-tours run by AI
+
+A platform lets buyers or renters tour homes alone with a smart-lock code, while an AI assistant answers their questions by chat. Self-touring is already common in single-family rentals and some home sales.
+
+!!! failure "Wrong way"
+    The AI answers questions about condition, noise, the neighborhood and the HOA from whatever data it has, and no one checks. Identity checks are minimal, vacant homes are exposed, and a visitor who notices a problem has no one to tell.
+
+!!! success "Right way"
+    Self-touring stays available as a convenience. A named licensee supervises the program and verifies visitors' identities. Questions about condition or the neighborhood go to a person who knows the property, and the licensee checks the home regularly between visits.
+
+**Model Act:** Escalation to a human ([§4(d)](legislation.md#section-4-licensee-in-the-loop-requirements)); [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) for statements about condition; fair housing monitoring of who is offered tours ([§7](legislation.md#section-7-fair-housing-and-algorithmic-steering)).
+
+### OP-4.3. Remote AI transaction coordinator
+
+An AI coordinator manages the transaction from contract to close: it schedules inspections, builds the repair request, tracks repairs and sends the buyer a walk-through checklist.
+
+!!! failure "Wrong way"
+    Repairs are marked complete on the seller's word and a photo. The walk-through is a form the buyer fills out alone. When the inspector's report reveals something serious, the system treats it as one more line item.
+
+!!! success "Right way"
+    AI keeps the schedule and the paperwork. A licensee reads the inspection findings in context, recommends specialists, confirms that repairs were done, with receipts and permits, and attends the walk-through before anything binding is signed.
+
+**Model Act:** Repair addenda and releases are binding documents that need pre-execution sign-off ([§4(c)](legislation.md#section-4-licensee-in-the-loop-requirements)). [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) applies to statements that repairs were completed.
 
 ---
 

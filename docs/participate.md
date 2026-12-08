@@ -47,7 +47,7 @@ Specialists can join one of five [advisory tracks](governance.md#advisory-tracks
 | **Brokerage Operations & Supervision** | Managing and designated brokers, compliance officers, risk managers | Make sure the supervision and AI-policy duties work for firms of every size and business model. |
 | **State Legislative & Legal** | Real estate attorneys, former regulators, state policy volunteers | Adapt the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) to state law, and support the [State Adoption Guide](state-guide.md) process. |
 | **Consumer & Fiduciary Advocacy** | Consumer protection advocates, housing and fair housing experts, policy analysts | Assess risks for buyers, sellers and tenants, and strengthen the [Consumer Use Cases](consumer-use-cases.md). |
-| **Frontline Practitioners & End Users** | People who use these systems or are served by them every day: real estate agents and team members, transaction coordinators, leasing agents and property managers, loan officers and mortgage brokers, escrow, title and closing professionals, appraisers, home inspectors, insurance agents, relocation specialists, **and consumers**: buyers, sellers, tenants and landlords | Tell us how AI tools actually work in real transactions, where licensee-in-the-loop helps or gets in the way, and what a good experience looks like from the user's side. |
+| **Frontline Practitioners & End Users** | People who use these systems or are served by them every day: real estate agents and team members, transaction coordinators, leasing agents and property managers, loan officers and mortgage brokers, escrow, title and closing professionals, appraisers, home inspectors, insurance agents, relocation specialists, **and consumers**: buyers, sellers, tenants and landlords | Tell us how AI tools actually work in real transactions, where licensee-in-the-loop helps or gets in the way, and what a good experience looks like from the user's side. Share **field stories**: problems you found at a property, or knew about from experience, that no data would have shown (see [Real Estate Is Physical](physical-world.md)). |
 
 The **Frontline Practitioners & End Users** track is about real-world experience and usability. The **Consumer & Fiduciary Advocacy** track is about policy analysis on consumers' behalf. The **Brokerage Operations** track is about how firms supervise.
 
@@ -84,7 +84,7 @@ Organizations take part by [joining the Task Force](https://join.realestateaitas
 
 ## An invitation to MLSs
 
-Unlicensed AI operators depend on listing data. Web scrapers that harvest MLS listing content and photos without a license, and use them to power unlicensed AI services, harm MLSs, their participants and consumers alike. See [Operator Use Case OP-8](operator-use-cases.md#op-8-listing-data-scrapers-feeding-unlicensed-agents).
+Unlicensed AI operators depend on listing data. Web scrapers that harvest MLS listing content and photos without a license, and use them to power unlicensed AI services, harm MLSs, their participants and consumers alike. See [Operator Use Case OP-3.1](operator-use-cases.md#op-31-listing-data-scrapers-feeding-unlicensed-agents).
 
 The Task Force offers MLSs, whatever their affiliations, a practical partnership:
 

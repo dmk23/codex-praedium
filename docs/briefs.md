@@ -18,6 +18,7 @@ description: Downloadable one-page PDF briefs summarizing Codex Praedium for leg
 
 * **The problem:** AI can now do the work of a real estate licensee, and some operators sell that work while disclaiming any license, duty or liability.
 * **The principle:** software may assist, but a named, licensed professional must stay accountable, and must sign off before anything binding is sent.
+* **Why it matters:** real estate is physical. Contamination, defects, boundary problems and local history are found on site or in local memory, not in data. A licensee can be there, and can be held accountable. See [Real Estate Is Physical](physical-world.md).
 * **The fix:** a state law that keeps a licensee in the loop and gives the regulator a real enforcement program for unlicensed operators. Each state adapts it to its own law, starting from the [Bill Memo](bill-memo.md).
 * **What it is not:** a ban on AI, a rule about commissions, or a limit on what consumers can do for themselves.
 

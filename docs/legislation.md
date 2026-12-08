@@ -39,7 +39,8 @@ The Act has ten sections. Terms in quotation marks are defined in [Section 2](#s
 3. Software terms of service and disclaimers are being used to deny that such activity is brokerage. Consumers are left without a fiduciary, without a license to hold accountable, and without a regulator with clear jurisdiction.
 4. A consumer harmed by an unlicensed operator has none of the protections that license law provides: no fiduciary, no mandated agency or property disclosures, no disciplinary process, and no access to the [State real estate recovery fund].
 5. Existing prohibitions on unlicensed activity are difficult to enforce against software operators, many of them located out of state, without a clear mandate, investigative tools and dedicated resources.
-6. Licensed professionals and consumers benefit from AI tools. The public interest is best served by rules that are technology-neutral and apply equally to every business model.
+6. Many material facts about real property are physical: the condition of a structure, the lot and its surroundings, and local history that is not in any record. They are often discoverable only by someone present at the property or familiar with the area. An AI system relying on photographs, records and statements supplied by others may not detect them, and no one may be accountable for the omission.
+7. Licensed professionals and consumers benefit from AI tools. The public interest is best served by rules that are technology-neutral and apply equally to every business model.
 
 **(c) Purpose.** The purpose of this Act is to ensure that whenever an AI system performs regulated brokerage activity, an identifiable licensee supervises it and is accountable for it, and the [Commission] can enforce the law against anyone who performs that activity without a license. It is not the purpose of this Act to restrict the development or use of AI tools by licensees or consumers.
 
@@ -146,8 +147,16 @@ The [Commission] may prescribe the form of the disclosure. A model disclosure ap
 
 **(e) Allocation of accountability.** The supervising licensee and supervising broker are accountable to the client for the AI system's outputs as if the licensee had performed the act personally. Nothing in this section relieves an operator, developer or vendor of liability under this Act or any other law.
 
+**(f) Physical facts and diligence.** Using an AI system does not reduce any duty a licensee owes under [State law] to inspect, investigate, verify or disclose facts about the physical condition of real property or its surroundings. In particular:
+
+1. In the course of regulated brokerage activity, a statement about the physical condition of a property, its boundaries or improvements, or its surroundings that an AI system generates or summarizes for a consumer is advisory output under Section 4(b), whether it is drawn from photographs, sensor or image analysis, public records or a party's statements.
+2. The statement must identify its source. Where the licensee has not verified it, the statement must say so and recommend appropriate inspection or verification.
+3. A licensee may not represent that a condition has been inspected, a repair completed, or a property found in the agreed condition based solely on AI-generated or AI-gathered information that the licensee has not reviewed.
+
 !!! note "Drafter's commentary"
     Subsection (e) keeps the client's remedy simple: there is always a licensed person who owes the duty. Vendors are not given a free pass. Their liability for unlicensed brokerage (Section 3), consumer protection violations and contract breaches remains in place.
+
+    Subsection (f) is technology-neutral. It doesn't require a licensee to visit every property or forbid cameras, drones, sensors or virtual tours. It keeps the existing duties of diligence in force when AI is involved, and makes the source of every condition statement visible to the consumer. In states with an express inspection duty, such as California's requirement that a seller's broker make a reasonably competent and diligent visual inspection ([Civil Code § 2079](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/)), that duty applies unchanged. See [Real Estate Is Physical](physical-world.md).
 
 ---
 

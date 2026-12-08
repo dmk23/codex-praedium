@@ -90,7 +90,7 @@ BRIEFS = {
     "Licensee-in-the-Loop: Keep a Licensed Fiduciary Accountable When AI Does Real Estate Work",
     "A plain-language summary for legislators and legislative staff seeing this issue for the first time.",
     f"""
-<p class="lead"><b>The issue.</b> AI agents can now search listings, contact buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Some operators sell these services to the public while stating in their terms that they are "not a brokerage." When something goes wrong, the consumer has no fiduciary, no licensee to hold accountable, and often no practical remedy.</p>
+<p class="lead"><b>The issue.</b> AI agents can now search listings, contact buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Some operators sell these services to the public while stating in their terms that they are "not a brokerage." When something goes wrong, the consumer has no fiduciary, no licensee to hold accountable, and often no practical remedy. And real estate is physical: contamination, defects and local history are found on site, not in the data an AI sees.</p>
 <div class="cols"><div>
 <h2>Why existing law isn't enough</h2>
 <ul>
@@ -146,7 +146,7 @@ BRIEFS = {
 <li><b>A level playing field:</b> unlicensed operators can't undercut you by skipping licensing, supervision and liability.</li>
 <li><b>Clear rules:</b> you know exactly what supervision looks like.</li>
 <li><b>Safe harbor:</b> follow the standard and you are presumed to have supervised reasonably.</li>
-<li><b>Your value is recognized:</b> judgment, local knowledge and fiduciary duty are what consumers can't get from a bot.</li>
+<li><b>Your value is recognized:</b> being at the property, knowing the neighborhood, judgment and fiduciary duty are what consumers can't get from a bot.</li>
 </ul>
 </div><div>
 <h2>What stays the same</h2>
@@ -161,7 +161,7 @@ BRIEFS = {
 <tr><td>Review AI output before it reaches a client or counterparty.</td><td>Adopt a written AI policy: approved tools, training, review.</td></tr>
 <tr><td>Never let AI send an offer, counter or addendum you haven't approved.</td><td>Make sure vendor contracts protect client data.</td></tr>
 <tr><td>Keep client financial data and wire details out of unvetted tools.</td><td>Keep tamper-evident records of AI-assisted approvals.</td></tr>
-<tr><td>Tell clients which AI tools you use, and how.</td><td>Make sure supervision capacity matches AI volume, and test for fair housing.</td></tr></table>
+<tr><td>Tell clients which AI tools you use, and how. Never pass off AI-gathered condition facts as verified.</td><td>Make sure supervision capacity matches AI volume, and test for fair housing.</td></tr></table>
 <h2>Get involved. No GitHub needed</h2>
 <p>Join the <b>{L("participate#choose-your-track", "Frontline Practitioners &amp; End Users")}</b> track (agents, transaction coordinators, loan officers, escrow and title, appraisers, inspectors, property managers) or the <b>Brokerage Operations</b> track. {J("Join the Task Force")} and you'll be invited to town halls and workgroups where your input becomes part of the public record.</p>
 <p><b>Learn more:</b> {L("standards", "Technical Standard and broker checklist")} &middot; {L("faq", "FAQ")} &middot; {L("participate", "Get Involved")} &middot; <b>{J()}</b></p>
@@ -219,6 +219,7 @@ BRIEFS = {
 <li>"We're just software" while it negotiates or writes offers for you.</li>
 <li>Wire instructions arriving by chat, from no person you can call to confirm.</li>
 <li>A caller who never says it's an AI.</li>
+<li>No one from the service has ever seen the home.</li>
 </ul>
 </div><div>
 <h2>What we are working for</h2>

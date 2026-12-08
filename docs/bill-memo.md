@@ -29,7 +29,7 @@ To make sure that when software performs work that state law reserves to license
 | **Scope by activity** | Covers any AI system that performs regulated brokerage activity for compensation, judged by what it does, not by what the operator calls it. General information, public listings and home-value estimates, consumer self-help, and licensees' internal tools are excluded. |
 | **Identifiable licensee** | Every consumer-facing AI workflow that performs brokerage activity has a named, supervising licensee, disclosed to the consumer with license number and brokerage. |
 | **Tiered oversight** | General information needs only a disclosure. Transaction advice needs a path to a human and after-the-fact review. Offers, counteroffers and contracts need licensee sign-off *before* they are sent. |
-| **Fiduciary duties preserved** | AI use does not reduce any duty owed to the client. Disclaimers in terms of service can't waive licensing or fiduciary duties. Client data can't be used to train others' models without consent. |
+| **Fiduciary duties preserved** | AI use does not reduce any duty owed to the client, including existing duties to inspect, investigate and disclose the physical condition of a property. Statements about condition must say where they came from. Disclaimers in terms of service can't waive licensing or fiduciary duties. Client data can't be used to train others' models without consent. |
 | **Broker supervision** | Brokerages using AI adopt a written AI supervision policy, keep audit records, and keep enough supervisory capacity for the volume of AI-assisted activity. |
 | **Fair housing** | AI used in brokerage may not steer or discriminate, and must be monitored for discriminatory outcomes. |
 | **Enforcement program** | Directs the [Commission] to establish an unlicensed-AI enforcement program, gives it investigative and subpoena authority over operators that market transaction services to state residents, and requires an annual public report. |
@@ -38,6 +38,8 @@ To make sure that when software performs work that state law reserves to license
 ## Justification
 
 Autonomous AI agents can now search listings, contact buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Some operators offer these services to the public for a fee while stating in their terms of service that they are "not a brokerage." When something goes wrong, such as a missed contingency deadline, a wrong figure in a contract, or advice that serves the operator rather than the consumer, the consumer has no fiduciary, no licensee to hold accountable, and often no practical remedy.
+
+Real estate is also physical. Many of the facts that matter most, such as contamination, water damage, unpermitted work, a boundary problem or a neighborhood hazard, are found by someone on site or someone who knows the area, not in the photos and records an AI system works from. In a real case shared with the Task Force, a listing agent discovered while the home was in contract that it was a meth house. The agent triaged the situation, worked out which laws applied, ordered remediation, obtained regulatory clearance and supported the sellers in litigation to recover their damages. An autonomous system would likely have missed the problem or had no one to act on it. See [Real Estate Is Physical](physical-world.md).
 
 Existing license law already prohibits unlicensed brokerage. But commissions report that they lack a clear statutory mandate, investigative tools and resources to pursue software operators, many of which are based out of state. Meanwhile, open-source tools let anyone launch a new unlicensed AI service in days. The bill closes that gap without banning AI and without restricting the tools licensed professionals and consumers use. It confirms what license law has always required: a licensed, accountable professional stands behind every transaction, whatever tools are used.
 
@@ -65,6 +67,8 @@ The [Commission] will need resources to run the enforcement program. The bill [c
 ## Anticipated questions
 
 **Doesn't existing law already cover this?** It prohibits unlicensed brokerage, but it doesn't give the commission a mandate, tools or funding to pursue software operators. Disclaimers, out-of-state incorporation and "we're just software" claims make enforcement slow and uncertain. See [Why Inaction Is Not an Option](why-act-now.md).
+
+**Does this require an agent to visit every property?** No. The bill doesn't mandate site visits or ban cameras, drones, sensors or virtual tours. It keeps a licensee's existing duties of diligence in force when AI is used, and requires condition statements to show their source, so consumers know what has actually been checked.
 
 **Is this protectionism?** No. The bill sets no fees, excludes no business model, and lets any company compete by getting licensed or partnering with a licensee. It also protects competition by keeping independent human fiduciaries, not a single shared algorithm, as the decision-makers in each transaction.
 

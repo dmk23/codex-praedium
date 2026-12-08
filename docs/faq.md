@@ -61,6 +61,9 @@ description: Questions about the Fiduciary AI Accountability Act, covering what 
 ??? question "Where's the evidence that this is actually happening?"
     Platforms offering AI-run brokerage services were documented, with links to their own marketing and terms, and reported to regulators in May 2025. See [Operator Use Cases](operator-use-cases.md). Harm to consumers usually surfaces late, often only after a deal fails. See [Consumer Use Cases](consumer-use-cases.md).
 
+??? question "Why does it matter that real estate is physical?"
+    Many of the facts that matter most are on site or in local memory, not in a database: contamination, water damage, odors and noise, unpermitted work, boundary problems, a street that floods. An AI system works from photos, records and what a party tells it, and these are often curated, outdated or incomplete. A licensee can see the property, remember the neighborhood, meet the people involved, and answer for the judgment calls. See [Real Estate Is Physical](physical-world.md), including a real case of contamination discovered in the middle of a transaction.
+
 ??? question "Won't new rules mostly burden licensed agents?"
     Not this one. It's aimed at operators. Licensees who already supervise their AI tools have little to change, internal tools are exempt, and a safe harbor protects licensees who follow the rules ([§9(b)](legislation.md#section-9-exemptions-and-safe-harbor)).
 
@@ -91,6 +94,12 @@ description: Questions about the Fiduciary AI Accountability Act, covering what 
 
 ??? question "What does a compliant brokerage actually have to build?"
     A named-licensee disclosure, tier tagging, a content-bound sign-off gate for binding documents, a path to a human, tamper-evident logs, vendor data terms, fair housing testing and a written AI policy. The [Technical Standard](standards.md) lists each control and includes a compliance checklist.
+
+??? question "Does a licensee have to visit every property?"
+    No. The Model Act doesn't require site visits and doesn't ban cameras, drones, sensors or virtual tours. It keeps a licensee's existing duties to inspect, investigate and disclose in force when AI is used, and requires statements about a property's condition to show where they came from ([§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation)). Data gathered by a device is evidence, not verification. A licensee decides what it means and answers for that decision.
+
+??? question "How can AI help with the physical side of a transaction?"
+    A lot. AI can find the disclosure, contamination, permit and hazard rules that apply, summarize inspection reports, flag possible issues in photos for a person to check, and track inspectors, contractors and deadlines. What it can't do on its own is collect facts it has no access to, or make judgment calls that a fiduciary must answer for.
 
 ## About the Task Force and participation
 
