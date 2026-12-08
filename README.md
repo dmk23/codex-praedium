@@ -23,7 +23,7 @@ Supporting pages: [Why Inaction Is Not an Option](docs/why-act-now.md) · [Real 
 
 ## How to contribute
 
-* **No GitHub needed:** [join the Task Force](https://join.realestateaitaskforce.com/) for town halls and workgroups. The Task Force files your input as public issues.
+* **No GitHub needed:** [join the Task Force](https://join.realestateaitaskforce.com/) for town halls and workgroups. We only contact participants about the work of the Task Force, never with marketing messages. The Task Force files your input as public issues.
 * **Comment on the draft:** [open an RFC](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md) using the structured template.
 * **Join an advisory track:** [submit a panel nomination](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md).
 * **Propose exact wording:** open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).

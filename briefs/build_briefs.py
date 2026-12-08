@@ -80,7 +80,7 @@ def page(kicker, title, sub, body):
 <div class="band"><a href="{ARA}"><img src="{LOGO}" alt="American Real Estate Association"></a><div class="txt"><div class="kicker">{kicker}</div><h1>{title}</h1><div class="sub">{sub}</div></div></div>
 {body}
 <div class="foot">{L("", "Real Estate AI Task Force")}, an initiative of the <a href="{ARA}">American Real Estate Association</a> &middot; Codex Praedium v0.1 Public RFC Draft (December 2026) &middot;
-Full text at <b>{L("", SITE_LABEL)}</b> &middot; Join at <b>{J(JOIN_LABEL)}</b> &middot; Released under CC0-1.0. Model language for discussion, not legal advice; every state must adapt it to its own law.</div>
+Full text at <b>{L("", SITE_LABEL)}</b> &middot; Join at <b>{J(JOIN_LABEL)}</b> (Task Force updates only, never marketing) &middot; Released under CC0-1.0. Model language for discussion, not legal advice; every state must adapt it to its own law.</div>
 </body></html>"""
 
 
@@ -163,7 +163,7 @@ BRIEFS = {
 <tr><td>Keep client financial data and wire details out of unvetted tools.</td><td>Keep tamper-evident records of AI-assisted approvals.</td></tr>
 <tr><td>Tell clients which AI tools you use, and how. Never pass off AI-gathered condition facts as verified.</td><td>Make sure supervision capacity matches AI volume, and test for fair housing.</td></tr></table>
 <h2>Get involved. No GitHub needed</h2>
-<p>Join the <b>{L("participate#choose-your-track", "Frontline Practitioners &amp; End Users")}</b> track (agents, transaction coordinators, loan officers, escrow and title, appraisers, inspectors, property managers) or the <b>Brokerage Operations</b> track. {J("Join the Task Force")} and you'll be invited to town halls and workgroups where your input becomes part of the public record.</p>
+<p>Join the <b>{L("participate#choose-your-track", "Frontline Practitioners &amp; End Users")}</b> track (agents, transaction coordinators, loan officers, escrow and title, appraisers, inspectors, property managers) or the <b>Brokerage Operations</b> track. {J("Join the Task Force")} and you'll be invited to town halls and workgroups where your input becomes part of the public record. We only contact you about the work of the Task Force, never for marketing.</p>
 <p><b>Learn more:</b> {L("standards", "Technical Standard and broker checklist")} &middot; {L("faq", "FAQ")} &middot; {L("participate", "Get Involved")} &middot; <b>{J()}</b></p>
 """),
 

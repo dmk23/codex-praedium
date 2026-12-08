@@ -11,7 +11,7 @@ search:
 
 **Welcome, and thank you for supporting licensee-in-the-loop AI in real estate.** You've joined licensees, brokers, technologists, attorneys, consumer advocates and consumers who believe that whenever AI does the work of a real estate professional, a licensed person should stay accountable for it.
 
-A welcome email is on its way to the address you gave us. If you don't see it within a few minutes, please check your spam or promotions folder.
+A welcome email is on its way to the address you gave us. If you don't see it within a few minutes, please check your spam or promotions folder. We'll only contact you about the work of the Task Force, never with marketing messages.
 
 ## What happens next
 

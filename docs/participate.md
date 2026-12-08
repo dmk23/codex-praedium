@@ -19,7 +19,7 @@ description: How to take part in the Real Estate AI Task Force. Join workgroups 
 
 ## Sign up
 
-**The easiest way to take part is to join the Task Force. You don't need GitHub or any technical skills.** Fill in one short form at [Join.RealEstateAITaskForce.com](https://join.realestateaitaskforce.com/), tell us which workgroups interest you, and you'll hear about every way to get involved.
+**The easiest way to take part is to join the Task Force. You don't need GitHub or any technical skills.** Fill in one short form at [Join.RealEstateAITaskForce.com](https://join.realestateaitaskforce.com/), tell us which workgroups interest you, and you'll hear about every way to get involved. **We'll only contact you about the work of the Task Force. You won't receive marketing messages.**
 
 [Join the Real Estate AI Task Force](https://join.realestateaitaskforce.com/){ .md-button .md-button--primary }
 
@@ -31,7 +31,7 @@ description: How to take part in the Real Estate AI Task Force. Join workgroups 
 * early access to **one-page briefs** and materials you can share with your colleagues, association or legislator;
 * a way to send **examples and concerns** privately, which we will turn into public, anonymized input with your permission.
 
-**Your information.** Sign-up details are kept on a secured platform with access limited to the people who run the Task Force. They are used only for Task Force work: coordinating workgroups, town halls and communications about the project. We don't sell or rent them. Your name or organization is listed publicly as a supporter **only if you opt in** on the form, and you can unsubscribe or withdraw that consent at any time.
+**Your information.** Sign-up details are kept on a secured platform with access limited to the people who run the Task Force. **We contact you only for purposes related to the Task Force:** workgroup and town hall invitations, new drafts, comment deadlines and decisions, and replies to input you send us. **We never send marketing messages,** and we never sell, rent or share your details for anyone else's marketing. Your name or organization is listed publicly as a supporter **only if you opt in** on the form, and you can unsubscribe or withdraw that consent at any time.
 
 ## You don't need to learn GitHub
 
