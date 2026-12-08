@@ -109,6 +109,9 @@ description: Questions about the Fiduciary AI Accountability Act, covering what 
 ??? question "Do I need to use GitHub to take part?"
     No. [Join the Task Force](https://join.realestateaitaskforce.com/) and take part in town halls and workgroups. The Task Force files your input as public issues for you.
 
+??? question "If I join, will I get marketing messages?"
+    No. We'll only contact you for purposes related to the Task Force: workgroup and town hall invitations, new drafts, comment deadlines and decisions, and replies to input you send us. We never send marketing messages, and we never sell, rent or share your details for anyone else's marketing. See [Your information](participate.md#sign-up).
+
 ??? question "Will a handful of anonymous comments change the standard?"
     No. Public input is advisory. Every submission is answered on the record, but only the [Core Drafting Committee](governance.md#three-tier-operating-model) can change the standard, and it publishes its reasons.
 
