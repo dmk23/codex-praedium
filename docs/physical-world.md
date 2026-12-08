@@ -17,13 +17,16 @@ That is why licensee-in-the-loop matters more in real estate than in most fields
 
 ## A case from the field: contamination discovered in contract
 
-A listing agent described this situation to the Task Force in December 2026. Shortly after the agent's sellers accepted an offer, the agent discovered that the property had been used to produce methamphetamine. The sellers had not known. Within days the agent had to:
+!!! quote "Based on a real story"
+    This case happened. A listing agent shared it with the Task Force in December 2026. Names and the address are withheld, and the Task Force has thanked the agent privately.
 
-1. **Triage.** Protect the people involved, keep the transaction from collapsing in confusion, and decide what the sellers had to disclose, and when.
-2. **Find the law.** Contamination rules vary by state. Roughly two dozen states require sellers to disclose known meth production, and many set cleanup standards before a property can be sold or occupied again. Minnesota, for example, requires written disclosure before a purchase agreement is signed and, unless the parties agree otherwise in writing, makes sellers liable for remediation costs ([Minn. Stat. § 152.0275](https://www.revisor.mn.gov/statutes/cite/152.0275)).
-3. **Order remediation.** Find qualified testing and cleanup contractors and coordinate access to the property. Federal [EPA voluntary cleanup guidelines](https://www.epa.gov/emergency-response/voluntary-guidelines-methamphetamine-laboratory-cleanup) set out the assessment, cleanup and documentation steps that state and local programs build on.
-4. **Get regulatory clearance.** Work with the local or state health authority until the property was certified as meeting the cleanup standard.
-5. **Support the clients afterwards.** Help the sellers document what happened so they could pursue recovery of their losses in litigation.
+While the home was in contract, the listing agent discovered that the property was a meth house. The agent had to move quickly to:
+
+1. **Triage the situation**, for the sellers, the buyer and everyone else involved in the transaction.
+2. **Work out which laws applied.** Contamination rules vary by state. Roughly two dozen states require sellers to disclose known meth production, and many set cleanup standards before a property can be sold or occupied again. Minnesota, for example, requires written disclosure before a purchase agreement is signed and, unless the parties agree otherwise in writing, makes sellers liable for remediation costs ([Minn. Stat. § 152.0275](https://www.revisor.mn.gov/statutes/cite/152.0275)).
+3. **Order remediation** from qualified contractors. Federal [EPA voluntary cleanup guidelines](https://www.epa.gov/emergency-response/voluntary-guidelines-methamphetamine-laboratory-cleanup) set out the assessment, cleanup and documentation steps that state and local programs build on.
+4. **Get regulatory clearance** that the property met the cleanup standard.
+5. **Support the sellers in litigation** to recover their damages.
 
 Here is how the work divides between AI and a licensee:
 
@@ -36,7 +39,7 @@ Here is how the work divides between AI and a licensee:
 | Clearance | Can prepare the document package. | Someone must deal with officials and get the property inspected and certified. |
 | Litigation support | Can organize the record. | The client needs an advocate who saw what happened and can say so. |
 
-An autonomous AI agent working without a licensee might have closed the deal on schedule, with the contamination undisclosed. Or it might have collapsed the deal without a plan. Neither outcome protects the sellers or the buyers. The [consumer version of this case](consumer-use-cases.md#cx-15-contamination-discovered-in-the-middle-of-a-transaction) sets out the wrong way and the right way.
+An autonomous AI agent working without a licensee might have closed the deal on schedule, with the contamination undisclosed. Or it might have collapsed the deal without a plan. Neither outcome protects the sellers or the buyers. The [consumer version of this case](consumer-use-cases.md#cx-51-contamination-discovered-in-the-middle-of-a-transaction) sets out the wrong way and the right way.
 
 ## What agents actually do in the physical world
 
@@ -82,6 +85,6 @@ What AI cannot do on its own is **collect the facts it has no access to** or **m
 
 * **Model Act.** A finding that material facts about property are often physical, and [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation), which makes clear that AI doesn't reduce a licensee's existing duties to inspect, investigate and disclose. It also requires that statements about physical condition show where they came from.
 * **Technical Standard.** Condition statements are labeled by source and treated as advice, not information ([physical-world facts](standards.md#physical-world-facts)).
-* **Use cases.** Ten [consumer cases](consumer-use-cases.md#physical-world-cases) and three [operator patterns](operator-use-cases.md#physical-world-patterns) show how the physical world changes the outcome.
+* **Use cases.** Two groups of consumer cases, [the property itself](consumer-use-cases.md#5-the-property-itself) and [being there, from listing to closing](consumer-use-cases.md#6-being-there-from-listing-to-closing), and a group of [illustrative operator patterns](operator-use-cases.md#4-the-physical-world-illustrative), show how the physical world changes the outcome.
 
 Have a story from the field? Every case helps legislators understand what is at stake. [Share it with the Task Force](participate.md#submit-public-feedback), or [join a workgroup](https://join.realestateaitaskforce.com/).

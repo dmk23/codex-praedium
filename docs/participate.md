@@ -84,7 +84,7 @@ Organizations take part by [joining the Task Force](https://join.realestateaitas
 
 ## An invitation to MLSs
 
-Unlicensed AI operators depend on listing data. Web scrapers that harvest MLS listing content and photos without a license, and use them to power unlicensed AI services, harm MLSs, their participants and consumers alike. See [Operator Use Case OP-8](operator-use-cases.md#op-8-listing-data-scrapers-feeding-unlicensed-agents).
+Unlicensed AI operators depend on listing data. Web scrapers that harvest MLS listing content and photos without a license, and use them to power unlicensed AI services, harm MLSs, their participants and consumers alike. See [Operator Use Case OP-3.1](operator-use-cases.md#op-31-listing-data-scrapers-feeding-unlicensed-agents).
 
 The Task Force offers MLSs, whatever their affiliations, a practical partnership:
 

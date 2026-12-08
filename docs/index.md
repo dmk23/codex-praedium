@@ -75,13 +75,13 @@ We do not seek to ban AI or restrict the tools licensed professionals use. We dr
 
     ---
 
-    Thirteen patterns, ten documented and three illustrative, each shown the wrong way and the right way.
+    Thirteen patterns in four groups, ten documented and three illustrative, each shown the wrong way and the right way.
 
 -   :material-account-alert: **[Consumer Use Cases](consumer-use-cases.md)**
 
     ---
 
-    Twenty-four ways buyers, sellers and tenants get hurt, including ten physical-world cases, and how to prevent each one.
+    Twenty-four ways buyers, sellers and tenants get hurt, in six groups including two of physical-world cases, and how to prevent each one.
 
 -   :material-alert-octagon: **[Why Inaction Is Not an Option](why-act-now.md)**
 
