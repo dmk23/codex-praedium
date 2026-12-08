@@ -19,7 +19,7 @@ Codex Praedium (Latin for "Code of Real Property") sets one rule for AI in real 
 
 Start here: [Bill Memo](docs/bill-memo.md) · [State Adoption Guide](docs/state-guide.md) · [One-Page Briefs](docs/briefs.md)
 
-Supporting pages: [Why Inaction Is Not an Option](docs/why-act-now.md) · [Operator Use Cases](docs/operator-use-cases.md) · [Consumer Use Cases](docs/consumer-use-cases.md) · [Definitions](docs/definitions.md) · [FAQ](docs/faq.md) · [Governance & Leadership](docs/governance.md) · [Prior Work & Timeline](docs/research.md) · [Version & Changelog](docs/changelog.md) · [Get Involved](docs/participate.md)
+Supporting pages: [Why Inaction Is Not an Option](docs/why-act-now.md) · [Real Estate Is Physical](docs/physical-world.md) · [Operator Use Cases](docs/operator-use-cases.md) · [Consumer Use Cases](docs/consumer-use-cases.md) · [Definitions](docs/definitions.md) · [FAQ](docs/faq.md) · [Governance & Leadership](docs/governance.md) · [Prior Work & Timeline](docs/research.md) · [Version & Changelog](docs/changelog.md) · [Get Involved](docs/participate.md)
 
 ## How to contribute
 

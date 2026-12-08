@@ -24,6 +24,8 @@ New here? The [one-page briefs](briefs.md) summarize the whole site for legislat
 
 AI agents can now browse listings, message buyers and sellers, negotiate terms and generate contracts with little or no human involvement. Platforms offering these services to consumers were documented and reported to state regulators as early as May 2025. Their operators often rely on software terms of service to disclaim the fiduciary duty, liability and regulatory oversight that the same work would carry if a person did it. See the anonymized [Operator Use Cases](operator-use-cases.md) and [Consumer Use Cases](consumer-use-cases.md), and [why waiting is not an option](why-act-now.md).
 
+Real estate is also **physical**. The facts that matter most to a buyer or seller, such as contamination, water damage, unpermitted work, a boundary problem or a street that floods, are often found only on site or in local memory, not in the photos and records an AI works from. A licensed professional can stand in the property, remember the neighborhood, and answer for the judgment calls. See [Real Estate Is Physical](physical-world.md).
+
 !!! warning "The regulatory gap"
     Real estate licensing is state law, enforced by state commissions. Most state statutes were written before software could negotiate. That leaves commissioners without a clear mandate to act against unlicensed AI operators before consumers are harmed.
 
@@ -63,17 +65,23 @@ We do not seek to ban AI or restrict the tools licensed professionals use. We dr
 
     Eight vendor-neutral controls, a reference sign-off gate, and a roadmap for enforcement tools.
 
+-   :material-home-search: **[Real Estate Is Physical](physical-world.md)**
+
+    ---
+
+    What a licensee sees, remembers and does on site that AI can't, and where AI still helps.
+
 -   :material-domain: **[Operator Use Cases](operator-use-cases.md)**
 
     ---
 
-    Ten anonymized patterns, each shown the wrong way and the right way.
+    Thirteen patterns, ten documented and three illustrative, each shown the wrong way and the right way.
 
 -   :material-account-alert: **[Consumer Use Cases](consumer-use-cases.md)**
 
     ---
 
-    Fourteen ways buyers, sellers and tenants get hurt, and how to prevent each one.
+    Twenty-four ways buyers, sellers and tenants get hurt, including ten physical-world cases, and how to prevent each one.
 
 -   :material-alert-octagon: **[Why Inaction Is Not an Option](why-act-now.md)**
 

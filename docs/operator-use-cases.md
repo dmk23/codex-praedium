@@ -27,6 +27,9 @@ description: Anonymized real-world patterns of how operators deploy AI in real e
 | OP-8 | Listing-data scrapers feeding unlicensed agents | Using MLS listing content without a license to power brokerage services | [§8](legislation.md#section-8-enforcement) |
 | OP-9 | Open-source "DIY real estate agent" toolkits | Enabling anyone to deploy an unlicensed agent | [§2(i)](legislation.md#section-2-definitions), [§3](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage) |
 | OP-10 | Licensed firm automating fiduciary work at scale | Nominal supervision of high-volume AI activity | [§3(d)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage), [§6(b)](legislation.md#section-6-broker-supervision-of-ai-systems) |
+| OP-11 | Remote-only AI listing service *(illustrative)* | Pricing, describing and disclosing a property no one has seen | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation), [§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| OP-12 | Unaccompanied self-tours run by AI *(illustrative)* | Showing property and answering condition questions with no one present | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation), [§4(d)](legislation.md#section-4-licensee-in-the-loop-requirements) |
+| OP-13 | Remote AI transaction coordinator *(illustrative)* | Managing inspections, repairs and the walk-through from data alone | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation), [§4(c)](legislation.md#section-4-licensee-in-the-loop-requirements) |
 
 ---
 
@@ -150,6 +153,48 @@ A well-capitalized licensed brokerage commits publicly to an "AI-first" model an
     Automate freely, with supervisory capacity proportionate to the AI activity, review of every binding approval, and audit records that show the supervision actually happened.
 
 **Model Act:** [§6(b)](legislation.md#section-6-broker-supervision-of-ai-systems) supervisory capacity, and [§3(d)](legislation.md#section-3-prohibition-on-unlicensed-autonomous-brokerage) on lending a license.
+
+---
+
+## Physical-world patterns
+
+OP-1 to OP-10 come from documented services. OP-11 to OP-13 are **illustrative patterns**: they describe how AI services built today could easily handle the physical side of a transaction, and the consumer harms that follow. Each one is a plausible extension of tools already on the market. See [Real Estate Is Physical](physical-world.md).
+
+## OP-11. Remote-only AI listing service
+
+A service lists a home without anyone visiting it. The seller uploads phone photos and answers a questionnaire. AI writes the description, recommends the price, enhances the photos and fills in the seller's disclosure form from the seller's answers.
+
+!!! failure "Wrong way"
+    No one representing the seller ever sees the property. Defects that a visit would have revealed go unmentioned, the photos are enhanced without disclosure, and the price reflects the pictures rather than the house. Buyers who rely on the listing are misled, and the seller faces liability for disclosures an AI drafted.
+
+!!! success "Right way"
+    AI does the drafting, research and photo work. A licensee walks the property, or arranges for it to be inspected, before the listing goes live. They check the description and measurements against what they saw, make sure altered images are labeled, and review the disclosures with the seller. Where state law imposes a visual-inspection duty, such as [California Civil Code § 2079](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/), the licensee performs it.
+
+**Model Act:** Pricing advice is Tier 2 ([§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements)). [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) keeps the licensee's duties to inspect, investigate and disclose in place, and requires statements about condition to show their source.
+
+## OP-12. Unaccompanied self-tours run by AI
+
+A platform lets buyers or renters tour homes alone with a smart-lock code, while an AI assistant answers their questions by chat. Self-touring is already common in single-family rentals and some home sales.
+
+!!! failure "Wrong way"
+    The AI answers questions about condition, noise, the neighborhood and the HOA from whatever data it has, and no one checks. Identity checks are minimal, vacant homes are exposed, and a visitor who notices a problem has no one to tell.
+
+!!! success "Right way"
+    Self-touring stays available as a convenience. A named licensee supervises the program and verifies visitors' identities. Questions about condition or the neighborhood go to a person who knows the property, and the licensee checks the home regularly between visits.
+
+**Model Act:** Escalation to a human ([§4(d)](legislation.md#section-4-licensee-in-the-loop-requirements)); [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) for statements about condition; fair housing monitoring of who is offered tours ([§7](legislation.md#section-7-fair-housing-and-algorithmic-steering)).
+
+## OP-13. Remote AI transaction coordinator
+
+An AI coordinator manages the transaction from contract to close: it schedules inspections, builds the repair request, tracks repairs and sends the buyer a walk-through checklist.
+
+!!! failure "Wrong way"
+    Repairs are marked complete on the seller's word and a photo. The walk-through is a form the buyer fills out alone. When the inspector's report reveals something serious, the system treats it as one more line item.
+
+!!! success "Right way"
+    AI keeps the schedule and the paperwork. A licensee reads the inspection findings in context, recommends specialists, confirms that repairs were done, with receipts and permits, and attends the walk-through before anything binding is signed.
+
+**Model Act:** Repair addenda and releases are binding documents that need pre-execution sign-off ([§4(c)](legislation.md#section-4-licensee-in-the-loop-requirements)). [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) applies to statements that repairs were completed.
 
 ---
 

@@ -25,6 +25,18 @@ description: The Codex Praedium Technical Standard maps each section of the Mode
 | **CP-7** | Fair housing monitoring | [§7](legislation.md#section-7-fair-housing-and-algorithmic-steering) |
 | **CP-8** | Written AI supervision policy | [§6(a)](legislation.md#section-6-broker-supervision-of-ai-systems) |
 
+### Physical-world facts
+
+Some of the most important facts in a transaction are physical: the condition of the property, its boundaries, and its surroundings. [Model Act §5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) keeps a licensee's duties to inspect, investigate and disclose in force when AI is used. The controls below apply to those facts as follows:
+
+* **Classification (CP-2).** Any statement to a consumer about physical condition, boundaries, improvements or surroundings is at least Tier 2, whatever its source.
+* **Source labels.** Each condition statement carries a source label: *licensee-verified*, *third-party inspection*, *seller-provided*, *public record*, or *AI analysis of images or sensor data*. Unverified statements say so and recommend inspection.
+* **Pre-execution gate (CP-3).** Disclosure forms, repair requests and addenda, repair-completion statements and walk-through releases are binding documents. The approving licensee records what was verified, and how.
+* **Audit record (CP-5).** The record keeps the sources behind each condition statement in a Tier 2 or Tier 3 output.
+* **Altered images.** Digitally altered or AI-generated property images are labeled, and the originals remain available, consistent with state rules such as California's [AB 723](https://legiscan.com/CA/text/AB723/).
+
+See [Real Estate Is Physical](physical-world.md) for the reasoning and examples.
+
 ### CP-1. Identifiable Licensee and Disclosure
 
 Every consumer-facing AI workflow carries the supervising licensee's ID and the supervising broker's ID. The system refuses to start a session without both. The disclosure is shown at or before the first substantive message, in the same channel as the conversation.
@@ -155,6 +167,7 @@ The brokerage keeps a written policy that covers the inventory, vendor due dilig
 - [ ] AI systems are tested for fair housing outcomes before deployment and periodically after (CP-7).
 - [ ] A written AI supervision policy is adopted, with training records and a named owner (CP-8).
 - [ ] The engagement agreement tells clients which categories of AI are used, and at which tier (Model Act §5(b)).
+- [ ] Statements about physical condition carry a source label, unverified statements recommend inspection, and no repair or condition is reported as verified on AI-gathered information alone (Model Act §5(f)).
 
 ---
 

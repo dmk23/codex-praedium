@@ -7,6 +7,8 @@ description: How buyers, sellers and tenants get hurt when AI performs real esta
 
 **This page is about the people on the other side of the screen.** Each case below is an illustrative scenario showing how a buyer, seller or tenant can be harmed when AI performs real estate work with no accountable licensee (the wrong way), and how the same technology protects them under licensee-in-the-loop (the right way). The scenarios draw on the [2025 white papers](research.md#the-foundational-white-papers), the [Real Estate Futures Blueprint](research.md#real-estate-futures-blueprint-key-posts), the [October 2026 public roundtable](research.md#public-roundtable), practitioner commentary, and the [Operator Use Cases](operator-use-cases.md).
 
+Cases CX-15 to CX-24 are **physical-world cases**: harms that turn on what someone saw, smelled, remembered or checked in person. They are explained on [Real Estate Is Physical](physical-world.md).
+
 !!! note "Why these are illustrative"
     Consumers harmed by an unlicensed operator rarely know it at the time. They often find out only when a deal fails, money is lost, or they try to complain and find there is no license to complain about. These scenarios describe how the harm happens, so that it can be prevented rather than counted afterwards.
 
@@ -28,6 +30,16 @@ description: How buyers, sellers and tenants get hurt when AI performs real esta
 | CX-12 | Wire instructions from an unverifiable source | Buyer | Identifiable licensee; verified channels |
 | CX-13 | Paying for services the operator wasn't licensed to provide | Anyone | Licensing; restitution |
 | CX-14 | Lease terms misstated by an AI leasing agent | Tenant or landlord | Licensed leasing; lease review |
+| CX-15 | Contamination discovered in the middle of a transaction | Seller and buyer | Licensee triage, disclosure and remediation |
+| CX-16 | What the photos don't show | Buyer or tenant | On-site observation; honest marketing |
+| CX-17 | Warning signs you only see in person | Buyer | Visual inspection; specialist referrals |
+| CX-18 | What the records never captured | Buyer | Local knowledge |
+| CX-19 | The lot and the house aren't what the records say | Buyer | Verification of size, permits and boundaries |
+| CX-20 | A fake seller of a real property | Owner and buyer | Meeting and verifying the seller |
+| CX-21 | Repairs that were never really done | Buyer | Verification of repairs before closing |
+| CX-22 | The final walk-through nobody walked | Buyer | Licensee-led walk-through |
+| CX-23 | A low appraisal with no one to make the case | Seller or buyer | In-person advocacy with the appraiser |
+| CX-24 | An empty house, an open door | Seller and neighbors | Showing security; identity checks |
 
 ---
 
@@ -173,4 +185,110 @@ A tenant negotiates through an AI leasing agent, which quotes the wrong deposit,
 
 ---
 
-**The common thread:** in every case, the technology itself is not the problem. What goes wrong is that **no accountable, licensed person is in the loop**. Licensee-in-the-loop keeps the benefits of AI, including speed, availability and lower cost, and puts back the protections consumers already rely on.
+## Physical-world cases
+
+Every transaction ends with a real place. The cases below turn on facts that live in the physical world: what is on site, what someone remembers about it, and what has to be checked in person. In each one, AI can help: it can look up the law, summarize reports and track the work. What it can't do on its own is collect facts it has no access to, or make the judgment calls a fiduciary answers for. See [Real Estate Is Physical](physical-world.md).
+
+## CX-15. Contamination discovered in the middle of a transaction
+
+Based on a case a listing agent described to the Task Force. While a home is in contract, the listing agent discovers it was used to produce methamphetamine. The sellers didn't know. Roughly two dozen states require disclosure of known meth production, and many require certified cleanup before a property can be sold or occupied.
+
+!!! failure "Wrong way"
+    An autonomous service keeps the deal on schedule because nothing in its data says otherwise, and the buyers move a family into a contaminated home. Or the service learns of the problem and cancels the deal without a plan, leaving the sellers with an unsellable property and no guidance.
+
+!!! success "Right way"
+    AI finds the state statute, the health department's rules and the [EPA cleanup guidelines](https://www.epa.gov/emergency-response/voluntary-guidelines-methamphetamine-laboratory-cleanup) in minutes. The licensee does the rest. They triage with the sellers, the buyers and their agent; make sure the disclosures the law requires are given; hire qualified testing and cleanup contractors and give them access; work with the health authority until the property is cleared; and help the sellers document their losses so they can seek recovery.
+
+## CX-16. What the photos don't show
+
+A buyer relies on an AI service's description of a home, built from listing photos and records. The photos were taken on a quiet Sunday morning, and some were digitally enhanced. They don't capture the smoke odor, the freeway noise at rush hour, the flight path, or the smell from a plant down the road when the wind shifts.
+
+!!! failure "Wrong way"
+    The buyer commits based on a picture that no one checked against reality, and finds out on moving day.
+
+!!! success "Right way"
+    AI flags the photos that were digitally altered (California now requires disclosure of altered listing photos, under [AB 723](https://legiscan.com/CA/text/AB723/)) and lists questions to ask. A licensee who has been to the property, or arranges for the buyer to see it at different times of day, tells the buyer what the photos leave out.
+
+## CX-17. Warning signs you only see in person
+
+A fresh patch of ceiling paint below a bathroom. Doors that won't latch. A hairline crack that runs up through the brick. New soil and netting on a slope behind the house. California's duty for a seller's broker to make a [diligent visual inspection](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/) grew out of *Easton v. Strassburger* (1984), where the house sat on poorly compacted fill and the signs of earth movement were visible.
+
+!!! failure "Wrong way"
+    No one representing anyone in the transaction ever stands in the house. The AI works from the seller's answers and the photos, and the buyer's inspection is limited or waived to win a competitive bid.
+
+!!! success "Right way"
+    AI flags possible issues in the photos and in the seller's disclosures for a person to check. A licensee who has walked the property notices the warning signs, recommends the right specialist (roof, foundation, sewer scope, geotechnical), and makes sure the findings shape the buyer's decision.
+
+## CX-18. What the records never captured
+
+The street floods in heavy rain, though the property sits outside the mapped flood zone. The house next door was once a grow operation. The hillside moved fifteen years ago. A lot down the block is about to become a construction site. None of this appears in the listing or any database the AI can read. An agent who has worked the area for years knows it.
+
+!!! failure "Wrong way"
+    The AI answers "no known issues," accurately reflecting its data and not the neighborhood. The buyer learns the history from the neighbors after closing.
+
+!!! success "Right way"
+    AI checks the hazard maps, permits and public records. A licensee adds what they know and points the buyer to the people and records that can confirm it, within the limits of the law and fair housing rules.
+
+## CX-19. The lot and the house aren't what the records say
+
+The garage was converted into a bedroom without a permit. The listed square footage is wrong. The fence sits two feet over the property line, and the "private" driveway is shared.
+
+!!! failure "Wrong way"
+    The AI repeats the public record and the seller's description. The buyer pays for space they can't legally use and inherits a boundary dispute.
+
+!!! success "Right way"
+    AI compares the permit history with the listing and flags inconsistencies. A licensee who sees the property recognizes a converted garage and a fence out of line, measures or arranges measurement, and recommends a survey or permit review before the buyer commits.
+
+## CX-20. A fake seller of a real property
+
+A "seller" contacts a listing service online to sell a vacant lot fast and below market. They avoid meeting in person or on video. In June 2026 the [FBI warned](https://www.ic3.gov/PSA/2026/PSA260616) that criminals are impersonating owners of vacant land to sell it without the real owner's knowledge.
+
+!!! failure "Wrong way"
+    An AI intake process lists the lot, accepts remote documents and moves to closing. The real owner loses their land, or the buyer loses their money.
+
+!!! success "Right way"
+    AI checks the records for warning signs: an absentee owner, no mortgage, a mismatched address. A licensee insists on meeting or verifying the seller through independent channels, knows the area well enough to ask questions only the owner could answer, and alerts the title company.
+
+## CX-21. Repairs that were never really done
+
+After the inspection, the seller agrees to replace a failing water heater and repair a roof leak. The seller emails photos and says it's done.
+
+!!! failure "Wrong way"
+    The AI marks both items complete based on the seller's message, and the buyer discovers after closing that the old heater was reconnected and the leak was patched with sealant.
+
+!!! success "Right way"
+    AI tracks the repair list and collects receipts and permits. A licensee checks the work, or has a qualified inspector re-check it, before the buyer gives up the right to object.
+
+## CX-22. The final walk-through nobody walked
+
+The sellers move out the day before closing. A pipe burst during the move, a refrigerator included in the sale is gone, and the movers gouged the floors.
+
+!!! failure "Wrong way"
+    The buyer is sent a digital checklist and a lockbox code, skims the house alone at night, and signs. The money moves, and the leverage to fix the problem goes with it.
+
+!!! success "Right way"
+    AI generates the walk-through checklist from the contract. A licensee walks the property with the buyer, spots the damage and the missing appliance, and negotiates a holdback or credit before closing.
+
+## CX-23. A low appraisal with no one to make the case
+
+The appraiser's data shows a dated kitchen. It doesn't show the full renovation completed last spring, or the recent sale on the same street that never went through the MLS.
+
+!!! failure "Wrong way"
+    The appraisal comes in low. The deal falls apart, or the buyer has to make up the gap, and no one ever gave the appraiser the facts.
+
+!!! success "Right way"
+    AI assembles comparable sales. A licensee meets the appraiser at the property, points out the improvements and shares the local sales the data missed, within appraiser-independence rules, and requests a reconsideration of value if the facts justify it.
+
+## CX-24. An empty house, an open door
+
+A vacant home is listed with an AI service that arranges "self-tours" using smart-lock codes. No one verifies who is visiting.
+
+!!! failure "Wrong way"
+    A code is shared, the home is stripped of fixtures or occupied by squatters, and the seller learns about it weeks later. Neighbors raise concerns about who is coming and going.
+
+!!! success "Right way"
+    AI handles scheduling. A licensee verifies the identity of visitors, decides when a showing must be accompanied, checks the property regularly, and is the person neighbors and the seller can call.
+
+---
+
+**The common thread:** in every case, the technology itself is not the problem. What goes wrong is that **no accountable, licensed person is in the loop**, and in the physical-world cases, no one is present. Licensee-in-the-loop keeps the benefits of AI, including speed, availability and lower cost, and puts back the protections consumers already rely on.

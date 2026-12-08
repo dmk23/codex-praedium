@@ -26,11 +26,16 @@ That is licensee-in-the-loop in practice. The [Technical Standard](standards.md)
 | **There's no evidence of harm, only anecdotes.** | Platforms offering AI-run brokerage services to the public were documented, with links to their own marketing and terms, and reported to regulators in May 2025. See [Operator Use Cases](operator-use-cases.md). Harm also tends to surface late: a consumer often learns they had no fiduciary only after a deadline was missed or a term went wrong. See [Consumer Use Cases](consumer-use-cases.md). |
 | **Regulators can't regulate AI models.** | Agreed, and we don't ask them to. The Model Act regulates **conduct**: whoever deploys a system that performs regulated brokerage activity for compensation. It does not regulate the model, its developer or the publication of code. |
 | **Legislation would be hasty.** | That's why Codex Praedium is an open, versioned draft with a public comment window, a [Bill Memo](bill-memo.md) and a [State Adoption Guide](state-guide.md), not a rushed bill. |
+| **Soon AI will see everything anyway.** | Cameras, drones, sensors and virtual tours are improving, and the standard welcomes them. But data gathered by a device is evidence, not verification, and much of what matters lives in local memory or comes out only on site. The question isn't who holds the camera. It's who answers for what was missed. See [Model Act §5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation). |
 | **Good actors are already compliant.** | Many are, and several platforms have moved toward licensed models. But compliance that depends on each company's choice can be reversed by any new entrant tomorrow. |
 
 ## A pivot is not a solution
 
 One platform documented in 2025 ran an AI-managed for-sale-by-owner marketplace and publicly reported substantial sales volume. It has since pivoted to an unrelated product. That's welcome, but it doesn't solve the problem. **Any day, anyone can decide to build the next unlicensed AI brokerage**, and with open-source agent toolkits and AI coding assistants it takes days, not years. Without a clear law and a commission that is equipped and directed to enforce it, nothing deters the next operator except their own choice. Rules of the road have to exist before the traffic does.
+
+## The facts that matter most are physical
+
+An autonomous AI agent sees a property through photos, records and what a party tells it. Those sources are curated, often outdated, and sometimes digitally altered. Many of the facts that decide whether a purchase is safe are not in them: contamination, water damage, odors and noise, unpermitted work, a boundary problem, a street that floods. Someone has to stand on the property, remember the neighborhood and make the judgment calls. In one case shared with the Task Force, a listing agent discovered during escrow that the home had been a methamphetamine lab, then arranged disclosure, cleanup, regulatory clearance and support for the sellers' damages claim. That is fiduciary work no terms of service can disclaim. See [Real Estate Is Physical](physical-world.md).
 
 ## How disruption looks from Silicon Valley
 

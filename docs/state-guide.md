@@ -24,7 +24,7 @@ Collect the provisions that the model bill will amend or depend on. Most states 
 * the **unlicensed-activity** prohibition and its penalties;
 * the **real estate commission's powers**: investigations, subpoenas, cease-and-desist orders, civil penalties, and jurisdiction over unlicensed persons;
 * **broker supervision** rules and record-retention periods;
-* required **agency and property disclosures**;
+* required **agency and property disclosures**, any licensee **duty to inspect or investigate** a property (such as California Civil Code § 2079), and condition-specific laws on **contamination** (for example, meth labs), **lead paint**, **natural hazards** and **digitally altered listing photos**, which AI-generated condition statements must respect;
 * the **real estate recovery fund** or similar consumer recourse, if any;
 * the state's **consumer protection act** and the **attorney general's** authority under it;
 * any existing **AI, chatbot or automated-decision** laws, and the state **fair housing** law.

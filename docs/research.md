@@ -104,6 +104,17 @@ The record shows that both organizations were given the analysis early and more 
 * **[What brokers should know before putting AI to work](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work)**, *Florida Realtors*, October 27, 2026. Describes NAR's AI policy kit for brokers, which prohibits fully autonomous execution without human review.
 * **[NAR Responds to White House Request for Input on Artificial Intelligence Regulatory Reform](https://www.nar.realtor/washington-report/nar-responds-to-white-house-request-for-input-on-artificial-intelligence-regulatory-reform)**, *National Association of REALTORS®*, October 29, 2025. Sets out NAR's support for a unified federal framework for AI governance.
 
+## Physical-world sources
+
+Sources for [Real Estate Is Physical](physical-world.md) and the physical-world use cases:
+
+* **[179 Ways Agents Who Are REALTORS® Are Worth Every Penny of Their Compensation](https://www.nar.realtor/the-facts/179-ways-agents-who-are-realtors-are-worth-every-penny)** and **[105 More Ways](https://online.flippingbook.com/view/469742346)**, *NAR*. The seller-side and buyer-side task checklists. Many items are physical: touring and measuring the property, checking septic, well and security systems, the lockbox, showings, inspections, the appraisal, repairs and the final walk-through.
+* **[NAR 2025 Profile of Home Buyers and Sellers](https://www.nar.realtor/magazine/real-estate-news/nar-2025-profile-of-home-buyers-sellers-reveals-market-extremes)**. More than half of buyers valued their agent pointing out features or flaws they had not noticed.
+* **[California Civil Code § 2079](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/)** and **[*Easton v. Strassburger*](https://law.justia.com/cases/california/court-of-appeal/3d/152/90.html)** (1984). A seller's broker's duty to conduct a reasonably competent and diligent visual inspection of residential property, and the case it codified.
+* **[Voluntary Guidelines for Methamphetamine and Fentanyl Laboratory Cleanup](https://www.epa.gov/emergency-response/voluntary-guidelines-methamphetamine-laboratory-cleanup)**, *U.S. EPA*, revised August 2021, and **[Minn. Stat. § 152.0275](https://www.revisor.mn.gov/statutes/cite/152.0275)**, an example of a state's seller disclosure and remediation rules for former meth labs.
+* **[FBI public service announcement I-061626-PSA](https://www.ic3.gov/PSA/2026/PSA260616)**, June 16, 2026. Criminals impersonating owners of vacant land to sell it without the owner's knowledge.
+* **[California AB 723](https://legiscan.com/CA/text/AB723/)**, effective January 1, 2026. Requires disclosure of digitally altered images in real estate advertising, with access to the originals.
+
 ## Key findings across this work
 
 | Theme | Finding |
@@ -112,6 +123,7 @@ The record shows that both organizations were given the analysis early and more 
 | **State vs. federal jurisdiction** | There is no federal real estate license. Licensing, fiduciary duties and broker supervision are state law, and federal preemption of state AI rules risks weakening the commissions that enforce them. |
 | **Search vs. execution** | Earlier technology waves digitized information. Agentic AI automates the fiduciary work itself. |
 | **The limits of probabilistic AI** | Generative models predict text and can lose context, so a licensed human must verify binding contracts before they are sent. |
+| **Real estate is physical** | Many material facts are found on site or in local memory, not in data. AI can research and coordinate, but a licensee must gather what AI can't reach and answer for the judgment calls. |
 | **Supervision that can't be delegated** | Broker supervision rules must keep pace with AI, so that a single license can't be used as cover for unmonitored bots. |
 
 ---

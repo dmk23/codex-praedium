@@ -35,6 +35,9 @@ description: Plain-language glossary of the terms used across Codex Praedium, in
 | **Compensation** | Any value received in connection with a transaction, including subscriptions, lead fees, revenue shares and monetized consumer data, not just commissions. | [§2(e)](legislation.md#section-2-definitions) |
 | **Binding transaction document** | Any offer, counteroffer, acceptance, contract, addendum or other communication that creates, changes or ends a legal obligation. | [§2(c)](legislation.md#section-2-definitions) |
 | **Material term** | Price, contingencies, earnest money, dates, credits, compensation, and other terms a regulator designates. | [§2(h)](legislation.md#section-2-definitions) |
+| **Physical-world facts** | Facts about a property that live in the real world, not in a database: its condition, its boundaries and improvements, its surroundings, and local history. Many can only be found by someone on site or who knows the area. See [Real Estate Is Physical](physical-world.md). | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
+| **Visual inspection duty** | A duty some states place on licensees to look over a property with reasonable care and disclose what that reveals. California's version, Civil Code § 2079, applies to sellers' brokers of residential property. AI doesn't reduce it. | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
+| **Local knowledge** | What an experienced licensee knows about an area from years of work: which streets flood, which homes have a history, what is planned nearby. It is often undocumented, which is why AI can't supply it on its own. | Not used in statute |
 
 ## Oversight terms
 
@@ -43,6 +46,7 @@ description: Plain-language glossary of the terms used across Codex Praedium, in
 | **Tier 1 / 2 / 3** | The three levels of AI output: informational (disclose), advisory (disclose, escalate, review), binding (sign off before sending). | [§4(b)](legislation.md#section-4-licensee-in-the-loop-requirements) |
 | **Pre-execution sign-off** | A licensee's recorded approval of the exact final content of a binding document *before* it is sent. Any later edit requires a new approval. | [§4(c)](legislation.md#section-4-licensee-in-the-loop-requirements) |
 | **Audit record** | A tamper-evident log of AI outputs, approvals and transmissions that a brokerage keeps for regulators and clients. | [§6(c)](legislation.md#section-6-broker-supervision-of-ai-systems) |
+| **Source label** | A tag on a statement about a property's condition that says where it came from (licensee-verified, inspection, seller, public record or AI analysis), so consumers know what has actually been checked. | [§5(f)](legislation.md#section-5-fiduciary-duties-in-ai-assisted-representation) |
 | **Algorithmic steering** | When an AI system's recommendations or ad targeting push consumers toward or away from properties or neighborhoods on a basis that fair housing law prohibits. | [§7](legislation.md#section-7-fair-housing-and-algorithmic-steering) |
 
 ## Process terms
