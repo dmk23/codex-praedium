@@ -25,9 +25,9 @@ Openness doesn't mean anything goes. As in established open-source projects, any
 
 Tier 2 contributors work in five tracks:
 
-1. **Technical & AI Systems:** brokerage CTOs, ML engineers, PropTech architects and MLS data teams. They test the controls in the [Technical Standard](standards.md) and help shape future monitoring and enforcement tools.
+1. **Technical, Products & AI Systems:** product leaders and designers, brokerage CTOs, ML engineers, PropTech architects and MLS data teams. They test the controls in the [Technical Standard](standards.md), shape how licensee-in-the-loop works in product design, and help shape future monitoring and enforcement tools.
 2. **Brokerage Operations & Supervision:** managing brokers and compliance officers. They make sure supervision duties work for independent firms, teams and national brokerages alike.
-3. **State Legislative & Legal:** real estate attorneys, former regulators and state policy volunteers. They help adapt the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) to each state's law, following the [State Adoption Guide](state-guide.md).
+3. **State Legislative, Legal & Lobbying:** real estate attorneys, former regulators, lobbyists and government affairs professionals, and state policy volunteers. They help adapt the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) to each state's law, following the [State Adoption Guide](state-guide.md), and carry the standard to state capitols.
 4. **Consumer & Fiduciary Advocacy:** consumer protection advocates and housing and fair housing experts. They assess risks for buyers, sellers and tenants.
 5. **Frontline Practitioners & End Users:** agents, transaction coordinators, loan officers, escrow and title officers, appraisers, inspectors, property managers and other affiliated professionals, together with buyers, sellers, tenants and landlords. They test how AI-assisted workflows work in real transactions.
 

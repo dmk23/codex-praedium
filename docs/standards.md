@@ -8,7 +8,7 @@ description: The Codex Praedium Technical Standard maps each section of the Mode
 **The Technical Standard turns the Model Act into controls that engineering and compliance teams can build, test and audit.** Each control (CP-1 to CP-8) cites the section of the [Model Act](legislation.md) it puts into practice. Brokerages can use it to choose vendors. Vendors can use it to show that their products comply. Regulators can use it as a reference point for what "reasonable supervision" of an AI system looks like.
 
 !!! info "Status: v0.1 Public RFC Draft"
-    The controls are vendor-neutral and technology-neutral. They say *what* a system must guarantee, not which product or architecture to use. The Technical & AI Systems Panel reviews them in public. See [Get Involved](participate.md).
+    The controls are vendor-neutral and technology-neutral. They say *what* a system must guarantee, not which product or architecture to use. The Technical, Products & AI Systems track reviews them in public. See [Get Involved](participate.md).
 
 ---
 
@@ -194,4 +194,4 @@ Guiding principles for these tools:
 * **Privacy-respecting:** they look at public marketing and transactions, not consumers' private data.
 * **Independently verified:** where tools test compliance, their results should be checked independently, not taken from the company being tested. This follows the lesson of independent evaluation emerging in healthcare AI.
 
-Technologists, MLS data teams and regulators who want to help shape these tools can join the **Technical & AI Systems** track through [Get Involved](participate.md#choose-your-track).
+Technologists, MLS data teams and regulators who want to help shape these tools can join the **Technical, Products & AI Systems** track through [Get Involved](participate.md#choose-your-track).
