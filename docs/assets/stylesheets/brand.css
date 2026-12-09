@@ -97,12 +97,6 @@
   color: rgba(255, 255, 255, 0.85);
 }
 
-.aitf-cta__note {
-  margin: 0.4rem 0 0;
-  font-size: 0.65rem;
-  color: rgba(255, 255, 255, 0.75);
-}
-
 .md-typeset .aitf-cta a.aitf-cta__button {
   display: inline-block;
   padding: 0.6rem 1.3rem;
