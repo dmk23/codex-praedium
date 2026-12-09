@@ -10,9 +10,9 @@ assignees: []
 
 ### 1. Track
 
-- [ ] Technical & AI Systems
+- [ ] Technical, Products & AI Systems
 - [ ] Brokerage Operations & Supervision
-- [ ] State Legislative & Legal
+- [ ] State Legislative, Legal & Lobbying
 - [ ] Consumer & Fiduciary Advocacy
 - [ ] Frontline Practitioners & End Users
 

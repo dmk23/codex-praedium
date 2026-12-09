@@ -163,7 +163,7 @@ BRIEFS = {
 <tr><td>Keep client financial data and wire details out of unvetted tools.</td><td>Keep tamper-evident records of AI-assisted approvals.</td></tr>
 <tr><td>Tell clients which AI tools you use, and how. Never pass off AI-gathered condition facts as verified.</td><td>Make sure supervision capacity matches AI volume, and test for fair housing.</td></tr></table>
 <h2>Get involved. No GitHub needed</h2>
-<p>Join the <b>{L("participate#choose-your-track", "Frontline Practitioners &amp; End Users")}</b> track (agents, transaction coordinators, loan officers, escrow and title, appraisers, inspectors, property managers) or the <b>Brokerage Operations</b> track. {J("Join the Task Force")} and you'll be invited to town halls and workgroups where your input becomes part of the public record. We only contact you about the work of the Task Force, never for marketing.</p>
+<p>Join the <b>{L("participate#choose-your-track", "Frontline Practitioners &amp; End Users")}</b> track (agents, transaction coordinators, loan officers, escrow and title, appraisers, inspectors, property managers) or the <b>Brokerage Operations &amp; Supervision</b> track. {J("Join the Task Force")} and you'll be invited to town halls and workgroups where your input becomes part of the public record. We only contact you about the work of the Task Force, never for marketing.</p>
 <p><b>Learn more:</b> {L("standards", "Technical Standard and broker checklist")} &middot; {L("faq", "FAQ")} &middot; {L("participate", "Get Involved")} &middot; <b>{J()}</b></p>
 """),
 
@@ -192,7 +192,7 @@ BRIEFS = {
 <table><tr><th style="width:30%">Offer</th><th>What it means</th></tr>
 <tr><td>Monitoring tools</td><td>Open tools, built with partners, to detect listing content reused outside licensed channels.</td></tr>
 <tr><td>Shared evidence base</td><td>Anonymized operator patterns, and a channel for reporting suspected unlicensed use.</td></tr>
-<tr><td>A seat at the table</td><td>MLS data teams in the Technical &amp; AI Systems track, shaping controls and tools.</td></tr>
+<tr><td>A seat at the table</td><td>MLS data teams in the Technical, Products &amp; AI Systems track, shaping controls and tools.</td></tr>
 <tr><td>No strings</td><td>Open to every MLS, whatever its affiliations. Copyright and data-license enforcement remain yours.</td></tr></table>
 <div class="callout"><b>Antitrust note:</b> Task Force work is public policy only. It never addresses MLS access decisions about specific competitors, fees or compensation.</div>
 <p><b>Learn more:</b> {L("operator-use-cases", "Operator Use Cases")} &middot; {L("standards", "Technical Standard and monitoring-tools roadmap")} &middot; {L("participate#an-invitation-to-mlss", "An invitation to MLSs")} &middot; <b>{J()}</b></p>

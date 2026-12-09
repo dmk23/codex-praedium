@@ -10,7 +10,7 @@ description: Codex Praedium is the open standard for licensee-in-the-loop AI in 
 
 <div class="aitf-hero-cta" markdown>
 
-**[Join the Real Estate AI Task Force](https://join.realestateaitaskforce.com/).** Choose a workgroup, get invited to town halls, and help finish the standard before comments close on January 31, 2027. It's free, and no technical skills are needed. We'll only contact you about the work of the Task Force, never with marketing messages.
+**[Join the Real Estate AI Task Force](https://join.realestateaitaskforce.com/).** Choose a workgroup, get invited to town halls, and help finish the standard before comments close on January 31, 2027. It's free, and no technical skills are needed.
 
 [Join the Task Force](https://join.realestateaitaskforce.com/){ .md-button .md-button--primary }
 [Read the Bill Memo](bill-memo.md){ .md-button }
@@ -127,7 +127,7 @@ This standard belongs to everyone who holds a license and everyone who relies on
 
 ## Get involved
 
-Technologists, brokers, attorneys, consumer advocates, frontline practitioners and consumers each have a [track](participate.md#choose-your-track). **No technical skills or GitHub account are needed**: join and you'll be invited to town halls and workgroups. Drafts are open for public comment through **January 31, 2027**.
+Technologists and product builders, brokers, attorneys and lobbyists, consumer advocates, frontline practitioners and consumers each have a [track](participate.md#choose-your-track). **No technical skills or GitHub account are needed**: join and you'll be invited to town halls and workgroups. Drafts are open for public comment through **January 31, 2027**.
 
 ---
 

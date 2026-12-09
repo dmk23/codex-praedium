@@ -43,9 +43,9 @@ Specialists can join one of five [advisory tracks](governance.md#advisory-tracks
 
 | Track | Who should join | What you'll do |
 | :--- | :--- | :--- |
-| **Technical & AI Systems** | Brokerage CTOs, ML engineers, software architects, PropTech builders, MLS data teams | Test the controls in the [Technical Standard](standards.md), and help design [monitoring and enforcement tools](standards.md#future-monitoring-and-enforcement-tools). |
+| **Technical, Products & AI Systems** | Product leaders and designers, brokerage CTOs, ML engineers, software architects, PropTech builders, MLS data teams | Test the controls in the [Technical Standard](standards.md), shape how licensee-in-the-loop works in real product design, and help design [monitoring and enforcement tools](standards.md#future-monitoring-and-enforcement-tools). |
 | **Brokerage Operations & Supervision** | Managing and designated brokers, compliance officers, risk managers | Make sure the supervision and AI-policy duties work for firms of every size and business model. |
-| **State Legislative & Legal** | Real estate attorneys, former regulators, state policy volunteers | Adapt the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) to state law, and support the [State Adoption Guide](state-guide.md) process. |
+| **State Legislative, Legal & Lobbying** | Real estate attorneys, former regulators, lobbyists and government affairs professionals, state policy volunteers | Adapt the [Bill Memo](bill-memo.md) and [Model Act](legislation.md) to state law, support the [State Adoption Guide](state-guide.md) process, and carry the standard to state capitols. |
 | **Consumer & Fiduciary Advocacy** | Consumer protection advocates, housing and fair housing experts, policy analysts | Assess risks for buyers, sellers and tenants, and strengthen the [Consumer Use Cases](consumer-use-cases.md). |
 | **Frontline Practitioners & End Users** | People who use these systems or are served by them every day: real estate agents and team members, transaction coordinators, leasing agents and property managers, loan officers and mortgage brokers, escrow, title and closing professionals, appraisers, home inspectors, insurance agents, relocation specialists, **and consumers**: buyers, sellers, tenants and landlords | Tell us how AI tools actually work in real transactions, where licensee-in-the-loop helps or gets in the way, and what a good experience looks like from the user's side. Share **field stories**: problems you found at a property, or knew about from experience, that no data would have shown (see [Real Estate Is Physical](physical-world.md)). |
 
@@ -92,4 +92,4 @@ The Task Force offers MLSs, whatever their affiliations, a practical partnership
 * **coordination with commission enforcement programs**, which the Model Act directs to work with MLSs and data licensors ([§8(b)](legislation.md#section-8-enforcement));
 * a **shared evidence base**, because an operator using unlicensed data is often also operating without a license.
 
-MLS leaders and data teams are invited to join the Technical & AI Systems track. Protecting your intellectual property and protecting consumers turn out to be the same work.
+MLS leaders and data teams are invited to join the Technical, Products & AI Systems track. Protecting your intellectual property and protecting consumers turn out to be the same work.
