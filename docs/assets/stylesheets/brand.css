@@ -119,3 +119,16 @@
   border-left: 0.3rem solid var(--ara-light);
   background: var(--md-accent-fg-color--transparent);
 }
+
+/* Footer legal links (Privacy Policy, Terms of Use) */
+.md-copyright__legal {
+  margin: 0.2rem 0;
+}
+
+.md-copyright__legal a {
+  color: inherit;
+}
+
+.md-copyright__legal a:hover {
+  color: var(--md-accent-fg-color);
+}

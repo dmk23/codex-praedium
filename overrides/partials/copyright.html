@@ -1,0 +1,22 @@
+{#-
+  Override of Material's copyright partial: adds the legal links line
+  directly above the "Made with Material for MkDocs" credit.
+-#}
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  <div class="md-copyright__legal">
+    <a href="{{ 'privacy/' | url }}">Privacy Policy</a>
+    &middot;
+    <a href="{{ 'terms/' | url }}">Terms of Use</a>
+  </div>
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  {% endif %}
+</div>

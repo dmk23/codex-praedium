@@ -127,7 +127,7 @@ This standard belongs to everyone who holds a license and everyone who relies on
 
 ## Get involved
 
-Technologists and product builders, brokers, attorneys and lobbyists, consumer advocates, frontline practitioners and consumers each have a [track](participate.md#choose-your-track). **No technical skills or GitHub account are needed**: join and you'll be invited to town halls and workgroups. Drafts are open for public comment through **January 31, 2027**.
+Technologists and product builders, brokers, attorneys and policy advocates, consumer advocates, frontline practitioners and consumers each have a [track](participate.md#choose-your-track). **No technical skills or GitHub account are needed**: join and you'll be invited to town halls and workgroups. Drafts are open for public comment through **January 31, 2027**.
 
 ---
 

@@ -12,7 +12,7 @@ assignees: []
 
 - [ ] Technical, Products & AI Systems
 - [ ] Brokerage Operations & Supervision
-- [ ] State Legislative, Legal & Lobbying
+- [ ] State Legislative, Legal & Advocacy
 - [ ] Consumer & Fiduciary Advocacy
 - [ ] Frontline Practitioners & End Users
 
