@@ -104,6 +104,8 @@ markdown_extensions:
 
 not_in_nav: |
   /thank-you.md
+  /privacy.md
+  /terms.md
 
 validation:
   omitted_files: warn

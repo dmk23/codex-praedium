@@ -1,6 +1,6 @@
 ---
 title: Prior Work & Timeline
-description: The dated record of the licensee-in-the-loop framework, from the April 2025 white paper to Codex Praedium, including the foundational white papers, Real Estate Futures Blueprint posts, HousingWire coverage and engagement with C.A.R. and NAR.
+description: The dated record of the licensee-in-the-loop framework, from the April 2025 white paper to Codex Praedium, including the foundational white papers, Real Estate Futures Blueprint posts and HousingWire coverage.
 ---
 
 # Prior Work & Timeline
@@ -65,16 +65,7 @@ This paper builds on the April 2025 paper and adds urgency. To demonstrate the c
 | **Nov 12, 2026** | HousingWire reports the formation of ARA's AI Task Force to back licensee-in-the-loop laws, chaired by Kruglyak, and notes that it grew out of his HousingWire article. | [HousingWire: ARA forms AI Task Force](https://www.housingwire.com/articles/ara-licensee-in-loop-ai-laws/) |
 | **Dec 8, 2026** | Codex Praedium v0.1 Public RFC Draft is released publicly, open for comment through January 31, 2027. | [Version & Changelog](changelog.md) |
 
-## Engagement with C.A.R. and NAR
-
-The record shows that both organizations were given the analysis early and more than once. We set it out here factually, because legislators and members are entitled to know it. We also set it out because the invitation to work together still stands.
-
-* **2025: private outreach.** Both white papers went to C.A.R. and NAR senior leadership. The first was also discussed with California regulators and at NAR's 2025 mid-year forum for license law officials. The Chair served on C.A.R.'s AI Working Group, which received the second paper.
-* **2026: removal from C.A.R. roles.** After the Chair raised AI disruption in several public sessions at C.A.R.'s 2026 Monterey meeting, a C.A.R. executive informed him that he was suspended from his committee roles and barred from the remainder of the meeting. He was later removed from the AI Working Group. The reason given was "aggressive behavior." A written explanation was requested and was not provided. *(As recounted in [The Forced Exile: Our Origin Story](https://joinrefb.com/p/the-forced-exile-our-origin-story).)*
-* **2026: differing views on strategy.** The Chair publicly disagreed with the AI strategy that an outside consultant presented at C.A.R.'s Spring Meetings. That strategy treated AI pricing tools as an expected baseline service. He also disagreed with the approach of NAR's 2026 Regulatory Issues Forum.
-* **October 2026: NAR's position.** At the NAR Directors Forum in Long Beach, the Chair asked NAR President Kevin Brown about NAR's plans for agentic AI. In his reply, the President questioned whether ARA was a registered lobbyist in all 50 states. A follow-up press inquiry asked for NAR's position on state legislation requiring licensee oversight of autonomous AI; NAR did not answer it by the publication deadline. NAR's [published federal policy](https://www.nar.realtor/washington-report/nar-responds-to-white-house-request-for-input-on-artificial-intelligence-regulatory-reform) supports a unified federal AI framework over differing state laws. Its AI policy kit for brokers, meanwhile, [prohibits fully autonomous execution without human review](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work).
-
-**Where this leaves us.** We hold no grudge on behalf of the profession, and we don't ask anyone to take sides between associations. The framework belongs to every licensee and every consumer. Every trade group, meaning any organization that represents a housing-related interest, is invited to adopt the [Litmus Test](index.md#the-3-point-legislative-litmus-test), help shape the [Bill Memo](bill-memo.md) and [Model Act](legislation.md), or name a liaison to an advisory track, for the benefit of professionals and consumers alike. See the [open invitation](participate.md#an-open-invitation-to-industry-stakeholders).
+<span id="engagement-with-car-and-nar"></span>
 
 ## Real Estate Futures Blueprint: key posts
 
@@ -99,17 +90,10 @@ The record shows that both organizations were given the analysis early and more 
 
 ![type:video](https://www.youtube.com/embed/OxksOzJAPhc)
 
-## Industry sources
-
-* **[What brokers should know before putting AI to work](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work)**, *Florida Realtors*, October 27, 2026. Describes NAR's AI policy kit for brokers, which prohibits fully autonomous execution without human review.
-* **[NAR Responds to White House Request for Input on Artificial Intelligence Regulatory Reform](https://www.nar.realtor/washington-report/nar-responds-to-white-house-request-for-input-on-artificial-intelligence-regulatory-reform)**, *National Association of REALTORS®*, October 29, 2025. Sets out NAR's support for a unified federal framework for AI governance.
-
 ## Physical-world sources
 
 Sources for [Real Estate Is Physical](physical-world.md) and the physical-world use cases:
 
-* **[179 Ways Agents Who Are REALTORS® Are Worth Every Penny of Their Compensation](https://www.nar.realtor/the-facts/179-ways-agents-who-are-realtors-are-worth-every-penny)** and **[105 More Ways](https://online.flippingbook.com/view/469742346)**, *NAR*. The seller-side and buyer-side task checklists. Many items are physical: touring and measuring the property, checking septic, well and security systems, the lockbox, showings, inspections, the appraisal, repairs and the final walk-through.
-* **[NAR 2025 Profile of Home Buyers and Sellers](https://www.nar.realtor/magazine/real-estate-news/nar-2025-profile-of-home-buyers-sellers-reveals-market-extremes)**. More than half of buyers valued their agent pointing out features or flaws they had not noticed.
 * **[California Civil Code § 2079](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/)** and **[*Easton v. Strassburger*](https://law.justia.com/cases/california/court-of-appeal/3d/152/90.html)** (1984). A seller's broker's duty to conduct a reasonably competent and diligent visual inspection of residential property, and the case it codified.
 * **[Voluntary Guidelines for Methamphetamine and Fentanyl Laboratory Cleanup](https://www.epa.gov/emergency-response/voluntary-guidelines-methamphetamine-laboratory-cleanup)**, *U.S. EPA*, revised August 2021, and **[Minn. Stat. § 152.0275](https://www.revisor.mn.gov/statutes/cite/152.0275)**, an example of a state's seller disclosure and remediation rules for former meth labs.
 * **[FBI public service announcement I-061626-PSA](https://www.ic3.gov/PSA/2026/PSA260616)**, June 16, 2026. Criminals impersonating owners of vacant land to sell it without the owner's knowledge.

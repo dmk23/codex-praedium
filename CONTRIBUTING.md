@@ -9,7 +9,7 @@ Thank you for helping build the standard. Every stakeholder and business model i
 ## Ways to contribute
 
 1. **RFC feedback (anyone).** [Open an RFC issue](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md). Name the section or control, the jurisdiction, the consumer or fiduciary risk, and your proposed wording.
-2. **Advisory track nomination.** [Nominate yourself or a colleague](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) for one of the five tracks: Technical, Products & AI Systems, Brokerage Operations & Supervision, State Legislative, Legal & Lobbying, Consumer & Fiduciary Advocacy, or Frontline Practitioners & End Users.
+2. **Advisory track nomination.** [Nominate yourself or a colleague](https://github.com/dmk23/codex-praedium/issues/new?template=panel_nomination.md) for one of the five tracks: Technical, Products & AI Systems, Brokerage Operations & Supervision, State Legislative, Legal & Advocacy, Consumer & Fiduciary Advocacy, or Frontline Practitioners & End Users. Lobbying is coordinated through ARA's registered lobbyists.
 3. **Pull requests (exact wording).** Fork the repository, create a branch, and edit the relevant file in `docs/`. Run `mkdocs build --strict` before you open the PR. CI runs the same check, and it fails on broken links or anchors.
 
 ## How decisions are made
