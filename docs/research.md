@@ -15,7 +15,7 @@ Both papers were republished, unchanged, with download links, in [the Real Estat
 
 ### 1. Real Estate AI Agents: Unlicensed Brokerage, Consumer Protection & Regulatory Call to Action
 
-**April 17, 2025** · [Download the April 2025 white paper (PDF)](https://joinrefb.com/api/v1/file/2a92f2be-f789-4eff-af39-b2fa1d30cd49.pdf)
+**April 17, 2025** · [Download the white paper (PDF)](https://joinrefb.com/api/v1/file/2a92f2be-f789-4eff-af39-b2fa1d30cd49.pdf)
 
 *Addressed to:* state real estate commissioners (including the California Department of Real Estate), the Association of Real Estate License Law Officials (ARELLO), state and national real estate associations, and state and federal legislators.
 
@@ -27,19 +27,19 @@ The first written statement of the licensee-in-the-loop framework. The paper:
 * **Proposes the solution.** It calls for a "Licensee-In-The-Loop" framework, built on one core principle: *every agentic action undertaken by an AI in real estate must be backed by a valid real estate licensee under proper regulatory oversight.* A licensee reviews, approves and takes full professional responsibility for every substantive recommendation and action, under the supervision of their employing brokerage.
 * **Calls for action.** It asks commissioners and ARELLO to prioritize enforcement resources against these violations, and offers documented intelligence to enforcement officials directly.
 
-It was prepared for state real estate association leadership, shared with senior management of the California Department of Real Estate, and discussed at a 2025 national industry forum for real estate license law officials.
+It was prepared for real estate association leadership, shared with senior management of the California Department of Real Estate, and discussed at a 2025 national industry forum for real estate license law officials.
 
 ### 2. Avoid the Fate of Blockbuster: Agentic AI Is Real Estate's Netflix Moment
 
-**December 2, 2025** · [Download the December 2025 white paper (PDF)](https://joinrefb.com/api/v1/file/5dcc4038-74ce-427b-8606-bdd0da36d851.pdf)
+**December 2, 2025** · [Download the white paper (PDF)](https://joinrefb.com/api/v1/file/5dcc4038-74ce-427b-8606-bdd0da36d851.pdf)
 
-*Presented to:* a state real estate association's AI working group, then circulated by email to state and national real estate industry leadership.
+*Presented to:* a real estate association's AI working group, then circulated by email to state and national real estate industry leadership.
 
 This paper builds on the April 2025 paper and adds urgency. To demonstrate the capabilities it describes, it was deliberately generated with an AI deep-research model from the Chair's analysis and approved as a discussion document. It argues:
 
 * **This is the industry's "Netflix moment."** Earlier technology waves digitized *information*. Agentic AI automates *execution*, the cognitive and fiduciary work of the transaction. "We survived Zillow" is the wrong lesson to draw.
 * **Agentic AI is already operational.** It explains the observe–reason–act loop, and illustrates it with an AI voice agent that calls a homeowner at 2:00 a.m. and books a listing appointment on its own.
-* **There are twin threats.** One is a well-capitalized *licensed* firm using AI to automate the agent's role at scale. The other is an *unlicensed* "shadow market" of startups, anonymized in the paper as an AI-managed FSBO marketplace, a "replacement bot," a buyer guide and a transaction platform. See the [anonymized operator use cases](operator-use-cases.md).
+* **There are twin threats.** One is a well-capitalized *licensed* firm using AI to automate the agent's role at scale. The other is an *unlicensed* "shadow market" of startups, anonymized in the paper as an AI-managed FSBO marketplace, a "replacement bot," a buyer guide and a transaction platform. See [Operator Use Cases](operator-use-cases.md).
 * **There is a policy path.** California's 2025 companion-chatbot law (SB 243) is a precedent: mandatory disclosure, harm prevention, and handoff to a human. The paper calls for a real estate–specific licensee-in-the-loop standard under which a supervising broker is accountable for the AI's actions.
 * **Safety standards are pro-competitive.** In contrast to algorithmic price-setting of the kind at issue in the Department of Justice's RealPage case, keeping independent human fiduciaries as the decision-makers preserves competition. The standard sets no prices and excludes no business model.
 * **It sets an agenda for the Work Group.** Move from workflow tips to strategy. Commission a licensee-in-the-loop policy paper. Open a direct channel with the Department of Real Estate on what "solicitation" and "negotiation" mean in the age of agentic AI.
@@ -48,22 +48,22 @@ This paper builds on the April 2025 paper and adds urgency. To demonstrate the c
 
 | Date | Milestone | Record |
 | :--- | :--- | :--- |
-| **Apr 17, 2025** | First white paper sets out the licensee-in-the-loop framework and calls on regulators to act against unlicensed AI agents. Circulated to state real estate association leadership and California regulators. | [April 2025 white paper (PDF)](https://joinrefb.com/api/v1/file/2a92f2be-f789-4eff-af39-b2fa1d30cd49.pdf) |
-| **Apr 2025** | Autonomous AI agents raised directly with California Department of Real Estate officials at a state real estate association town hall. | Correspondence on file |
-| **May 6, 2025** | Documented list of platforms deploying AI agents in apparent violation of licensing law, with links to their sites and terms, submitted to Department of Real Estate legal staff, "as a summary of use cases that need to be brought under legitimate regulatory oversight." | [Anonymized operator use cases](operator-use-cases.md) |
-| **2025** | White paper discussed at a 2025 national industry forum for real estate license law officials. The Chair is appointed to a state real estate association's AI working group. | [Background and both white papers](https://joinrefb.com/p/the-worthy-cause-empower-the-agent) |
-| **Dec 2, 2025** | Second white paper presented to that AI working group and circulated to state and national real estate industry leadership. | [December 2025 white paper (PDF)](https://joinrefb.com/api/v1/file/5dcc4038-74ce-427b-8606-bdd0da36d851.pdf) |
-| **2026** | After raising AI disruption in public sessions at a state real estate association meeting, the Chair is removed from its AI working group and suspended from his committee roles there. | [The Chair's account of what happened](https://joinrefb.com/p/the-forced-exile-our-origin-story) |
+| **Apr 17, 2025** | First white paper sets out the licensee-in-the-loop framework and calls on regulators to act against unlicensed AI agents. Circulated to real estate association leadership and California regulators. | [White paper (PDF)](https://joinrefb.com/api/v1/file/2a92f2be-f789-4eff-af39-b2fa1d30cd49.pdf) |
+| **Apr 2025** | Autonomous AI agents raised directly with California Department of Real Estate officials at a real estate association town hall. | Correspondence on file |
+| **May 6, 2025** | Documented list of platforms deploying AI agents in apparent violation of licensing law, with links to their sites and terms, submitted to Department of Real Estate legal staff, "as a summary of use cases that need to be brought under legitimate regulatory oversight." | [Operator Use Cases](operator-use-cases.md) (anonymized) |
+| **2025** | White paper discussed at a 2025 national industry forum for real estate license law officials. The Chair is appointed to a real estate association's AI working group. | [Background and both white papers](https://joinrefb.com/p/the-worthy-cause-empower-the-agent) |
+| **Dec 2, 2025** | Second white paper presented to that AI working group and circulated to state and national real estate industry leadership. | [White paper (PDF)](https://joinrefb.com/api/v1/file/5dcc4038-74ce-427b-8606-bdd0da36d851.pdf) |
+| **2026** | After raising AI disruption in public sessions at a real estate association meeting, the Chair is removed from its AI working group and suspended from his committee roles there. | [The Chair's account of what happened](https://joinrefb.com/p/the-forced-exile-our-origin-story) |
 | **Jul 22, 2026** | The *[Real Estate Futures Blueprint](https://JoinREFB.com)* launches as an independent publication. Its founding posts describe the origin story and publish both white papers for download. | [Origin story](https://joinrefb.com/p/the-forced-exile-our-origin-story) · [Policy vision and white papers](https://joinrefb.com/p/the-worthy-cause-empower-the-agent) |
-| **Aug 12, 2026** | Analysis of the consultant-driven AI strategy presented at a state real estate association's 2026 spring meetings, and of a 2026 national industry forum on regulatory issues. | [Analysis of the industry's AI strategy](https://joinrefb.com/p/organized-real-estate-struggles-to) |
+| **Aug 12, 2026** | Analysis of the consultant-driven AI strategy presented at a real estate association's 2026 spring meetings, and of a 2026 national industry forum on regulatory issues. | [Analysis of the industry's AI strategy](https://joinrefb.com/p/organized-real-estate-struggles-to) |
 | **Sep 23, 2026** | HousingWire publishes the Chair's op-ed calling on associations to lobby for licensee-in-the-loop laws. | [The Chair's HousingWire op-ed](https://www.housingwire.com/articles/agentic-ai-consumer-protection/) |
 | **Sep 30, 2026** | ARA President Jason Haber goes on record supporting licensee-in-the-loop in a four-question interview. | [Interview with ARA President Jason Haber](https://joinrefb.com/p/nars-ai-strategy-my-housingwire-oped) |
-| **Oct 2026** | At a national association leadership forum held during a state association's fall meetings, the Chair asks national association leadership about plans to address agentic AI. A formal press inquiry follows. | [Account of the exchange and the press inquiry](https://joinrefb.com/p/nars-maginot-line-unlicensed-ai-bots) |
-| **Oct 21, 2026** | Public livestream roundtable on unlicensed AI bots vs. human fiduciaries, with ARA leadership, covering agentic AI, consumer risk and state legislative strategy. | [Roundtable video](https://www.youtube.com/watch?v=OxksOzJAPhc) |
+| **Oct 2026** | At a national association leadership forum held during a real estate association's fall meetings, the Chair asks national association leadership about plans to address agentic AI. A formal press inquiry follows. | [Account of the exchange and the press inquiry](https://joinrefb.com/p/nars-maginot-line-unlicensed-ai-bots) |
+| **Oct 21, 2026** | Public livestream roundtable on unlicensed AI bots vs. human fiduciaries, with ARA leadership, covering agentic AI, consumer risk and state legislative strategy. | [Video](https://www.youtube.com/watch?v=OxksOzJAPhc) |
 | **Oct 28, 2026** | Assessment of the outlook for licensee-in-the-loop legislation and of the contrasting positions of industry associations. | [Outlook for licensee-in-the-loop legislation](https://joinrefb.com/p/nars-maginot-line-unlicensed-ai-bots) |
 | **Nov 2026** | Dmitriy Kruglyak is named Chair of the ARA AI Task Force. | — |
 | **Nov 12, 2026** | HousingWire reports the formation of ARA's AI Task Force to back licensee-in-the-loop laws, chaired by Kruglyak, and notes that it grew out of his HousingWire article. | [HousingWire report on the Task Force's formation](https://www.housingwire.com/articles/ara-licensee-in-loop-ai-laws/) |
-| **Dec 8, 2026** | Codex Praedium v0.1 Public RFC Draft is released publicly, open for comment through January 31, 2027. | [Version history and changelog](changelog.md) |
+| **Dec 8, 2026** | Codex Praedium v0.1 Public RFC Draft is released publicly, open for comment through January 31, 2027. | [Version & Changelog](changelog.md) |
 
 ## Real Estate Futures Blueprint: key posts
 
@@ -80,7 +80,7 @@ This paper builds on the April 2025 paper and adds urgency. To demonstrate the c
 
 ## Public roundtable
 
-* **[Roundtable video: unlicensed AI bots vs. human fiduciaries](https://www.youtube.com/watch?v=OxksOzJAPhc)**, *The STATE of Real Estate* livestream, October 21, 2026. Hosted by **Jason Haber** with **Dmitriy Kruglyak**, **Briggs Elwell**, **Ricky Carruth** and **Eric Zollinger**. The panel covered:
+* **[Unlicensed AI Bots vs. Human Fiduciaries: The Battle for Real Estate's Future](https://www.youtube.com/watch?v=OxksOzJAPhc)**, *The STATE of Real Estate* livestream, October 21, 2026. Hosted by **Jason Haber** with **Dmitriy Kruglyak**, **Briggs Elwell**, **Ricky Carruth** and **Eric Zollinger**. The panel covered:
     * how continuous-loop agentic AI differs from chat assistants;
     * why commissioners hesitate to act against unlicensed technology companies without an explicit legislative mandate;
     * real examples of AI contract errors, such as missed addendum credits;
@@ -88,18 +88,14 @@ This paper builds on the April 2025 paper and adds urgency. To demonstrate the c
 
 ![type:video](https://www.youtube.com/embed/OxksOzJAPhc)
 
-## Industry sources
+## Sources
 
-* **[A state association's guidance on putting AI to work in brokerages](https://www.floridarealtors.org/news-media/news-articles/2026/10/what-brokers-should-know-putting-ai-work)**, October 27, 2026. Describes a national AI policy kit for brokers, which prohibits fully autonomous execution without human review.
+Sources for [Real Estate Is Physical](physical-world.md) and the physical-world use cases:
 
-## Physical-world sources
-
-Sources for the [Real Estate Is Physical](physical-world.md) page and the physical-world use cases:
-
-* **[California's broker visual-inspection statute (Civil Code § 2079)](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/)** and **[the court decision behind it, *Easton v. Strassburger*](https://law.justia.com/cases/california/court-of-appeal/3d/152/90.html)** (1984). A seller's broker's duty to conduct a reasonably competent and diligent visual inspection of residential property, and the case it codified.
-* **[EPA's cleanup guidelines for former meth and fentanyl labs](https://www.epa.gov/emergency-response/voluntary-guidelines-methamphetamine-laboratory-cleanup)**, *U.S. EPA*, revised August 2021, and **[Minnesota's meth-lab disclosure law (Minn. Stat. § 152.0275)](https://www.revisor.mn.gov/statutes/cite/152.0275)**, an example of a state's seller disclosure and remediation rules for former meth labs.
-* **[FBI warning on fraudsters posing as owners of vacant land](https://www.ic3.gov/PSA/2026/PSA260616)** (I-061626-PSA), June 16, 2026. Criminals impersonating owners of vacant land to sell it without the owner's knowledge.
-* **[California's law on digitally altered listing photos (AB 723)](https://legiscan.com/CA/text/AB723/)**, effective January 1, 2026. Requires disclosure of digitally altered images in real estate advertising, with access to the originals.
+* **[California Civil Code § 2079](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/)** and **[*Easton v. Strassburger*](https://law.justia.com/cases/california/court-of-appeal/3d/152/90.html)** (1984). A seller's broker's duty to conduct a reasonably competent and diligent visual inspection of residential property, and the case it codified.
+* **[Voluntary Guidelines for Methamphetamine and Fentanyl Laboratory Cleanup](https://www.epa.gov/emergency-response/voluntary-guidelines-methamphetamine-laboratory-cleanup)**, *U.S. EPA*, revised August 2021, and **[Minn. Stat. § 152.0275](https://www.revisor.mn.gov/statutes/cite/152.0275)**, an example of a state's seller disclosure and remediation rules for former meth labs.
+* **[FBI public service announcement I-061626-PSA](https://www.ic3.gov/PSA/2026/PSA260616)**, June 16, 2026. Criminals impersonating owners of vacant land to sell it without the owner's knowledge.
+* **[California AB 723](https://legiscan.com/CA/text/AB723/)**, effective January 1, 2026. Requires disclosure of digitally altered images in real estate advertising, with access to the originals.
 
 ## Key findings across this work
 
@@ -114,4 +110,4 @@ Sources for the [Real Estate Is Physical](physical-world.md) page and the physic
 
 ---
 
-*Have legal research, regulatory filings or technical case studies to add? [Join the Task Force](https://join.realestateaitaskforce.com/) and tell us in a workgroup, or [open a feedback issue on GitHub](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md).*
+*Have legal research, regulatory filings or technical case studies to add? [Join the Task Force](https://join.realestateaitaskforce.com/) and tell us in a workgroup, or [open an issue](https://github.com/dmk23/codex-praedium/issues/new?template=rfc_feedback.md).*
