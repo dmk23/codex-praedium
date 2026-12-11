@@ -7,7 +7,7 @@ search:
   exclude: true
 ---
 
-# Thank you for joining the Real Estate AI Task Force
+# Thank you for joining the Task Force and helping shape Codex Praedium
 
 **Welcome, and thank you for supporting licensee-in-the-loop AI in real estate.** You've joined licensees, brokers, technologists, attorneys, consumer advocates and consumers who believe that whenever AI does the work of a real estate professional, a licensed person should stay accountable for it.
 
