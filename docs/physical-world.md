@@ -43,7 +43,7 @@ An autonomous AI agent working without a licensee might have closed the deal on 
 
 ## What agents actually do in the physical world
 
-Published industry checklists show how much of an agent's work happens in person. A widely used 179-item checklist of seller-side tasks and its 105-item buyer-side companion include touring and measuring the property, checking the septic system, well and security system, installing the lockbox, coordinating showings, inspections and the appraisal, finding contractors and overseeing repairs, and scheduling the final walk-through. In a 2025 national survey of recent home buyers, more than half said their agent pointed out features or flaws they had not noticed.
+Much of an agent's work happens in person: touring and measuring the property, checking the septic system, well and security system, installing the lockbox, coordinating showings, inspections and the appraisal, finding contractors and overseeing repairs, and scheduling the final walk-through.
 
 Some states make the physical part of the job a legal duty. California requires a seller's broker to conduct a **"reasonably competent and diligent visual inspection"** of residential property and disclose what it reveals ([Civil Code § 2079](https://codes.findlaw.com/ca/civil-code/civ-sect-2079/)). That rule grew out of *[Easton v. Strassburger](https://law.justia.com/cases/california/court-of-appeal/3d/152/90.html)* (1984), a case about a home built on poorly compacted fill, where visible signs of earth movement should have prompted further investigation.
 
