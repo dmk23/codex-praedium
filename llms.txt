@@ -1,0 +1,33 @@
+# Real Estate AI Task Force | Codex Praedium
+
+> Codex Praedium is the open-source standard for licensee-in-the-loop AI in real estate: a model state act, a technical standard, and a legislative litmus test from the Real Estate AI Task Force, an initiative of the American Real Estate Association.
+
+Codex Praedium is the Real Estate AI Task Force's open-source standard for licensee-in-the-loop oversight of AI in real estate brokerage. It contains the model Fiduciary AI Accountability Act, a technical standard of controls for brokerages and vendors, and the 3-Point Legislative Litmus Test. The current version is a v0.1 Public RFC Draft.
+
+## Overview
+
+- [Real Estate AI Task Force: Codex Praedium](https://realestateaitaskforce.com/index.md)
+- [One-Page Briefs](https://realestateaitaskforce.com/briefs/index.md)
+
+## The Case
+
+- [Why Inaction Is Not an Option](https://realestateaitaskforce.com/why-act-now/index.md)
+- [Operator Use Cases](https://realestateaitaskforce.com/operator-use-cases/index.md)
+- [Consumer Use Cases](https://realestateaitaskforce.com/consumer-use-cases/index.md)
+
+## The Standard
+
+- [Bill Memo](https://realestateaitaskforce.com/bill-memo/index.md)
+- [Model Act](https://realestateaitaskforce.com/legislation/index.md)
+- [State Adoption Guide](https://realestateaitaskforce.com/state-guide/index.md)
+- [Definitions](https://realestateaitaskforce.com/definitions/index.md)
+- [Technical Standard](https://realestateaitaskforce.com/standards/index.md)
+- [FAQ](https://realestateaitaskforce.com/faq/index.md)
+
+## About
+
+- [Governance & Leadership](https://realestateaitaskforce.com/governance/index.md)
+- [Prior Work & Timeline](https://realestateaitaskforce.com/research/index.md)
+- [Version & Changelog](https://realestateaitaskforce.com/changelog/index.md)
+- [Get Involved](https://realestateaitaskforce.com/participate/index.md)
+

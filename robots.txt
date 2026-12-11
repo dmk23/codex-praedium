@@ -1,0 +1,6 @@
+# Real Estate AI Task Force | Codex Praedium
+# https://realestateaitaskforce.com/
+User-agent: *
+Allow: /
+
+Sitemap: https://realestateaitaskforce.com/sitemap.xml
