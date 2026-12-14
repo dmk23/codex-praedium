@@ -1,13 +1,22 @@
 {% extends "base.html" %}
 
+{% block htmltitle %}
+  {% if page and page.file and page.file.src_uri == "index.md" %}
+  <title>Real Estate AI Task Force: Codex Praedium</title>
+  {% else %}
+  {{ super() }}
+  {% endif %}
+{% endblock %}
+
 {% block extrahead %}
+  {% set is_home = page and page.file and page.file.src_uri == "index.md" %}
   {% set noindex_page = config.extra.noindex or (page and page.meta and page.meta.noindex) %}
   {% if noindex_page %}
   <meta name="robots" content="noindex, follow">
   {% else %}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   {% endif %}
-  {% set page_title = page.title ~ " | " ~ config.site_name if page and page.title and not page.is_homepage else config.site_name %}
+  {% set page_title = "Real Estate AI Task Force: Codex Praedium" if is_home else (page.title ~ " | " ~ config.site_name if page and page.title else config.site_name) %}
   {% set page_description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
   {% set page_keywords = page.meta.keywords if page and page.meta and page.meta.keywords else "AI real estate regulation, licensee-in-the-loop, agentic AI, real estate AI law, fiduciary AI, broker supervision, AI model legislation, real estate licensing, consumer protection, Real Estate AI Task Force, American Real Estate Association, Codex Praedium" %}
   {% set og_image = config.site_url ~ "assets/og-image.png" %}
@@ -15,7 +24,7 @@
   <meta name="author" content="Real Estate AI Task Force">
   <meta name="theme-color" content="#0a441e">
   <link rel="apple-touch-icon" href="{{ 'assets/apple-touch-icon.png' | url }}">
-  <meta property="og:type" content="{{ 'website' if page and page.is_homepage else 'article' }}">
+  <meta property="og:type" content="{{ 'website' if is_home else 'article' }}">
   <meta property="og:site_name" content="Real Estate AI Task Force">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="{{ page_title }}">
@@ -31,7 +40,7 @@
   <meta name="twitter:title" content="{{ page_title }}">
   <meta name="twitter:description" content="{{ page_description }}">
   <meta name="twitter:image" content="{{ og_image }}">
-  {% if page and page.is_homepage %}
+  {% if is_home %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
