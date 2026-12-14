@@ -1,0 +1,6 @@
+# Pinned to the MkDocs 1.x plugin ecosystem. MkDocs 2.0 removes the plugin
+# system this site depends on; do not lift the upper bounds without testing.
+mkdocs>=1.6,<2
+mkdocs-material>=9.5,<10
+mkdocs-video>=1.5,<2
+mkdocs-llmstxt>=0.2,<1
